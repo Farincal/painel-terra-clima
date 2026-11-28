@@ -24,6 +24,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -674,9 +675,30 @@ footer{border-top:1px solid var(--line)}
 
 <script type="application/json" id="dados">
 {
- "atualizado": "2026-11-28T10:30:00+01:00",
- "manchete": "o paraná segue em alerta, o fogo na tasmânia passa de 16 mil hectares e o rio st. johns caminha para recorde em deland",
+ "atualizado": "2026-11-28T16:25:00+01:00",
+ "manchete": "chuvas do el niño matam 34 no equador, o paraná segue em alerta e um sismo m6,7 atinge kamchatka",
  "eventos": [
+  {
+   "id": "peru-equador",
+   "tipo": "enchente",
+   "gravidade": "critico",
+   "titulo": "Chuvas do El Niño matam 34 no Equador e alagam Piura, no Peru",
+   "local": "Manta (Equador) e Piura (Peru)",
+   "data": "2026-11-28",
+   "lat": -3.1,
+   "lon": -80.7,
+   "resumo": "As chuvas ligadas ao El Niño já mataram 34 pessoas e afetaram 47 mil no Equador. Em Piura, no Peru, 12 horas de chuva forte deixaram ruas com água na altura da cintura.",
+   "pontos": [
+    "Equador: 34 mortos e 47 mil afetados, segundo a Secretaria de Gestão de Riscos (27/11).",
+    "Em Manta, dois rios transbordaram.",
+    "Piura: cerca de 2.000 famílias afetadas, segundo dados preliminares da Defesa Civil do Peru.",
+    "O Senamhi prevê chuva moderada a forte por mais quatro dias no norte do Peru."
+   ],
+   "fonte": "Secretaria de Gestão de Riscos do Equador e INDECI via Al Jazeera (28/11)",
+   "url": "https://aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador",
+   "rotulo": "Chuva Peru/Equador",
+   "lado": "l"
+  },
   {
    "id": "parana-temporal",
    "tipo": "enchente",
@@ -691,7 +713,7 @@ footer{border-top:1px solid var(--line)}
     "Boletim da Defesa Civil (26/11): cerca de 22 mil afetados, quase 300 desabrigados e 6 mortos.",
     "Alerta do Inmet para sexta (27/11), das 9h40 às 23h59: 50 a 100 mm no dia e rajadas de 60 a 100 km/h no Oeste, Sudoeste e Centro-Sul.",
     "A Defesa Civil Nacional reconheceu emergência em 9 municípios do Paraná em 26/11.",
-    "Ampére é a cidade mais atingida: 4,7 mil afetados e cerca de 500 casas danificadas; o Inmet mantém alerta amarelo no sábado (28/11)."
+    "Ampére é a cidade mais atingida: 4,7 mil afetados e cerca de 500 casas danificadas; o Cemaden aponta risco hidrológico moderado no PR neste sábado (28/11)."
    ],
    "fonte": "Defesa Civil do Paraná via BandNews FM Curitiba (26/11); Inmet via Banda B (26/11) e Paraná Shop (27/11)",
    "url": "https://www.bandab.com.br/noticias-parana/chuvas-intensas-e-ventos-de-ate-100-km-h-parana-entra-em-alerta-nesta-sexta-confira-as-cidades-afetadas/",
@@ -702,20 +724,20 @@ footer{border-top:1px solid var(--line)}
    "id": "ciclone-sc",
    "tipo": "ciclone",
    "gravidade": "moderado",
-   "titulo": "Sudeste segue em alerta; primeira ZCAS chega no domingo",
+   "titulo": "Sudeste em alerta no fim de semana; nova ZCAS se organiza",
    "local": "Rio de Janeiro, Espírito Santo, Minas Gerais e leste de São Paulo, Brasil",
-   "data": "2026-11-27",
+   "data": "2026-11-28",
    "lat": -21.5,
    "lon": -43.0,
-   "resumo": "O Inmet mantém alerta de chuva forte nesta sexta (27/11) para RJ, ES, MG e leste de SP, com risco de deslizamentos. A partir de domingo (29/11), a primeira ZCAS da temporada deve trazer de 200 a 300 mm até 5/12 na Zona da Mata mineira e na serra do Rio.",
+   "resumo": "O Cemaden aponta risco hidrológico moderado em SP, RJ, MG, PR e RS neste sábado (28/11), com temporais também no Centro-Oeste. A partir de domingo (29/11), a ZCAS deve trazer de 200 a 300 mm até 5/12 na Zona da Mata mineira e na serra do Rio.",
    "pontos": [
-    "Chuva pode chegar perto de 100 mm em 24 horas no Espírito Santo nesta sexta (27/11).",
+    "Defesa Civil prevê cerca de 40 mm no sábado (28/11) e 30 mm no domingo (29/11) na capital paulista.",
     "Cemaden: mais de 180 mm em Angra dos Reis, 104,2 mm em Paraty e 87,2 mm em Resende na quinta (26/11).",
     "ZCAS de 29/11 a 5/12: 200 a 300 mm no sul de Minas, na Zona da Mata e na serra fluminense, segundo a Climatempo.",
     "Em Monte Alegre do Sul (SP), um deslizamento matou uma mulher de 21 anos e o filho de 1 ano."
    ],
-   "fonte": "Inmet via Conexão Itajubá e Brasil de Fato (27/11); Cemaden via Agenda do Poder (26/11); Xinhua (25/11)",
-   "url": "https://www.brasildefato.com.br/2026/11/27/sul-sudeste-e-centro-oeste-tem-novos-temporais-nesta-sexta-27-e-fim-de-semana/",
+   "fonte": "Cemaden e Defesa Civil de SP via IstoÉ (28/11); Cemaden via Agenda do Poder (26/11); Climatempo; Xinhua (25/11)",
+   "url": "https://istoe.com.br/temporais-brasil-28-29-novembro-2026-estados-alerta",
    "rotulo": "ZCAS no Sudeste",
    "lado": "r"
   },
@@ -780,27 +802,6 @@ footer{border-top:1px solid var(--line)}
    "fonte": "NWS via DefconLevel (27/11, 8h30 ET); condados via Central Florida Disaster Relief (27/11)",
    "url": "https://www.defconlevel.com/alert/2026-11-27-nws-noaa-weather-flood-warning-st-johns-river-near-deland-lake-volusia-1",
    "rotulo": "Cheia na Flórida",
-   "lado": "r"
-  },
-  {
-   "id": "parana-argentina",
-   "tipo": "enchente",
-   "gravidade": "moderado",
-   "titulo": "Rio Paraná sai do nível de retirada em Santa Fe",
-   "local": "Chaco, Corrientes, Santa Fe e Entre Ríos, Argentina",
-   "data": "2026-11-27",
-   "lat": -29.15,
-   "lon": -59.65,
-   "resumo": "O rio Paraná marcou 5,69 m no porto de Santa Fe nesta sexta (27/11), 1 cm abaixo do nível de retirada. Ainda há 315 pessoas em abrigos na cidade.",
-   "pontos": [
-    "Prefectura Naval: 5,69 m às 6h de sexta (27/11); alerta em 5,30 m e retirada em 5,70 m.",
-    "O INA prevê 5,64 m em Santa Fe e 5,08 m em Reconquista em 1º/12.",
-    "Abrigos de Alto Verde e Colastiné Sur: 315 pessoas, 124 delas menores.",
-    "Meteorologistas esperam nova alta a partir de meados de dezembro, com chuva no norte."
-   ],
-   "fonte": "Prefectura Naval e INA via Aire de Santa Fe (27/11)",
-   "url": "https://www.airedesantafe.com.ar/santa-fe/el-rio-parana-dio-una-tregua-santa-fe-la-ciudad-salio-del-nivel-evacuacion-casi-dos-semanas-n678146",
-   "rotulo": "Cheia do Paraná",
    "lado": "r"
   },
   {
@@ -888,27 +889,6 @@ footer{border-top:1px solid var(--line)}
    "lado": "b"
   },
   {
-   "id": "humboldt-mare",
-   "tipo": "enchente",
-   "gravidade": "moderado",
-   "titulo": "Marés recordes alagam a costa da Califórnia",
-   "local": "Costa norte da Califórnia (Humboldt e Baía de São Francisco), EUA",
-   "data": "2026-11-25",
-   "lat": 40.74,
-   "lon": -124.22,
-   "resumo": "Marés altas quebraram recordes na costa da Califórnia nesta semana, de São Francisco a San Diego. Os alertas de inundação costeira valiam até a tarde de quinta (26/11).",
-   "pontos": [
-    "São Francisco: 8,23 pés na terça (24/11), acima do recorde de novembro de 7,97 pés, de 1982.",
-    "Quarta (25/11): recordes em La Jolla (8,11 pés) e Santa Bárbara (8,1 pés); San Pedro igualou o recorde de 8,19 pés.",
-    "King Salmon, em Humboldt, está sob retirada obrigatória desde terça (24/11).",
-    "Ondas de até 15 pés no condado de Ventura e 11 pés em Los Angeles na quinta."
-   ],
-   "fonte": "NWS via AccuWeather (24/11) e LAist (25/11)",
-   "url": "https://laist.com/news/climate-environment/king-tides-break-southern-california-records-more-on-thanksgiving",
-   "rotulo": "Marés Califórnia",
-   "lado": "l"
-  },
-  {
    "id": "charles-leste",
    "tipo": "outro",
    "gravidade": "moderado",
@@ -928,6 +908,27 @@ footer{border-top:1px solid var(--line)}
    "url": "https://www.elnacional.cat/ca/temps-avui/temps-catalunya-divendres-27-novembre-gir-radical-temps-catalunya-boires-gelades-inversions-termiques_1731884_102.html",
    "rotulo": "Geada Catalunha",
    "lado": "t"
+  },
+  {
+   "id": "kamchatka-m67",
+   "tipo": "terremoto",
+   "gravidade": "moderado",
+   "titulo": "Sismo de magnitude 6,7 atinge Kamchatka, sem alerta de tsunami",
+   "local": "Perto de Yelizovo, Kamchatka, Rússia",
+   "data": "2026-11-28",
+   "lat": 53.72,
+   "lon": 158.08,
+   "resumo": "Um terremoto de magnitude 6,7 atingiu a península de Kamchatka, na Rússia, neste sábado (28/11). O tremor foi profundo e não há ameaça de tsunami.",
+   "pontos": [
+    "Magnitude 6,7 às 13h15 UTC (28/11), a 188 km de profundidade.",
+    "Epicentro a cerca de 62 km de Yelizovo e 87 km de Petropavlovsk-Kamchatsky.",
+    "Sem relatos de danos ou vítimas na primeira hora.",
+    "O USGS não indicou risco de tsunami."
+   ],
+   "fonte": "USGS via GSM Global News (28/11)",
+   "url": "https://gsmglobalnews.com/article/d20261128-kamchatkaquake1.html",
+   "rotulo": "Sismo Kamchatka",
+   "lado": "l"
   }
  ]
 }
@@ -1286,6 +1287,7 @@ footer{border-top:1px solid var(--line)}
   }
 })();
 </script>
+
 
 
 
