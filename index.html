@@ -35,6 +35,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -684,10 +685,9 @@ footer{border-top:1px solid var(--line)}
   </footer>
 </div>
 
-<script type="application/json" id="dados">
-{
- "atualizado": "2026-12-01T04:30:00+01:00",
- "manchete": "deslizamento mata quatro nas filipinas, juiz de fora segue em alerta e o niño 3.4 sobe a +2,4 °C",
+<script type="application/json" id="dados">{
+ "atualizado": "2026-12-01T10:30:00+01:00",
+ "manchete": "deslizamento mata quatro nas filipinas, sismo de 6,8 fere sete no méxico e o sul do brasil tem alerta de tempestade",
  "eventos": [
   {
    "id": "peru-equador",
@@ -714,43 +714,64 @@ footer{border-top:1px solid var(--line)}
    "id": "parana-temporal",
    "tipo": "enchente",
    "gravidade": "critico",
-   "titulo": "Chuvas já afetam 33 mil pessoas em 66 cidades do Paraná",
+   "titulo": "Paraná soma 33 mil afetados; Sul tem novo alerta de tempestade",
    "local": "Sudoeste, oeste e Região de Curitiba, Paraná, Brasil",
-   "data": "2026-11-29",
+   "data": "2026-12-01",
    "lat": -25.9,
    "lon": -53.0,
-   "resumo": "O boletim mais recente da Defesa Civil soma mais de 33 mil afetados em 66 cidades do Paraná. Seis pessoas morreram desde segunda (23/11).",
+   "resumo": "O boletim mais recente da Defesa Civil soma mais de 33 mil afetados em 66 cidades do Paraná, com seis mortes desde 23/11. Nesta terça (1º/12), o Inmet emitiu alerta laranja de tempestade para 750 cidades do Sul e de MS.",
    "pontos": [
-    "Mais de 33 mil afetados em 66 cidades, contra 22 mil em 59 no boletim de 26/11.",
-    "3.448 desalojados em casas de parentes e 273 desabrigados em abrigos públicos.",
-    "O estado enviou 3.500 itens de ajuda a Verê, Ampére e Nova Esperança do Sudoeste.",
-    "Ampére é a cidade mais atingida: 4,7 mil afetados e cerca de 500 casas danificadas."
+    "Mais de 33 mil afetados em 66 cidades; 3.448 desalojados e 273 desabrigados.",
+    "Ampére é a cidade mais atingida: 4,7 mil afetados e cerca de 500 casas danificadas.",
+    "Inmet (1º/12, 9h07 às 23h59): alerta laranja em RS, SC, PR e MS, com até 100 mm de chuva.",
+    "Rajadas de 60 a 100 km/h e granizo; risco de queda de árvores e falta de luz."
    ],
-   "fonte": "Defesa Civil do Paraná via Agora Litoral (29/11) e BandNews FM Curitiba (26/11)",
-   "url": "https://agoralitoral.com.br/2026/11/29/defesa-civil-e-igreja-unem-forcas-para-ajudar-desalojados-no-parana/",
-   "rotulo": "Chuva no PR",
+   "fonte": "Defesa Civil do Paraná via Agora Litoral (29/11); Inmet via ND+ (1º/12)",
+   "url": "https://ndmais.com.br/tempo/tempestades-ate-100-mm-chuva-750-cidades-4-estados-terca-1o/",
+   "rotulo": "Chuva no Sul",
    "lado": "t"
   },
   {
    "id": "catanduanes-deslizamento",
    "tipo": "enchente",
    "gravidade": "alto",
-   "titulo": "Deslizamento soterra casa e mata quatro nas Filipinas",
+   "titulo": "Deslizamento mata quatro, entre eles um bebê, nas Filipinas",
    "local": "Viga, Catanduanes, Filipinas",
    "data": "2026-12-01",
    "lat": 13.87,
    "lon": 124.31,
-   "resumo": "Um deslizamento causado por chuva contínua atingiu uma casa em Viga, na ilha de Catanduanes, e matou quatro pessoas nesta terça (1º/12). A província está em alerta vermelho de chuva do Pagasa.",
+   "resumo": "Um deslizamento causado por chuva contínua atingiu duas casas em Viga, na ilha de Catanduanes, e matou quatro pessoas nesta terça (1º/12). A província está em alerta vermelho de chuva do Pagasa.",
    "pontos": [
-    "Oito pessoas ficaram presas; quatro morreram e quatro foram resgatadas feridas.",
-    "Alerta vermelho de chuva (aviso nº 9, 5h) em Catanduanes; laranja em partes de Camarines Sur e Norte.",
-    "Uma linha de cisalhamento traz chuva ao centro e sul de Luzon, incluindo a região de Bicol.",
-    "Aulas presenciais suspensas em toda a província; enchentes em Santa Teresa e Bagamanoc."
+    "Quatro mortas, entre elas um bebê de 3 meses; quatro feridos, de 9 a 50 anos, foram resgatados.",
+    "Duas casas de famílias de agricultores foram atingidas em Ogbong, Viga, antes do amanhecer.",
+    "A estrada nacional entre Viga e Gigmoto ficou bloqueada por deslizamentos e enchentes.",
+    "Alerta vermelho de chuva em Catanduanes; uma linha de cisalhamento traz chuva ao centro e sul de Luzon."
    ],
-   "fonte": "Polícia de Viga via GMA News; Pagasa via Astig (1º/12)",
-   "url": "https://gmanetwork.com/news/topstories/regions/1011261/3-dead-1-missing-in-viga-catanduanes-landslide/story",
+   "fonte": "Polícia de Viga via Daily Tribune e GMA News; Pagasa via Astig (1º/12)",
+   "url": "https://tribune.net.ph/2026/12/01/3-month-old-baby-3-others-dead-in-catanduanes-landslide",
    "rotulo": "Deslize Filipinas",
    "lado": "t"
+  },
+  {
+   "id": "chiapas-m68",
+   "tipo": "terremoto",
+   "gravidade": "alto",
+   "titulo": "Terremoto de magnitude 6,8 fere sete no sul do México",
+   "local": "Perto de Nueva Palestina, Chiapas, México",
+   "data": "2026-11-30",
+   "lat": 16.9,
+   "lon": -92.4,
+   "resumo": "Um terremoto de magnitude 6,8 atingiu Chiapas, no sul do México, na manhã de segunda (30/11). Sete pessoas ficaram feridas e escolas e igrejas tiveram danos.",
+   "pontos": [
+    "Magnitude 6,8 às 7h36 (hora local), a 138,6 km de profundidade, segundo o USGS.",
+    "Sete feridos, quatro atendidos em hospitais de Tuxtla Gutiérrez; nenhuma morte relatada.",
+    "Escolas de pelo menos 11 municípios com danos; telhas de igreja caíram em San Andrés Larráinzar.",
+    "O tremor foi sentido na Cidade do México; a Pemex parou por precaução a refinaria de Salina Cruz."
+   ],
+   "fonte": "USGS e Proteção Civil do México via The Nation (30/11)",
+   "url": "https://www.nationthailand.com/news/world/40074122",
+   "rotulo": "Sismo Chiapas",
+   "lado": "l"
   },
   {
    "id": "ciclone-sc",
@@ -919,31 +940,9 @@ footer{border-top:1px solid var(--line)}
    "url": "https://es.ara.cat/el-tiempo/cambios-momento-empezar-diciembre_1_5928690.html",
    "rotulo": "Frio na Catalunha",
    "lado": "t"
-  },
-  {
-   "id": "kamchatka-m67",
-   "tipo": "terremoto",
-   "gravidade": "moderado",
-   "titulo": "Sismo de magnitude 6,7 atinge Kamchatka, sem alerta de tsunami",
-   "local": "Perto de Yelizovo, Kamchatka, Rússia",
-   "data": "2026-11-28",
-   "lat": 53.72,
-   "lon": 158.08,
-   "resumo": "Um terremoto de magnitude 6,7 atingiu a península de Kamchatka, na Rússia, neste sábado (28/11). O tremor foi profundo e não há ameaça de tsunami.",
-   "pontos": [
-    "Magnitude 6,7 às 13h15 UTC (28/11), a 188 km de profundidade.",
-    "Epicentro a cerca de 62 km de Yelizovo e 87 km de Petropavlovsk-Kamchatsky.",
-    "Sem relatos de danos ou vítimas na primeira hora.",
-    "O USGS não indicou risco de tsunami."
-   ],
-   "fonte": "USGS via GSM Global News (28/11)",
-   "url": "https://gsmglobalnews.com/article/d20261128-kamchatkaquake1.html",
-   "rotulo": "Sismo Kamchatka",
-   "lado": "l"
   }
  ]
-}
-</script>
+}</script>
 
 <script>
 (function(){
@@ -1298,11 +1297,6 @@ footer{border-top:1px solid var(--line)}
   }
 })();
 </script>
-
-
-
-</body></html>
-
 
 </body>
 </html>
