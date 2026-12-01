@@ -34,6 +34,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -448,7 +449,7 @@ footer{border-top:1px solid var(--line)}
     <div class="lbl">Monitoramento de fenômenos naturais · plantão a cada 6 horas · sismos ao vivo</div>
     <h1>O planeta hoje: <span id="headline"></span></h1>
     <div class="counts" id="counts"></div>
-    <p>Clique nos ícones do mapa ou nos cartões do plantão para ver os detalhes. Os pontos redondos mostram os impactos previstos do El Niño 2026–27, que está a <b id="nino-val" style="color:var(--hot)">+3,3 °C</b> no Pacífico.</p>
+    <p>Clique nos ícones do mapa ou nos cartões do plantão para ver os detalhes. Os pontos redondos mostram os impactos previstos do El Niño 2026–27, que está a <b id="nino-val" style="color:var(--hot)">+2,4 °C</b> no Pacífico.</p>
     <div class="globe" aria-hidden="true">
       <div class="g-sphere"></div>
       <div class="g-hot"></div>
@@ -565,9 +566,9 @@ footer{border-top:1px solid var(--line)}
     <article class="panel bull">
       <header><h3>Boletim oceânico</h3><span class="sev r">Extremo</span></header>
       <div class="kv">
-        <span>Niño 3.4 · CPC, boletim 16/11</span><b class="h">+2,2°</b>
-        <span>Niño 3 · CPC, boletim 16/11</span><b class="h">+3,4°</b>
-        <span>Niño 1+2 · CPC, boletim 16/11</span><b class="h">+4,6°</b>
+        <span>Niño 3.4 · CPC, boletim 30/11</span><b class="h">+2,4°</b>
+        <span>Niño 3 · CPC, boletim 30/11</span><b class="h">+3,9°</b>
+        <span>Niño 1+2 · CPC, boletim 30/11</span><b class="h">+5,2°</b>
         <span>Niño 3.4 · IRI, semana 14/10</span><b class="h">+3,3°</b>
       </div>
       <p>Anomalias em °C sobre a média 1991–2020. A NOAA CPC e o IRI usam produtos de temperatura do mar diferentes, por isso os valores do Niño 3.4 divergem.</p>
@@ -650,6 +651,7 @@ footer{border-top:1px solid var(--line)}
   <section id="noticias" class="panel card" aria-label="Notícias">
     <div class="sechead"><h2>Notícias do El Niño</h2><span class="lbl">Set–nov 2026</span></div>
     <div class="feed">
+      <div class="item"><time datetime="2026-11-30">30 NOV</time><div><h3>Niño 3.4 sobe a +2,4 °C; Niño 1+2 chega a +5,2 °C</h3><p>Atualização semanal do CPC de 30/11: Niño 3.4 a +2,4 °C, Niño 3 a +3,9 °C e Niño 1+2 a +5,2 °C. Niño 4 fica em +0,3 °C.</p></div></div>
       <div class="item"><time datetime="2026-11-16">16 NOV</time><div><h3>Niño 3.4 recua a +2,2 °C; Niño 3 cai a +3,4 °C</h3><p>Atualização semanal do CPC de 16/11: Niño 3.4 a +2,2 °C, Niño 3 a +3,4 °C e Niño 1+2 a +4,6 °C. Niño 4 fica em 0,0 °C.</p></div></div>
       <div class="item"><time datetime="2026-11-12">12 NOV</time><div><h3>NOAA reduz para cerca de 60% a chance de El Niño recorde</h3><p>Boletim mensal do CPC de 12/11: El Niño segue se fortalecendo, com mais de 79% de chance de forte a muito forte até jan–mar 2027, e deve começar a enfraquecer no início de 2027. A chance de superar todos os eventos desde 1950 caiu de 83% para cerca de 60% em out–dez e nov–jan; a imprensa cita mais de 30% de chance de La Niña em jun–ago 2027.</p></div></div>
       <div class="item"><time datetime="2026-11-09">09 NOV</time><div><h3>Niño 3.4 recua a +2,3 °C; Niño 1+2 sobe a +4,7 °C</h3><p>Atualização semanal do CPC de 09/11 (índices relativos): Niño 3.4 a +2,3 °C e Niño 1+2 a +4,7 °C. O índice RONI de ago–out chegou a +2,0 °C, um décimo abaixo de 1997–98 no mesmo ponto.</p></div></div>
@@ -684,8 +686,8 @@ footer{border-top:1px solid var(--line)}
 
 <script type="application/json" id="dados">
 {
- "atualizado": "2026-11-30T22:30:00+01:00",
- "manchete": "juiz de fora entra em alerta máximo para deslizamentos, equador passa de 136 mil afetados e o st. johns segue acima do recorde",
+ "atualizado": "2026-12-01T04:30:00+01:00",
+ "manchete": "deslizamento mata quatro nas filipinas, juiz de fora segue em alerta e o niño 3.4 sobe a +2,4 °C",
  "eventos": [
   {
    "id": "peru-equador",
@@ -730,22 +732,43 @@ footer{border-top:1px solid var(--line)}
    "lado": "t"
   },
   {
+   "id": "catanduanes-deslizamento",
+   "tipo": "enchente",
+   "gravidade": "alto",
+   "titulo": "Deslizamento soterra casa e mata quatro nas Filipinas",
+   "local": "Viga, Catanduanes, Filipinas",
+   "data": "2026-12-01",
+   "lat": 13.87,
+   "lon": 124.31,
+   "resumo": "Um deslizamento causado por chuva contínua atingiu uma casa em Viga, na ilha de Catanduanes, e matou quatro pessoas nesta terça (1º/12). A província está em alerta vermelho de chuva do Pagasa.",
+   "pontos": [
+    "Oito pessoas ficaram presas; quatro morreram e quatro foram resgatadas feridas.",
+    "Alerta vermelho de chuva (aviso nº 9, 5h) em Catanduanes; laranja em partes de Camarines Sur e Norte.",
+    "Uma linha de cisalhamento traz chuva ao centro e sul de Luzon, incluindo a região de Bicol.",
+    "Aulas presenciais suspensas em toda a província; enchentes em Santa Teresa e Bagamanoc."
+   ],
+   "fonte": "Polícia de Viga via GMA News; Pagasa via Astig (1º/12)",
+   "url": "https://gmanetwork.com/news/topstories/regions/1011261/3-dead-1-missing-in-viga-catanduanes-landslide/story",
+   "rotulo": "Deslize Filipinas",
+   "lado": "t"
+  },
+  {
    "id": "ciclone-sc",
    "tipo": "enchente",
    "gravidade": "alto",
-   "titulo": "Juiz de Fora entra em alerta máximo após 232 ocorrências",
+   "titulo": "Juiz de Fora segue em alerta; Inmet prevê tempestade nesta terça",
    "local": "Juiz de Fora (MG), São Paulo e Rio de Janeiro, Brasil",
-   "data": "2026-11-30",
+   "data": "2026-12-01",
    "lat": -21.76,
    "lon": -43.35,
-   "resumo": "Juiz de Fora (MG) está em alerta máximo para deslizamentos, com 232 ocorrências e 65 imóveis interditados após o novembro mais chuvoso da sua história. O Inmet prevê nova tempestade na terça (1º/12).",
+   "resumo": "Juiz de Fora (MG) segue em alerta para deslizamentos, com 232 ocorrências e 65 imóveis interditados após o novembro mais chuvoso da sua história. O Inmet mantém alerta de tempestade para esta terça (1º/12).",
    "pontos": [
-    "Novembro já passa de 450 mm, recorde da cidade; 117 mm caíram em cerca de 3 h na madrugada de domingo (29/11).",
-    "Rio Paraibuna chegou a 4 m no temporal e estava a 3,31 m na segunda (30/11), mais que o dobro do normal (1,40 m).",
-    "Quatro escolas municipais com aulas suspensas e seis linhas de ônibus desviadas nesta segunda.",
-    "Inmet: alerta de tempestade para terça, com até 50 mm no dia, ventos de 40 a 60 km/h e granizo."
+    "Novembro já passa de 450 mm, recorde da cidade; 117 mm caíram em cerca de 3 h no domingo (29/11).",
+    "Rio Paraibuna estava a 3,31 m na segunda (30/11), mais que o dobro do normal (1,40 m).",
+    "Inmet: tempestade na terça, com até 50 mm no dia, 20 a 30 mm por hora, ventos de 40 a 60 km/h e granizo.",
+    "A Defesa Civil de SP mantém alerta de chuva persistente em todo o estado até terça (1º/12)."
    ],
-   "fonte": "Defesa Civil de Juiz de Fora e Inmet via Tribuna de Minas e De Fato (30/11)",
+   "fonte": "Defesa Civil de Juiz de Fora e Inmet via Tribuna de Minas e Acessa.com (30/11); Defesa Civil de SP via Viletim (30/11)",
    "url": "https://tribunademinas.com.br/noticias/cidade/30-11-2026/video-rio-paraibuna-esta-com-mais-que-o-dobro-do-nivel-normal-apos-temporal-em-juiz-de-fora.html",
    "rotulo": "Chuva no Sudeste",
    "lado": "r"
@@ -880,21 +903,21 @@ footer{border-top:1px solid var(--line)}
    "id": "charles-leste",
    "tipo": "outro",
    "gravidade": "moderado",
-   "titulo": "Catalunha fecha novembro com neblina; frio volta no fim de semana",
+   "titulo": "Catalunha começa dezembro com neblina e máximas de 10 a 15 °C",
    "local": "Catalunha e Pireneus, Espanha",
-   "data": "2026-11-30",
+   "data": "2026-12-01",
    "lat": 41.5,
    "lon": 1.6,
-   "resumo": "A segunda-feira (30/11) será seca na Catalunha, com neblina pela manhã no oeste e no litoral. O frio deve voltar no primeiro fim de semana de dezembro.",
+   "resumo": "A terça (1º/12) será calma e seca na Catalunha, com nuvens baixas e neblina persistente no oeste. O frio e a instabilidade podem voltar no fim de semana.",
    "pontos": [
-    "Neblina pela manhã nas comarcas do oeste e no litoral, enfraquecendo ao meio-dia.",
-    "Possível chuvisco fraco à tarde na Costa Brava; tramontana moderada no nordeste.",
-    "Quinta (3/12): neve no Pirineu ocidental.",
-    "Sexta e sábado (4 e 5/12): temperaturas abaixo da média, chuva e possível neve."
+    "Máximas em queda, entre 10 e 15 °C em boa parte da Catalunha nesta terça.",
+    "Neblina pela manhã no Ponent e nuvens aumentando à tarde no norte.",
+    "Resto da semana: nuvens e neblina, quase sem chuva; muita neblina nos Pireneus.",
+    "Fim de semana: possível bolsão de ar frio, com pancadas e mais neve nos Pireneus (ainda incerto)."
    ],
-   "fonte": "Previsão do El Nacional (29/11)",
-   "url": "https://www.elnacional.cat/ca/temps-avui/temps-catalunya-dilluns-30-novembre-novembre-acomiada-nuvols-algun-plugim-fred-cru-podria-tornar-desembre_1732865_102.html",
-   "rotulo": "Neblina Catalunha",
+   "fonte": "Previsão do Ara (30/11)",
+   "url": "https://es.ara.cat/el-tiempo/cambios-momento-empezar-diciembre_1_5928690.html",
+   "rotulo": "Frio na Catalunha",
    "lado": "t"
   },
   {
@@ -1277,6 +1300,8 @@ footer{border-top:1px solid var(--line)}
 </script>
 
 
+
+</body></html>
 
 
 </body>
