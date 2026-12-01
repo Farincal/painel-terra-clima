@@ -37,6 +37,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -686,51 +687,94 @@ footer{border-top:1px solid var(--line)}
   </footer>
 </div>
 
-<script type="application/json" id="dados">{
- "atualizado": "2026-12-01T16:30:00+01:00",
- "manchete": "sul do brasil entra em alerta vermelho de tempestade, deslizamento mata quatro nas filipinas e sismo de 6,8 fere sete no méxico",
+<script type="application/json" id="dados">
+{
+ "atualizado": "2026-12-01T22:30:00+01:00",
+ "manchete": "temporais matam três no interior de são paulo, chuva extrema alaga los angeles e el niño já soma 36 mortes no equador",
  "eventos": [
-  {
-   "id": "peru-equador",
-   "tipo": "enchente",
-   "gravidade": "critico",
-   "titulo": "El Niño já afeta mais de 136 mil no Equador; 28 rios seguem fora do leito",
-   "local": "Manta (Equador) e Piura (Peru)",
-   "data": "2026-11-30",
-   "lat": -3.1,
-   "lon": -80.7,
-   "resumo": "As chuvas ligadas ao El Niño já mataram 35 pessoas e afetaram mais de 136 mil no Equador desde agosto, segundo a SNGR. Em Piura, no Peru, mais de 2.000 famílias foram atingidas e uma mulher morreu sem socorro.",
-   "pontos": [
-    "Equador: 35 mortos e 136.368 afetados ou damnificados desde 29/8 (SNGR via EFE, 30/11).",
-    "28 rios e esteros transbordados nesta segunda (30/11, 7h): 16 em Guayas e 12 em Los Ríos; outros 9 em elevação.",
-    "36.120 casas com danos e 134 destruídas; 55 pontes e 48 centros de saúde afetados.",
-    "Piura: mais de 2.000 famílias afetadas (Indeci); uma mulher de 68 anos morreu porque a ambulância não chegou."
-   ],
-   "fonte": "SNGR via EFE/Infobae e Radio Centro (30/11); Indeci via La República (28/11)",
-   "url": "https://www.infobae.com/america/agencias/2026/11/30/fenomeno-de-el-nino-en-ecuador-deja-35-fallecidos-y-mas-de-136000-afectados-desde-agosto/",
-   "rotulo": "Chuva Peru/Equador",
-   "lado": "l"
-  },
   {
    "id": "parana-temporal",
    "tipo": "enchente",
    "gravidade": "critico",
-   "titulo": "Sul em alerta vermelho de tempestade; Paraná soma 33 mil afetados",
+   "titulo": "Sul em alerta de tempestade; ciclone deve se formar nesta quarta",
    "local": "Sudoeste, oeste e Região de Curitiba, Paraná, Brasil",
    "data": "2026-12-01",
    "lat": -25.9,
    "lon": -53.0,
-   "resumo": "O Inmet elevou para vermelho (grande perigo) o aviso de tempestade no oeste, sudoeste, norte e centro do Paraná, no oeste de Santa Catarina e no noroeste do Rio Grande do Sul nesta terça (1º/12). O estado já soma mais de 33 mil afetados em 66 cidades e seis mortes desde 23/11.",
+   "resumo": "O Sul do Brasil segue sob alerta de tempestade com granizo e ventos de até 100 km/h, e um ciclone deve se consolidar nesta quarta (2/12) com uma frente fria. O Paraná já soma mais de 33 mil afetados e seis mortes desde 23/11.",
    "pontos": [
-    "Aviso vermelho do Inmet (1º/12): grande volume de chuva, granizo e rajadas de vento no Sul.",
-    "Paraná: mais de 33 mil afetados em 66 cidades; 3.448 desalojados e 273 desabrigados.",
-    "Quarta (2/12): alerta laranja em 1.024 cidades de PR, SP, MS, MG e GO, com 50 a 100 mm/dia e ventos de 60 a 100 km/h.",
-    "Segunda (30/11): granizo destelhou casas em Nova Veneza e cobriu a Serra do Rio do Rastro (SC)."
+    "Inmet: aviso vermelho (grande perigo) no oeste do PR, oeste de SC e noroeste do RS nesta terça (1º/12).",
+    "Ciclone e frente fria: até 90 mm em 24 h, mais chuva no oeste do Paraná; pior na manhã de quarta (2/12).",
+    "Defesa Civil de SC emitiu alertas de temporal com raios, vendaval e granizo ao longo da tarde de terça.",
+    "Paraná: mais de 33 mil afetados em 66 cidades; 3.448 desalojados e 273 desabrigados."
    ],
-   "fonte": "Inmet via Diário de Suzano e Revista Fórum (1º/12); Defesa Civil do Paraná via Agora Litoral (29/11); TV BV (30/11)",
-   "url": "https://www.diariodesuzano.com.br/nacional/2026/12/01/inmet-mantem-aviso-de-grande-perigo-para-tempestades-na-regiao-sul.html",
+   "fonte": "Inmet via Diário de Suzano e TV Sim Brasil (1º/12); ND Mais (1º/12); Defesa Civil de SC (1º/12); Defesa Civil do PR via Agora Litoral (29/11)",
+   "url": "https://ndmais.com.br/tempo/primeiro-ciclone-de-dezembro-avanca-sobre-3-estados-nas-proximas-24-horas-com-chuva-de-ate-90-mm-rajadas-acima-de-60-km-h-e-risco-de-granizo/",
    "rotulo": "Chuva no Sul",
    "lado": "t"
+  },
+  {
+   "id": "ciclone-sc",
+   "tipo": "enchente",
+   "gravidade": "critico",
+   "titulo": "Temporais matam três no interior de São Paulo",
+   "local": "Jaú, Lins e interior de São Paulo; Juiz de Fora (MG), Brasil",
+   "data": "2026-12-01",
+   "lat": -22.3,
+   "lon": -48.6,
+   "resumo": "Enxurradas mataram três pessoas no interior de São Paulo, em Jaú e perto de Lins, após temporais na segunda (30/11). Em Minas, Juiz de Fora segue em alerta depois do novembro mais chuvoso da sua história.",
+   "pontos": [
+    "Jaú: 105 mm em 24 horas; um homem arrastado pela água morreu e 136 pessoas de 34 casas ficaram desalojadas.",
+    "Perto de Lins: dois trabalhadores morreram ao serem levados pela água com seus carros numa estrada rural.",
+    "Rio Piracicaba passou de 5 m; cerca de 50 pessoas deixaram suas casas em Guarulhos.",
+    "Juiz de Fora: novembro passa de 450 mm, recorde; 232 ocorrências e 65 imóveis interditados."
+   ],
+   "fonte": "The Rio Times (1º/12); Defesa Civil de Juiz de Fora via Tribuna de Minas (30/11)",
+   "url": "https://www.riotimesonline.com/storm-kills-three-inland-sao-paulo-state",
+   "rotulo": "Chuva em SP/MG",
+   "lado": "r"
+  },
+  {
+   "id": "peru-equador",
+   "tipo": "enchente",
+   "gravidade": "critico",
+   "titulo": "El Niño já deixa 36 mortos e 136 mil afetados no Equador",
+   "local": "Manta (Equador) e Piura (Peru)",
+   "data": "2026-12-01",
+   "lat": -3.1,
+   "lon": -80.7,
+   "resumo": "As chuvas ligadas ao El Niño já mataram 36 pessoas e afetaram mais de 136 mil no Equador desde agosto, segundo a SNGR. Em Piura, no Peru, mais de 2.000 famílias foram atingidas.",
+   "pontos": [
+    "Equador: 36 mortos, 23 feridos e 136.384 afetados desde 29/8 (SNGR via EFE, 30/11).",
+    "57.829 damnificados; 36.121 casas com danos e 136 destruídas; 55 pontes afetadas.",
+    "Províncias mais atingidas: Guayas (36.193), Esmeraldas (30.911) e Los Ríos (25.321).",
+    "Piura: mais de 2.000 famílias afetadas (Indeci); uma mulher de 68 anos morreu porque a ambulância não chegou."
+   ],
+   "fonte": "SNGR via EFE/Infobae (30/11) e El Comercio (1º/12); Indeci via La República (28/11)",
+   "url": "https://www.infobae.com/america/agencias/2026/12/01/fenomeno-de-el-nino-en-ecuador-deja-36-fallecidos-y-mas-de-136000-afectados-desde-agosto/",
+   "rotulo": "Chuva Peru/Equador",
+   "lado": "l"
+  },
+  {
+   "id": "california-tempestade",
+   "tipo": "enchente",
+   "gravidade": "critico",
+   "titulo": "Chuva extrema alaga Los Angeles; áreas queimadas são retiradas",
+   "local": "Los Angeles, Ventura e Santa Barbara, Califórnia, Estados Unidos",
+   "data": "2026-12-01",
+   "lat": 34.1,
+   "lon": -118.4,
+   "resumo": "Uma tempestade forte despejou mais de 7 polegadas (178 mm) de chuva nas montanhas de Santa Monica nesta terça (1º/12) e provocou resgates na água em Los Angeles. Moradores de áreas queimadas por incêndios foram retirados por risco de deslizamento de lama.",
+   "pontos": [
+    "Mais de 7 pol. (178 mm) nas montanhas de Santa Monica e 3 a 5 pol. (76 a 127 mm) em grande parte da região (NWS, 9h).",
+    "Risco de enchente nível 4 de 4; o WPC fala em possíveis impactos catastróficos de enxurrada.",
+    "Ordem de saída para cerca de 215 imóveis em áreas queimadas, como Pacific Palisades e Sylmar.",
+    "Duas pessoas resgatadas após uma carreta cair de um viaduto em água corrente; Universal Studios fechou."
+   ],
+   "fonte": "NWS e AP via FinChannel e WSLS (1º/12); weather.com (1º/12)",
+   "url": "https://weather.com/2026/12/01/news/weather/liveblogs/live-updates-southern-california-catastrophic-flooding",
+   "rotulo": "Chuva em LA",
+   "lado": "l"
   },
   {
    "id": "catanduanes-deslizamento",
@@ -773,27 +817,6 @@ footer{border-top:1px solid var(--line)}
    "url": "https://www.nationthailand.com/news/world/40074122",
    "rotulo": "Sismo Chiapas",
    "lado": "l"
-  },
-  {
-   "id": "ciclone-sc",
-   "tipo": "enchente",
-   "gravidade": "alto",
-   "titulo": "Juiz de Fora segue em alerta; Inmet prevê tempestade nesta terça",
-   "local": "Juiz de Fora (MG), São Paulo e Rio de Janeiro, Brasil",
-   "data": "2026-12-01",
-   "lat": -21.76,
-   "lon": -43.35,
-   "resumo": "Juiz de Fora (MG) segue em alerta para deslizamentos, com 232 ocorrências e 65 imóveis interditados após o novembro mais chuvoso da sua história. O Inmet mantém alerta de tempestade para esta terça (1º/12).",
-   "pontos": [
-    "Novembro já passa de 450 mm, recorde da cidade; 117 mm caíram em cerca de 3 h no domingo (29/11).",
-    "Rio Paraibuna estava a 3,31 m na segunda (30/11), mais que o dobro do normal (1,40 m).",
-    "Inmet: tempestade na terça, com até 50 mm no dia, 20 a 30 mm por hora, ventos de 40 a 60 km/h e granizo.",
-    "A Defesa Civil de SP mantém alerta de chuva persistente em todo o estado até terça (1º/12)."
-   ],
-   "fonte": "Defesa Civil de Juiz de Fora e Inmet via Tribuna de Minas e Acessa.com (30/11); Defesa Civil de SP via Viletim (30/11)",
-   "url": "https://tribunademinas.com.br/noticias/cidade/30-11-2026/video-rio-paraibuna-esta-com-mais-que-o-dobro-do-nivel-normal-apos-temporal-em-juiz-de-fora.html",
-   "rotulo": "Chuva no Sudeste",
-   "lado": "r"
   },
   {
    "id": "flinders-incendio",
@@ -922,7 +945,8 @@ footer{border-top:1px solid var(--line)}
    "lado": "t"
   }
  ]
-}</script>
+}
+</script>
 
 <script>
 (function(){
@@ -1278,9 +1302,6 @@ footer{border-top:1px solid var(--line)}
 })();
 </script>
 
-
-
-</body></html>
 
 </body>
 </html>
