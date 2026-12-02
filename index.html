@@ -40,6 +40,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -689,28 +690,27 @@ footer{border-top:1px solid var(--line)}
   </footer>
 </div>
 
-<script type="application/json" id="dados">
-{
- "atualizado": "2026-12-02T10:30:00+01:00",
- "manchete": "ciclone avança sobre o sul do brasil, idoso é dado como morto em fluxo de lama na califórnia e el niño já soma 36 mortes no equador",
+<script type="application/json" id="dados">{
+ "atualizado": "2026-12-02T16:30:00+01:00",
+ "manchete": "tempestade perde força na califórnia após deixar um morto, temporais atingem 2,4 mil no rio grande do sul e el niño já soma 36 mortes no equador",
  "eventos": [
   {
    "id": "parana-temporal",
    "tipo": "enchente",
    "gravidade": "critico",
-   "titulo": "Ciclone avança sobre o Sul com alerta de tempestade nesta quarta",
-   "local": "Sudoeste, oeste e Região de Curitiba, Paraná, Brasil",
+   "titulo": "Ciclone traz temporais ao Sul; RS soma 2,4 mil afetados",
+   "local": "Paraná, Santa Catarina e Rio Grande do Sul, Brasil",
    "data": "2026-12-02",
    "lat": -25.9,
    "lon": -53.0,
-   "resumo": "Um ciclone extratropical ligado a uma frente fria traz temporais ao Sul do Brasil nesta quarta (2/12), com alerta de perigo do Inmet no RS e no sul de SC. O Paraná já soma mais de 33 mil afetados e seis mortes desde 23/11.",
+   "resumo": "Um ciclone extratropical ligado a uma frente fria traz temporais ao Sul do Brasil nesta quarta (2/12), com alerta de perigo do Inmet no RS e no sul de SC. No RS, vendavais e granizo já afetaram 2.466 pessoas em 20 cidades desde domingo.",
    "pontos": [
     "Inmet: alerta de perigo no RS e no sul de SC, com chuva de 30 a 60 mm/h, ventos de 60 a 100 km/h e granizo.",
-    "Temporais mais fortes na manhã de quarta no oeste de SC e do PR; até 90 mm em 24 horas no oeste do Paraná.",
+    "RS (Defesa Civil, 2/12): 2.466 afetados em 20 cidades, 45 casas destelhadas, 1 ferido e nenhuma morte; Estrela tem 2.010 afetados.",
     "Nove estados do Centro-Sul em alerta; 40 a 100 mm até sexta (4/12), com risco de cheias em solo já encharcado.",
-    "Paraná: mais de 33 mil afetados em 66 cidades; 3.448 desalojados e 273 desabrigados."
+    "Paraná: mais de 33 mil afetados em 66 cidades e seis mortes desde 23/11."
    ],
-   "fonte": "Inmet via Mix Vale (2/12) e ND Mais (1º/12); Defesa Civil do PR via Agora Litoral (29/11)",
+   "fonte": "Inmet via Mix Vale (2/12); Defesa Civil do RS via Agora RS (2/12); Defesa Civil do PR via Agora Litoral (29/11)",
    "url": "https://www.mixvale.com.br/2026/12/02/inmet-emite-alertas-de-tempestade-no-sul-por-ciclone-extratropical/",
    "rotulo": "Ciclone no Sul",
    "lado": "t"
@@ -761,20 +761,20 @@ footer{border-top:1px solid var(--line)}
    "id": "california-tempestade",
    "tipo": "enchente",
    "gravidade": "critico",
-   "titulo": "Tempestade na Califórnia: idoso é dado como morto após fluxo de lama",
+   "titulo": "Tempestade perde força na Califórnia após deixar um morto",
    "local": "Los Angeles, Ventura e Santa Barbara, Califórnia, Estados Unidos",
-   "data": "2026-12-01",
+   "data": "2026-12-02",
    "lat": 34.1,
    "lon": -118.4,
-   "resumo": "Um homem de 72 anos é dado como morto após um fluxo de lama invadir sua casa em Lake Sherwood, no condado de Ventura, na terça (1º/12). A tempestade despejou de 127 a 229 mm de chuva em partes do sul da Califórnia.",
+   "resumo": "A tempestade que inundou o sul da Califórnia perdeu força nesta quarta (2/12), segundo o NWS. Um homem de 72 anos é dado como morto após um fluxo de lama invadir sua casa em Lake Sherwood, no condado de Ventura.",
    "pontos": [
-    "A busca virou operação de recuperação; o corpo ainda não havia sido encontrado (ABC7, 2/12).",
-    "5 a 9 pol. (127 a 229 mm) em Santa Barbara, Ventura e oeste de LA; Camarillo teve 121 mm.",
-    "Resgates na água em Thousand Oaks, Westlake Village, Santa Rosa Valley e Camarillo.",
-    "Alerta de enchente para mais de 26 milhões de pessoas no sul da Califórnia, sul de Nevada e partes do Arizona."
+    "Thousand Oaks recebeu quase 10 pol. (250 mm) em 24 horas; centro de LA somou 3,81 pol. (97 mm) em 48 horas.",
+    "Ordens de retirada para cerca de 217 imóveis perto da represa Santa Fe e do rio San Gabriel.",
+    "Mais de 6.600 imóveis sem luz; trechos da Pacific Coast Highway e da Freeway 710 fechados.",
+    "NWS prevê tempo seco a partir da manhã de quarta; chuva fraca possível na quinta e no domingo."
    ],
-   "fonte": "Bombeiros e xerife de Ventura via ABC7 (2/12) e NBC LA (1º/12); NWS via weather.com (1º/12)",
-   "url": "https://abc7.com/story/72-year-old-man-presumed-dead-debris-flow-ventura-county-amid-severe-storm-southern-california-officials-say/20108436/",
+   "fonte": "NWS e autoridades via Insurance Journal/Bloomberg (2/12); ABC7 (2/12)",
+   "url": "https://www.insurancejournal.com/news/west/2026/12/02/894229.htm",
    "rotulo": "Chuva em LA",
    "lado": "l"
   },
@@ -947,8 +947,7 @@ footer{border-top:1px solid var(--line)}
    "lado": "t"
   }
  ]
-}
-</script>
+}</script>
 
 <script>
 (function(){
@@ -1303,6 +1302,8 @@ footer{border-top:1px solid var(--line)}
   }
 })();
 </script>
+
+
 
 
 
