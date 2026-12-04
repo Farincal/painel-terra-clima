@@ -46,6 +46,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -697,9 +698,51 @@ footer{border-top:1px solid var(--line)}
 
 <script type="application/json" id="dados">
 {
- "atualizado": "2026-12-03T22:30:00+01:00",
- "manchete": "são paulo segue em alerta de tempestade até domingo, criança arrastada por enxurrada é achada morta em guararapes e el niño já soma 36 mortes no equador",
+ "atualizado": "2026-12-04T04:25:00+01:00",
+ "manchete": "ciclone bertrand ganha força no índico, nepal declara mortos 3.915 desaparecidos da enchente e são paulo segue em alerta de temporais até domingo",
  "eventos": [
+  {
+   "id": "bertrand",
+   "tipo": "ciclone",
+   "gravidade": "alto",
+   "titulo": "Ciclone Bertrand ganha força no Índico e pode chegar a 230 km/h",
+   "local": "Oceano Índico central, a leste de Diego Garcia",
+   "data": "2026-12-04",
+   "lat": -6.0,
+   "lon": 88.5,
+   "resumo": "O ciclone tropical Bertrand se intensifica rapidamente em alto-mar no Oceano Índico. O JTWC prevê ventos de pelo menos 230 km/h em cerca de dois dias, sem ameaça a terra por enquanto.",
+   "pontos": [
+    "4/12, 03h UTC: ventos de 140 km/h e pressão de 982 hPa, a 1.772 km a leste de Diego Garcia.",
+    "Move-se para oeste a 13 km/h; deve virar para sudoeste em cerca de 3 dias.",
+    "Intensificação rápida nas próximas 36 horas; ondas de até 8,5 m.",
+    "Na véspera (3/12), o sistema 05S tinha ventos de 35 nós (65 km/h)."
+   ],
+   "fonte": "JTWC via Zoom Earth e Cyclocane (3–4/12)",
+   "url": "https://zoom.earth/storms/bertrand-2027/",
+   "rotulo": "Ciclone Bertrand",
+   "lado": "r"
+  },
+  {
+   "id": "ciclone-sc",
+   "tipo": "enchente",
+   "gravidade": "critico",
+   "titulo": "SP em alerta de tempestade até domingo; chuvas já mataram 15",
+   "local": "Jaú, Lins e interior de São Paulo; Juiz de Fora (MG), Brasil",
+   "data": "2026-12-04",
+   "lat": -22.3,
+   "lon": -48.6,
+   "resumo": "A Defesa Civil de São Paulo mantém atenção para temporais até domingo (6/12), com risco de deslizamentos, alagamentos e granizo. Desde outubro, 15 pessoas morreram em ocorrências de chuva no estado.",
+   "pontos": [
+    "Sexta (4/12): calor e umidade podem gerar temporais isolados; sábado (5/12) tem os maiores acumulados no centro e leste.",
+    "Inmet: aviso laranja com 30 a 60 mm/h ou até 100 mm/dia e ventos de 60 a 100 km/h.",
+    "Guararapes: menino de 5 anos levado pela enxurrada foi achado morto; Canas tem 12 desabrigados e Maracaí, 14 famílias fora de casa.",
+    "70 alertas enviados até quarta (2/12): 28 por Cell Broadcast e 42 por SMS."
+   ],
+   "fonte": "Defesa Civil de SP via Agência SP (3/12); BS9 (3/12); Inmet via ISTOÉ (2/12)",
+   "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-mantem-atencao-para-chuvas/",
+   "rotulo": "Alerta em SP",
+   "lado": "r"
+  },
   {
    "id": "parana-temporal",
    "tipo": "enchente",
@@ -722,44 +765,23 @@ footer{border-top:1px solid var(--line)}
    "lado": "t"
   },
   {
-   "id": "ciclone-sc",
-   "tipo": "enchente",
-   "gravidade": "critico",
-   "titulo": "SP em alerta de tempestade até domingo; chuvas já mataram 15",
-   "local": "Jaú, Lins e interior de São Paulo; Juiz de Fora (MG), Brasil",
-   "data": "2026-12-03",
-   "lat": -22.3,
-   "lon": -48.6,
-   "resumo": "A Defesa Civil de São Paulo mantém alerta de tempestades até domingo (6/12), com risco de deslizamentos, alagamentos e granizo. Desde outubro, 15 pessoas morreram em ocorrências de chuva no estado, três delas em Jaú e Lins.",
-   "pontos": [
-    "Inmet: aviso laranja com 30 a 60 mm/h ou até 100 mm/dia e ventos de 60 a 100 km/h.",
-    "Quinta (3/12): chuva mais ampla e volumosa, sobretudo no leste; sexta (4/12) pancadas isoladas; sábado (5/12) volta a intensificar.",
-    "Guararapes: menino de 5 anos levado pela enxurrada em 28/11 foi achado morto na quarta (2/12); até então, a Defesa Civil enviou 70 alertas.",
-    "Lins: 130 mm na segunda (30/11) e dois mortos na estrada; em Socorro, a cheia do rio do Peixe atingiu 200 casas e 17 pontes."
-   ],
-   "fonte": "Defesa Civil de SP via BS9 e Click Guarulhos (3/12); Inmet via ISTOÉ (2/12); Meteored (2/12)",
-   "url": "https://www.bs9.com.br/2026/12/03/sp-esta-em-alerta-para-chuvas-ate-domingo-com-risco-de-deslizamentos.html",
-   "rotulo": "Alerta em SP",
-   "lado": "r"
-  },
-  {
    "id": "peru-equador",
    "tipo": "enchente",
    "gravidade": "critico",
-   "titulo": "El Niño já deixa 36 mortos e 136 mil afetados no Equador",
+   "titulo": "El Niño já deixa 36 mortos e 141 mil impactados no Equador",
    "local": "Manta (Equador) e Piura (Peru)",
-   "data": "2026-12-01",
+   "data": "2026-12-03",
    "lat": -3.1,
    "lon": -80.7,
-   "resumo": "As chuvas ligadas ao El Niño já mataram 36 pessoas e afetaram mais de 136 mil no Equador desde agosto, segundo a SNGR. Em Piura, no Peru, mais de 2.000 famílias foram atingidas.",
+   "resumo": "As chuvas ligadas ao El Niño já mataram 36 pessoas e impactaram quase 142 mil no Equador desde agosto, segundo a SNGR. Na quinta (3/12), 24 rios e córregos transbordaram em quatro províncias.",
    "pontos": [
-    "Equador: 36 mortos, 23 feridos e 136.384 afetados desde 29/8 (SNGR via EFE, 30/11).",
-    "57.829 damnificados; 36.121 casas com danos e 136 destruídas; 55 pontes afetadas.",
-    "Províncias mais atingidas: Guayas (36.193), Esmeraldas (30.911) e Los Ríos (25.321).",
-    "Piura: mais de 2.000 famílias afetadas (Indeci); uma mulher de 68 anos morreu porque a ambulância não chegou."
+    "Equador: 36 mortos, 23 feridos e 141.754 impactados de 29/8 a 1º/12 (SNGR, informe 118).",
+    "59.686 damnificados; 37.760 casas com danos e 147 destruídas.",
+    "3/12: 24 transbordamentos — 16 em Guayas, 6 em Los Ríos, 1 em El Oro e 1 em Santa Elena.",
+    "Piura (Peru): mais de 2.000 famílias afetadas (Indeci)."
    ],
-   "fonte": "SNGR via EFE/Infobae (30/11) e El Comercio (1º/12); Indeci via La República (28/11)",
-   "url": "https://www.infobae.com/america/agencias/2026/12/01/fenomeno-de-el-nino-en-ecuador-deja-36-fallecidos-y-mas-de-136000-afectados-desde-agosto/",
+   "fonte": "SNGR via Teleamazonas (1º/12) e El Comercio (3/12); Indeci via La República (28/11)",
+   "url": "https://www.elcomercio.com/actualidad/ecuador/ecuador-registra-24-desbordamientosen-cuatro-provincias/",
    "rotulo": "Chuva Peru/Equador",
    "lado": "l"
   },
@@ -785,6 +807,27 @@ footer{border-top:1px solid var(--line)}
    "lado": "l"
   },
   {
+   "id": "nepal-enchente",
+   "tipo": "enchente",
+   "gravidade": "alto",
+   "titulo": "Nepal declara mortos 3.915 desaparecidos da enchente de agosto",
+   "local": "Nepal e fronteira com o Tibete (China)",
+   "data": "2026-12-03",
+   "lat": 27.9,
+   "lon": 85.2,
+   "resumo": "O governo do Nepal declarou mortas 3.915 pessoas desaparecidas desde a enxurrada de 26 de agosto. A medida libera certidões de óbito para indenizações, seguros e heranças.",
+   "pontos": [
+    "Entre os declarados mortos: 3.292 nepaleses e 623 estrangeiros de 19 países.",
+    "No lado chinês, foram relatados 43 mortos e 519 desaparecidos.",
+    "Cerca de 33 mil afetados e 7.500 casas danificadas ou destruídas.",
+    "Reconstrução estimada em US$ 4,77 bilhões; as buscas foram encerradas em outubro."
+   ],
+   "fonte": "NDRRMA do Nepal via AP/weather.com (3/12)",
+   "url": "https://weather.com/2026/12/03/news/nepal-august-floods-missing-dead",
+   "rotulo": "Enchente Nepal",
+   "lado": "t"
+  },
+  {
    "id": "catanduanes-deslizamento",
    "tipo": "enchente",
    "gravidade": "alto",
@@ -806,25 +849,25 @@ footer{border-top:1px solid var(--line)}
    "lado": "t"
   },
   {
-   "id": "chiapas-m68",
-   "tipo": "terremoto",
+   "id": "florida-enchente",
+   "tipo": "enchente",
    "gravidade": "alto",
-   "titulo": "Terremoto de magnitude 6,8 fere sete no sul do México",
-   "local": "Perto de Nueva Palestina, Chiapas, México",
-   "data": "2026-11-30",
-   "lat": 16.9,
-   "lon": -92.4,
-   "resumo": "Um terremoto de magnitude 6,8 atingiu Chiapas, no sul do México, na manhã de segunda (30/11). Sete pessoas ficaram feridas e escolas e igrejas tiveram danos.",
+   "titulo": "Rio St. Johns passa do recorde em DeLand e segue em cheia grave",
+   "local": "Costa leste da Flórida, de Broward a Jacksonville, Estados Unidos",
+   "data": "2026-12-01",
+   "lat": 27.0,
+   "lon": -80.6,
+   "resumo": "O rio St. Johns segue acima do recorde histórico em DeLand, na Flórida, em cheia grave. O NWS prevê pico de 6,6 pés no meio da semana e nível estável até o fim de semana.",
    "pontos": [
-    "Magnitude 6,8 às 7h36 (hora local), a 138,6 km de profundidade, segundo o USGS.",
-    "Sete feridos, quatro atendidos em hospitais de Tuxtla Gutiérrez; nenhuma morte relatada.",
-    "Escolas de pelo menos 11 municípios com danos; telhas de igreja caíram em San Andrés Larráinzar.",
-    "O tremor foi sentido na Cidade do México; a Pemex parou por precaução a refinaria de Salina Cruz."
+    "DeLand: 6,5 pés na terça (1º/12), acima da cota de cheia grave (5,3 pés) e do recorde anterior.",
+    "Previsão: pico de 6,6 pés; pode cair a 6,4–6,5 pés no fim de semana.",
+    "Sanford passou o recorde de 2022 (furacão Ian), com cheia grave persistente.",
+    "Brevard soma mais de 2.400 casas danificadas; em Cocoa, a cheia leve pode durar até janeiro de 2027 (AccuWeather)."
    ],
-   "fonte": "USGS e Proteção Civil do México via The Nation (30/11)",
-   "url": "https://www.nationthailand.com/news/world/40074122",
-   "rotulo": "Sismo Chiapas",
-   "lado": "l"
+   "fonte": "NWS via DefconLevel (1º/12); Nature World News (30/11); condados via Central Florida Disaster Relief (27/11); AccuWeather (20/11)",
+   "url": "https://www.defconlevel.com/alert/2026-12-01-nws-noaa-weather-flood-warning-st-johns-river-near-deland-lake-volusia-2",
+   "rotulo": "Cheia na Flórida",
+   "lado": "r"
   },
   {
    "id": "flinders-incendio",
@@ -846,27 +889,6 @@ footer{border-top:1px solid var(--line)}
    "url": "https://www.abc.net.au/news/2026-11-30/tas-flinders-island-fire-latest-volunteers/107440962",
    "rotulo": "Fogo na Tasmânia",
    "lado": "l"
-  },
-  {
-   "id": "florida-enchente",
-   "tipo": "enchente",
-   "gravidade": "alto",
-   "titulo": "Rio St. Johns passa do recorde em DeLand e segue em cheia grave",
-   "local": "Costa leste da Flórida, de Broward a Jacksonville, Estados Unidos",
-   "data": "2026-11-30",
-   "lat": 27.0,
-   "lon": -80.6,
-   "resumo": "O rio St. Johns segue acima do recorde histórico em DeLand, na Flórida. O NWS prevê nível estável em cheia grave durante toda a semana.",
-   "pontos": [
-    "DeLand: 6,45 pés na segunda (30/11, 8h30), acima da cota de cheia grave (5,3 pés) e do recorde.",
-    "Previsão: pico de 6,5 a 6,6 pés no início da semana; pode cair a 6,4 pés no fim de semana.",
-    "Sanford passou o recorde de 2022, com pico previsto de 9,2 pés no domingo.",
-    "Brevard soma mais de 2.400 casas danificadas; em Cocoa, a cheia leve pode durar até janeiro de 2027 (AccuWeather)."
-   ],
-   "fonte": "NWS via DefconLevel (30/11); GSM Global News (28/11); condados via Central Florida Disaster Relief (27/11); AccuWeather (20/11)",
-   "url": "https://www.defconlevel.com/alert/2026-11-30-nws-noaa-weather-flood-warning-st-johns-river-near-deland-lake-volusia-1",
-   "rotulo": "Cheia na Flórida",
-   "lado": "r"
   },
   {
    "id": "fiji-seca",
@@ -911,45 +933,24 @@ footer{border-top:1px solid var(--line)}
    "lado": "r"
   },
   {
-   "id": "tailandia-sul",
-   "tipo": "enchente",
-   "gravidade": "moderado",
-   "titulo": "Sul da Tailândia em alerta de enxurrada; enchente já atingiu 12 mil",
-   "local": "Phatthalung e sul da Tailândia",
-   "data": "2026-11-30",
-   "lat": 7.62,
-   "lon": 100.07,
-   "resumo": "O serviço meteorológico da Tailândia alerta para chuva muito forte e enxurradas em quatro províncias do Sul nesta segunda (30/11). Em Phatthalung, quase 12 mil pessoas já foram afetadas.",
-   "pontos": [
-    "Chuva muito forte e risco de enxurrada em Chumphon, Surat Thani, Nakhon Si Thammarat e Songkhla até terça (1º/12), 6h.",
-    "Ondas de 2 a 3 m no Golfo, acima de 3 m nas tempestades; pequenas embarcações devem ficar em terra.",
-    "Phatthalung: 11.902 afetados de 4.449 famílias em 6 distritos e 86 vilas.",
-    "Um homem de 87 anos foi encontrado morto na água em Khuan Khanun no domingo (22/11)."
-   ],
-   "fonte": "TMD via The Nation (30/11); DDPM via The Nation (25/11)",
-   "url": "https://www.nationthailand.com/news/general/40074079",
-   "rotulo": "Enchente Tailândia",
-   "lado": "b"
-  },
-  {
    "id": "charles-leste",
    "tipo": "outro",
    "gravidade": "moderado",
-   "titulo": "Catalunha segue com neblina; dana traz frio e neve fraca no sábado",
-   "local": "Catalunha e Pireneus, Espanha",
-   "data": "2026-12-03",
+   "titulo": "Neblina densa na Espanha; dana traz chuva ao Mediterrâneo no fim de semana",
+   "local": "Catalunha, Baleares e litoral mediterrâneo, Espanha",
+   "data": "2026-12-04",
    "lat": 41.5,
    "lon": 1.6,
-   "resumo": "A quinta (3/12) será nublada e fria na Catalunha, sem chuva, com neblina persistente no Ponent e no centro. No sábado (5/12), uma dana deve trazer instabilidade e neve fraca nos Pireneus.",
+   "resumo": "A sexta (4/12) tem neblina densa no interior da Espanha, inclusive no vale do Ebro e no Pla de Lleida. No sábado (5/12), uma pequena dana leva chuva às Baleares e, no domingo, ao litoral mediterrâneo.",
    "pontos": [
-    "Quinta: mínimas sobem 2 a 3 °C; chuvisco só no Pireneu ou na costa de Tarragona.",
-    "Sexta (4/12): céu abre, mas a neblina persiste no Pla de Lleida.",
-    "Sábado: cota de neve cai de 2.000 para 1.500 m, sem acúmulos relevantes; domingo volta o sol.",
-    "Ponte da Purísima (8/12): tempo tranquilo, mais frio e geadas na metade norte."
+    "Sexta: visibilidade pode cair a cerca de 100 m; máximas abaixo de 10 °C onde a neblina persistir (AEMET).",
+    "Sábado: chuva possivelmente abundante em pontos das Baleares; neve fraca nos Pireneus, cota de 1.500 m.",
+    "Domingo (6/12): chuva no litoral sul de Valência e norte de Alicante.",
+    "Segunda (7/12): ar mais frio e geadas mais extensas no interior."
    ],
-   "fonte": "El Nacional (3/12)",
-   "url": "https://www.elnacional.cat/es/tiempo-hoy/tiempo-catalunya-jueves-3-diciembre-ni-llueve-ni-hace-sol-catalunya-atrapada-nieblas-nubes-espera-cambios_1734668_102.html",
-   "rotulo": "Dana Catalunha",
+   "fonte": "AEMET via Estrella Digital (3/12); El Nacional (3/12)",
+   "url": "https://www.estrelladigital.es/sociedad/aemet-tiempo-espana-puente-diciembre-2026-nieblas-dana-frio/20261203094338454543.html",
+   "rotulo": "Dana Espanha",
    "lado": "t"
   }
  ]
@@ -1310,9 +1311,6 @@ footer{border-top:1px solid var(--line)}
 })();
 </script>
 
-
 </body></html>
-
-
 </body>
 </html>
