@@ -49,6 +49,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -698,28 +699,27 @@ footer{border-top:1px solid var(--line)}
   </footer>
 </div>
 
-<script type="application/json" id="dados">
-{
- "atualizado": "2026-12-04T16:20:00+01:00",
- "manchete": "ciclone bertrand ruma para 230 km/h no índico, sp segue em alerta de temporais até domingo e fogo na tasmânia chega a 17 mil hectares",
+<script type="application/json" id="dados">{
+ "atualizado": "2026-12-04T22:30:00+01:00",
+ "manchete": "chuva de até 185 mm ameaça sp, mg e rj no fim de semana, mortes no nepal passam de 5.300 e ciclone bertrand segue forte no índico",
  "eventos": [
   {
    "id": "bertrand",
    "tipo": "ciclone",
    "gravidade": "alto",
-   "titulo": "Ciclone Bertrand chega a 155 km/h e deve passar de 230 km/h",
-   "local": "Oceano Índico central, a noroeste das ilhas Cocos",
+   "titulo": "Ciclone Bertrand mantém 150 km/h e avança devagar no Índico",
+   "local": "Oceano Índico central, a cerca de 1.600 km a leste de Diego Garcia",
    "data": "2026-12-04",
    "lat": -5.6,
-   "lon": 87.7,
-   "resumo": "O ciclone tropical Bertrand ganhou força e já tem ventos de 155 km/h em alto-mar no Oceano Índico. O JTWC prevê pico de 230 km/h em cerca de dois dias, sem ameaça a terra por enquanto.",
+   "lon": 87.0,
+   "resumo": "O ciclone tropical Bertrand tem ventos de 150 km/h e segue em alto-mar no Oceano Índico central. O JTWC prevê fortalecimento gradual até cerca de 220 km/h nos próximos dias, sem ameaça a terra por enquanto.",
    "pontos": [
-    "4/12, 06h UTC: ventos de 155 km/h e pressão de 973 hPa, a 1.252 km a noroeste das ilhas Cocos.",
-    "Move-se para noroeste a 15 km/h; deve seguir para oés-noroeste por 48–60 h e depois virar para sudoeste.",
-    "Intensificação rápida nas próximas 24 h; pico de 230 km/h, e alguns modelos indicam até 260 km/h.",
-    "Às 03h UTC tinha 140 km/h e 982 hPa: subiu 15 km/h em 3 horas."
+    "4/12, 18h UTC: ventos de 150 km/h e pressão de 976 hPa, a 1.626 km a leste de Diego Garcia.",
+    "Move-se para oés-noroeste a apenas 7 km/h; deve seguir para oeste por cerca de 60 h.",
+    "Em cerca de 3 dias, deve virar para sul-sudoeste, quando a alta que o guia enfraquecer.",
+    "Pico previsto de 220 km/h; o JTWC já não espera intensificação rápida."
    ],
-   "fonte": "JTWC via Zoom Earth (4/12, 09h UTC)",
+   "fonte": "JTWC via Zoom Earth (4/12, 21h UTC)",
    "url": "https://zoom.earth/storms/bertrand-2027/",
    "rotulo": "Ciclone Bertrand",
    "lado": "r"
@@ -728,19 +728,19 @@ footer{border-top:1px solid var(--line)}
    "id": "ciclone-sc",
    "tipo": "enchente",
    "gravidade": "critico",
-   "titulo": "SP em alerta de tempestade até domingo; chuvas já mataram 15",
-   "local": "Jaú, Lins e interior de São Paulo; Juiz de Fora (MG), Brasil",
+   "titulo": "Chuva de até 185 mm ameaça SP, MG e RJ no fim de semana",
+   "local": "Interior e leste de São Paulo, sul de Minas e Rio de Janeiro, Brasil",
    "data": "2026-12-04",
    "lat": -22.3,
    "lon": -48.6,
-   "resumo": "A Defesa Civil de São Paulo mantém atenção para temporais até domingo (6/12), com risco de deslizamentos, alagamentos e granizo. Desde outubro, 15 pessoas morreram em ocorrências de chuva no estado.",
+   "resumo": "A Defesa Civil de São Paulo mantém atenção para temporais até domingo (6/12), com risco de deslizamentos, alagamentos e granizo. Modelos indicam de 100 a 185 mm em 48 horas no norte e leste de SP, sul de MG e boa parte do RJ.",
    "pontos": [
-    "Sexta (4/12): calor e umidade podem gerar temporais isolados; sábado (5/12) tem os maiores acumulados no centro e leste.",
+    "Sábado (5/12), de manhã: chuva intensa do noroeste do PR ao norte do RJ, passando por SP e MG (ND Mais).",
+    "ECMWF: 100 a 185 mm no norte e leste de SP, sul de MG e RJ; norte do PR, 47 a 150 mm.",
     "Inmet: aviso laranja com 30 a 60 mm/h ou até 100 mm/dia e ventos de 60 a 100 km/h.",
-    "Guararapes: menino de 5 anos levado pela enxurrada foi achado morto; Canas tem 12 desabrigados e Maracaí, 14 famílias fora de casa.",
-    "70 alertas enviados até quarta (2/12): 28 por Cell Broadcast e 42 por SMS."
+    "Desde outubro, 15 mortes por chuva em SP; em Guararapes, um menino de 5 anos morreu na enxurrada."
    ],
-   "fonte": "Defesa Civil de SP via Agência SP (3/12); BS9 (3/12); Inmet via ISTOÉ (2/12)",
+   "fonte": "Defesa Civil de SP via Agência SP (3/12); ND Mais (4/12); Inmet via ISTOÉ (2/12)",
    "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-mantem-atencao-para-chuvas/",
    "rotulo": "Alerta em SP",
    "lado": "r"
@@ -812,20 +812,20 @@ footer{border-top:1px solid var(--line)}
    "id": "nepal-enchente",
    "tipo": "enchente",
    "gravidade": "alto",
-   "titulo": "Nepal declara mortos 3.915 desaparecidos da enchente de agosto",
+   "titulo": "Mortes na enchente de agosto no Nepal passam de 5.300",
    "local": "Nepal e fronteira com o Tibete (China)",
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "lat": 27.9,
    "lon": 85.2,
-   "resumo": "O governo do Nepal declarou mortas 3.915 pessoas desaparecidas desde a enxurrada de 26 de agosto. A medida libera certidões de óbito para indenizações, seguros e heranças.",
+   "resumo": "O total oficial de mortos na enxurrada de agosto no Nepal chegou a 5.366, depois que o governo declarou mortos 3.915 desaparecidos. A medida libera certidões de óbito para indenizações, seguros e heranças.",
    "pontos": [
-    "Entre os declarados mortos: 3.292 nepaleses e 623 estrangeiros de 19 países.",
-    "No lado chinês, foram relatados 43 mortos e 519 desaparecidos.",
-    "Cerca de 33 mil afetados e 7.500 casas danificadas ou destruídas.",
-    "Reconstrução estimada em US$ 4,77 bilhões; as buscas foram encerradas em outubro."
+    "Total oficial: 5.366 mortos; 3.915 eram desaparecidos, entre eles 623 estrangeiros.",
+    "No Tibete (China), autoridades locais relatam 43 mortos e 519 desaparecidos.",
+    "Dezenas de pontes e várias hidrelétricas destruídas ou muito danificadas.",
+    "Reconstrução estimada em cerca de US$ 5 bilhões; a ONU destinou US$ 21,6 milhões."
    ],
-   "fonte": "NDRRMA do Nepal via AP/weather.com (3/12)",
-   "url": "https://weather.com/2026/12/03/news/nepal-august-floods-missing-dead",
+   "fonte": "NDRRMA do Nepal via NYT/GV Wire (4/12) e AP/weather.com (3/12)",
+   "url": "https://gvwire.com/2026/12/04/nepal-tibet-flood-death-toll/",
    "rotulo": "Enchente Nepal",
    "lado": "t"
   },
@@ -956,8 +956,7 @@ footer{border-top:1px solid var(--line)}
    "lado": "t"
   }
  ]
-}
-</script>
+}</script>
 
 <script>
 (function(){
@@ -1312,9 +1311,6 @@ footer{border-top:1px solid var(--line)}
   }
 })();
 </script>
-
-
-
 
 </body>
 </html>
