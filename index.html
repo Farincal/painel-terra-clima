@@ -51,6 +51,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -702,50 +703,71 @@ footer{border-top:1px solid var(--line)}
 
 <script type="application/json" id="dados">
 {
- "atualizado": "2026-12-05T04:30:00+01:00",
- "manchete": "temporais ameaçam sp e sul de mg com mais de 140 mm, mortes no nepal passam de 5.300 e ciclone bertrand segue forte no índico",
+ "atualizado": "2026-12-05T10:30:00+01:00",
+ "manchete": "inmet põe 7 estados em alerta laranja de tempestade, ciclone xavier ressurge no pacífico e bertrand segue forte no índico",
  "eventos": [
+  {
+   "id": "ciclone-sc",
+   "tipo": "enchente",
+   "gravidade": "critico",
+   "titulo": "Inmet põe 7 estados em alerta laranja de tempestade até domingo",
+   "local": "SP, MG, RJ, GO, MS, PR e SC, Brasil",
+   "data": "2026-12-05",
+   "lat": -22.3,
+   "lon": -48.6,
+   "resumo": "O Inmet emitiu alerta laranja de tempestade para 1.438 cidades de sete estados, válido até domingo (6/12). A Climatempo prevê mais de 140 mm em pontos de SP e do sul de MG até segunda (7/12).",
+   "pontos": [
+    "Inmet: 50 a 100 mm por dia, ventos de 60 a 100 km/h e granizo em SP, MG, RJ, GO, MS, PR e SC.",
+    "Domingo (6/12): até 70 mm na capital paulista e mais de 100 mm em pontos do sul de MG (Climatempo).",
+    "Agrotempo: pico das tempestades no domingo; até 173 mm em Fronteira (MG) até segunda.",
+    "Desde outubro, 15 mortes por chuva em SP; Defesa Civil mantém atenção com solo encharcado."
+   ],
+   "fonte": "Inmet via Jovem Pan (5/12); Climatempo (4/12); Agrolink (4/12); Defesa Civil de SP (3/12)",
+   "url": "https://jovempan.com.br/brasil/inmet-alerta-laranja-tempestade-05-12-2026/",
+   "rotulo": "Temporais Sudeste",
+   "lado": "r"
+  },
   {
    "id": "bertrand",
    "tipo": "ciclone",
    "gravidade": "alto",
-   "titulo": "Ciclone Bertrand mantém 150 km/h e avança devagar no Índico",
-   "local": "Oceano Índico central, a cerca de 1.600 km a leste de Diego Garcia",
-   "data": "2026-12-04",
+   "titulo": "Ciclone Bertrand tem 140 km/h e quase para no Índico",
+   "local": "Oceano Índico central, a cerca de 1.540 km a leste de Diego Garcia",
+   "data": "2026-12-05",
    "lat": -5.6,
-   "lon": 87.0,
-   "resumo": "O ciclone tropical Bertrand tem ventos de 150 km/h e segue em alto-mar no Oceano Índico central. O JTWC prevê fortalecimento gradual até cerca de 220 km/h nos próximos dias, sem ameaça a terra por enquanto.",
+   "lon": 86.2,
+   "resumo": "O ciclone tropical Bertrand tem ventos de 140 km/h e segue em alto-mar no Oceano Índico central. O JTWC prevê fortalecimento gradual até cerca de 205 km/h em 3 dias, sem ameaça a terra por enquanto.",
    "pontos": [
-    "4/12, 18h UTC: ventos de 150 km/h e pressão de 976 hPa, a 1.626 km a leste de Diego Garcia.",
-    "Move-se para oés-noroeste a apenas 7 km/h; deve seguir para oeste por cerca de 60 h.",
-    "Em cerca de 3 dias, deve virar para sul-sudoeste, quando a alta que o guia enfraquecer.",
-    "Pico previsto de 220 km/h; o JTWC já não espera intensificação rápida."
+    "5/12, 6h UTC: ventos de 140 km/h e pressão de 979 hPa, a 1.543 km a leste de Diego Garcia.",
+    "Avançou para oeste a 7 km/h nas últimas 6 h; deve desacelerar para cerca de 5 km/h.",
+    "Pico previsto de 205 km/h em 3 dias, mantido por cerca de 5 dias.",
+    "A trajetória deve curvar para sudoeste nos próximos 5 dias."
    ],
-   "fonte": "JTWC via Zoom Earth (4/12, 21h UTC)",
+   "fonte": "JTWC via Zoom Earth (5/12, 9h UTC)",
    "url": "https://zoom.earth/storms/bertrand-2027/",
    "rotulo": "Ciclone Bertrand",
    "lado": "r"
   },
   {
-   "id": "ciclone-sc",
-   "tipo": "enchente",
-   "gravidade": "critico",
-   "titulo": "Temporais ameaçam SP e sul de MG com mais de 140 mm até segunda",
-   "local": "Interior e leste de São Paulo, sul de Minas e Rio de Janeiro, Brasil",
+   "id": "xavier",
+   "tipo": "ciclone",
+   "gravidade": "moderado",
+   "titulo": "Ciclone Xavier ressurge e ameaça norte de Vanuatu com chuva forte",
+   "local": "Pacífico Sul, a cerca de 600 km a lés-nordeste de Sola, Vanuatu",
    "data": "2026-12-05",
-   "lat": -22.3,
-   "lon": -48.6,
-   "resumo": "Temporais devem atingir o interior e o leste de São Paulo e o sul de Minas entre sábado (5/12) e segunda (7/12), com risco de deslizamentos e alagamentos. A Climatempo prevê mais de 140 mm em pontos de SP e MG.",
+   "lat": -12.3,
+   "lon": 172.4,
+   "resumo": "O ciclone Xavier, que chegou à categoria 5 em novembro, voltou a ser ciclone tropical no Pacífico Sul. O norte de Vanuatu pode receber de 100 a 200 mm de chuva, com risco de alagamentos.",
    "pontos": [
-    "Sábado (5/12): mais de 60 mm em pontos de SP; perigo extremo entre Franca, Ribeirão Preto e Pirassununga (Climatempo).",
-    "Domingo (6/12): até 70 mm na capital paulista e mais de 100 mm em pontos do sul de MG, com perigo extremo perto de Machado.",
-    "Defesa Civil de SP enviou 70 alertas e mantém atenção até domingo (6/12), com solo encharcado.",
-    "Desde outubro, 15 mortes por chuva em SP; em Guararapes, um menino de 5 anos morreu na enxurrada."
+    "VMGD: categoria 1, pressão de 990 hPa, movendo-se para sudoeste a 15 km/h.",
+    "Avisos de vento em todas as águas de Vanuatu e em terra nas províncias de Torba, Sanma e Penama.",
+    "Ventos de 40 a 56 km/h em terra e ondas de cerca de 2,5 m.",
+    "Fiji deve ficar quase seca: até 60 mm no interior das ilhas principais (Fiji Met)."
    ],
-   "fonte": "Climatempo (4/12); Defesa Civil de SP via Agência SP e PE Jornal (3/12)",
-   "url": "https://www.climatempo.com.br/noticia/fim-de-semana/previsao-fim-de-semana-05-e-06-12-chuvas-volumosas-preocupam-areas-de-sp-e-sul-de-mg",
-   "rotulo": "Temporais SP/MG",
-   "lado": "r"
+   "fonte": "VMGD via Rus Tourism News (4/12); Fiji Met via Fiji Times (4/12)",
+   "url": "https://www.fijitimes.com.fj/cyclone-xavier-returns-fiji-expected-to-remain-largely-dry/",
+   "rotulo": "Ciclone Xavier",
+   "lado": "l"
   },
   {
    "id": "parana-temporal",
@@ -921,7 +943,7 @@ footer{border-top:1px solid var(--line)}
    "gravidade": "moderado",
    "titulo": "Dana traz pancadas à Catalunha e Baleares; frio aperta na segunda",
    "local": "Catalunha, Baleares e litoral mediterrâneo, Espanha",
-   "data": "2026-12-04",
+   "data": "2026-12-05",
    "lat": 41.5,
    "lon": 1.6,
    "resumo": "Uma pequena dana leva pancadas de chuva à Catalunha, Aragão e Baleares no sábado (5/12), segundo a AEMET. No domingo, a instabilidade chega ao litoral de Valência, Múrcia e leste da Andaluzia, e o frio se intensifica a partir de segunda.",
@@ -1293,6 +1315,7 @@ footer{border-top:1px solid var(--line)}
   }
 })();
 </script>
+
 
 
 
