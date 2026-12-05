@@ -52,6 +52,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -701,10 +702,9 @@ footer{border-top:1px solid var(--line)}
   </footer>
 </div>
 
-<script type="application/json" id="dados">
-{
- "atualizado": "2026-12-05T10:30:00+01:00",
- "manchete": "inmet põe 7 estados em alerta laranja de tempestade, ciclone xavier ressurge no pacífico e bertrand segue forte no índico",
+<script type="application/json" id="dados">{
+ "atualizado": "2026-12-05T16:30:00+01:00",
+ "manchete": "temporais seguem no sudeste com 7 estados em alerta, ciclone bertrand se fortalece no índico e xavier perde força perto de vanuatu",
  "eventos": [
   {
    "id": "ciclone-sc",
@@ -720,9 +720,9 @@ footer{border-top:1px solid var(--line)}
     "Inmet: 50 a 100 mm por dia, ventos de 60 a 100 km/h e granizo em SP, MG, RJ, GO, MS, PR e SC.",
     "Domingo (6/12): até 70 mm na capital paulista e mais de 100 mm em pontos do sul de MG (Climatempo).",
     "Agrotempo: pico das tempestades no domingo; até 173 mm em Fronteira (MG) até segunda.",
-    "Desde outubro, 15 mortes por chuva em SP; Defesa Civil mantém atenção com solo encharcado."
+    "Defesa Civil de SP: estado em alerta desde 1º/12; maiores volumes em Campinas, Araraquara e Serra da Mantiqueira."
    ],
-   "fonte": "Inmet via Jovem Pan (5/12); Climatempo (4/12); Agrolink (4/12); Defesa Civil de SP (3/12)",
+   "fonte": "Inmet via Jovem Pan (5/12); Defesa Civil de SP via Brasil em Folhas (5/12); Climatempo (4/12); Agrolink (4/12)",
    "url": "https://jovempan.com.br/brasil/inmet-alerta-laranja-tempestade-05-12-2026/",
    "rotulo": "Temporais Sudeste",
    "lado": "r"
@@ -752,20 +752,20 @@ footer{border-top:1px solid var(--line)}
    "id": "xavier",
    "tipo": "ciclone",
    "gravidade": "moderado",
-   "titulo": "Ciclone Xavier ressurge e ameaça norte de Vanuatu com chuva forte",
-   "local": "Pacífico Sul, a cerca de 600 km a lés-nordeste de Sola, Vanuatu",
+   "titulo": "Ciclone Xavier enfraquece e vira baixa remanescente perto de Vanuatu",
+   "local": "Pacífico Sul, a cerca de 750 km ao norte de Port Vila, Vanuatu",
    "data": "2026-12-05",
-   "lat": -12.3,
-   "lon": 172.4,
-   "resumo": "O ciclone Xavier, que chegou à categoria 5 em novembro, voltou a ser ciclone tropical no Pacífico Sul. O norte de Vanuatu pode receber de 100 a 200 mm de chuva, com risco de alagamentos.",
+   "lat": -11.0,
+   "lon": 168.3,
+   "resumo": "O ciclone Xavier, que chegou à categoria 5 em novembro, enfraqueceu e virou uma baixa remanescente ao norte de Vanuatu. O JTWC emitiu o aviso final, mas segue monitorando uma possível regeneração.",
    "pontos": [
-    "VMGD: categoria 1, pressão de 990 hPa, movendo-se para sudoeste a 15 km/h.",
-    "Avisos de vento em todas as águas de Vanuatu e em terra nas províncias de Torba, Sanma e Penama.",
-    "Ventos de 40 a 56 km/h em terra e ondas de cerca de 2,5 m.",
-    "Fiji deve ficar quase seca: até 60 mm no interior das ilhas principais (Fiji Met)."
+    "5/12: ventos de 55 km/h e pressão de 1004 hPa, a cerca de 750 km ao norte de Port Vila (JTWC).",
+    "Move-se para oeste a 28 km/h; cisalhamento do vento e ar seco devem enfraquecê-lo em 24 h.",
+    "Ondas de até 4,3 m na área do sistema.",
+    "Antes, o VMGD previa de 100 a 200 mm de chuva no norte de Vanuatu, com risco de alagamentos."
    ],
-   "fonte": "VMGD via Rus Tourism News (4/12); Fiji Met via Fiji Times (4/12)",
-   "url": "https://www.fijitimes.com.fj/cyclone-xavier-returns-fiji-expected-to-remain-largely-dry/",
+   "fonte": "JTWC via Zoom Earth (5/12, 3h UTC); VMGD via Rus Tourism News (4/12)",
+   "url": "https://zoom.earth/storms/xavier-2027/",
    "rotulo": "Ciclone Xavier",
    "lado": "l"
   },
@@ -959,8 +959,7 @@ footer{border-top:1px solid var(--line)}
    "lado": "t"
   }
  ]
-}
-</script>
+}</script>
 
 <script>
 (function(){
@@ -1322,5 +1321,6 @@ footer{border-top:1px solid var(--line)}
 
 
 
+</body></html>
 </body>
 </html>
