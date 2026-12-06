@@ -57,6 +57,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -706,10 +707,9 @@ footer{border-top:1px solid var(--line)}
   </footer>
 </div>
 
-<script type="application/json" id="dados">
-{
- "atualizado": "2026-12-06T16:25:00+01:00",
- "manchete": "inmet mantém alerta laranja de chuva intensa em pr, sp e ms neste domingo, bertrand segue com 165 km/h no índico e chuva alaga 12 campos de deslocados em gaza",
+<script type="application/json" id="dados">{
+ "atualizado": "2026-12-06T22:25:00+01:00",
+ "manchete": "bertrand sobe a 175 km/h no índico, enxurrada fere cinco nos açores e inmet mantém alerta de temporais em pr, sp e ms",
  "eventos": [
   {
    "id": "ciclone-sc",
@@ -736,19 +736,19 @@ footer{border-top:1px solid var(--line)}
    "id": "bertrand",
    "tipo": "ciclone",
    "gravidade": "alto",
-   "titulo": "Ciclone Bertrand sobe a 165 km/h e deve passar de 200 km/h no Índico",
-   "local": "Oceano Índico central, a cerca de 1.310 km a leste de Diego Garcia",
+   "titulo": "Ciclone Bertrand sobe a 175 km/h e pode passar de 200 km/h no Índico",
+   "local": "Oceano Índico central, a cerca de 1.220 km a leste de Diego Garcia",
    "data": "2026-12-06",
-   "lat": -5.4,
-   "lon": 84.2,
-   "resumo": "O ciclone tropical Bertrand tem ventos de 165 km/h em alto-mar no Oceano Índico central. O JTWC prevê nova intensificação em 36 a 60 horas, até cerca de 205 km/h, sem ameaça a terra por enquanto.",
+   "lat": -5.3,
+   "lon": 83.4,
+   "resumo": "O ciclone tropical Bertrand ganhou força e tem ventos de 175 km/h em alto-mar no Oceano Índico central. O JTWC prevê intensificação gradual e curva para sudoeste, sem ameaça a terra por enquanto.",
    "pontos": [
-    "6/12, 6h UTC: ventos de 165 km/h e pressão de 968 hPa, a cerca de 1.310 km a leste de Diego Garcia.",
-    "Avança para oeste a 11 km/h; deve curvar para sudoeste nos próximos dias.",
-    "Cisalhamento do vento limita o fortalecimento nas próximas 24 h; depois, pode chegar a 205 km/h.",
-    "Ondas de até 8,2 m na área do ciclone."
+    "6/12, 18h UTC: ventos de 175 km/h e pressão de 965 hPa, a cerca de 1.220 km a leste de Diego Garcia.",
+    "Quase parado à tarde; anda para oés-noroeste a 7 km/h e deve curvar para sudoeste após 24 h.",
+    "Modelos indicam picos entre 165 e 230 km/h nas próximas 24 h; previsão máxima de 220 km/h.",
+    "Ondas de até 8,5 m na área do ciclone."
    ],
-   "fonte": "JTWC via Zoom Earth (6/12, 9h UTC)",
+   "fonte": "JTWC via Zoom Earth (6/12, 21h UTC)",
    "url": "https://zoom.earth/storms/bertrand-2027/",
    "rotulo": "Ciclone Bertrand",
    "lado": "r"
@@ -838,6 +838,27 @@ footer{border-top:1px solid var(--line)}
    "lado": "b"
   },
   {
+   "id": "acores-enchente",
+   "tipo": "enchente",
+   "gravidade": "moderado",
+   "titulo": "Enxurrada deixa feridos e desalojados nos Açores",
+   "local": "Ilha de São Miguel, Açores, Portugal",
+   "data": "2026-12-05",
+   "lat": 37.75,
+   "lon": -25.57,
+   "resumo": "Uma enxurrada causada por chuva forte na madrugada de sábado (5/12) feriu ao menos cinco pessoas na ilha de São Miguel, nos Açores. Dezenas de moradores ficaram desalojados no município de Lagoa.",
+   "pontos": [
+    "Ao menos 5 feridos; cerca de 20 pessoas precisaram de atendimento, a maioria por hipotermia.",
+    "Áreas mais atingidas: Santa Cruz e Água de Pau, em Lagoa.",
+    "Moradores acamados foram retirados de casa.",
+    "O IPMA mantinha aviso amarelo de chuva forte e trovoadas."
+   ],
+   "fonte": "Prefeito de Lagoa via Al Jazeera/AFP (6/12)",
+   "url": "https://aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores",
+   "rotulo": "Enxurrada Açores",
+   "lado": "t"
+  },
+  {
    "id": "nepal-enchente",
    "tipo": "enchente",
    "gravidade": "alto",
@@ -857,27 +878,6 @@ footer{border-top:1px solid var(--line)}
    "url": "https://gvwire.com/2026/12/04/nepal-tibet-flood-death-toll/",
    "rotulo": "Enchente Nepal",
    "lado": "t"
-  },
-  {
-   "id": "florida-enchente",
-   "tipo": "enchente",
-   "gravidade": "alto",
-   "titulo": "Rio St. Johns passa do recorde em DeLand e segue em cheia grave",
-   "local": "Costa leste da Flórida, de Broward a Jacksonville, Estados Unidos",
-   "data": "2026-12-01",
-   "lat": 27.0,
-   "lon": -80.6,
-   "resumo": "O rio St. Johns segue acima do recorde histórico em DeLand, na Flórida, em cheia grave. O NWS prevê pico de 6,6 pés no meio da semana e nível estável até o fim de semana.",
-   "pontos": [
-    "DeLand: 6,5 pés na terça (1º/12), acima da cota de cheia grave (5,3 pés) e do recorde anterior.",
-    "Previsão: pico de 6,6 pés; pode cair a 6,4–6,5 pés no fim de semana.",
-    "Sanford passou o recorde de 2022 (furacão Ian), com cheia grave persistente.",
-    "Brevard soma mais de 2.400 casas danificadas; em Cocoa, a cheia leve pode durar até janeiro de 2027 (AccuWeather)."
-   ],
-   "fonte": "NWS via DefconLevel (1º/12); Nature World News (30/11); condados via Central Florida Disaster Relief (27/11); AccuWeather (20/11)",
-   "url": "https://www.defconlevel.com/alert/2026-12-01-nws-noaa-weather-flood-warning-st-johns-river-near-deland-lake-volusia-2",
-   "rotulo": "Cheia na Flórida",
-   "lado": "r"
   },
   {
    "id": "flinders-incendio",
@@ -964,8 +964,7 @@ footer{border-top:1px solid var(--line)}
    "lado": "t"
   }
  ]
-}
-</script>
+}</script>
 
 <script>
 (function(){
@@ -1320,6 +1319,7 @@ footer{border-top:1px solid var(--line)}
   }
 })();
 </script>
+
 
 
 </body>
