@@ -56,6 +56,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -707,27 +708,27 @@ footer{border-top:1px solid var(--line)}
 
 <script type="application/json" id="dados">
 {
- "atualizado": "2026-12-06T10:25:00+01:00",
- "manchete": "inmet mantém 6 estados em alerta laranja de tempestade neste domingo, bertrand sobe a 165 km/h no índico e chuvas do el niño já somam 38 mortos no equador",
+ "atualizado": "2026-12-06T16:25:00+01:00",
+ "manchete": "inmet mantém alerta laranja de chuva intensa em pr, sp e ms neste domingo, bertrand segue com 165 km/h no índico e chuva alaga 12 campos de deslocados em gaza",
  "eventos": [
   {
    "id": "ciclone-sc",
    "tipo": "enchente",
    "gravidade": "critico",
-   "titulo": "Inmet põe 6 estados em alerta laranja de tempestade neste domingo",
-   "local": "PR, SC, SP, MG, MS e RJ, Brasil",
+   "titulo": "Inmet mantém alerta laranja de chuva intensa em PR, SP e MS",
+   "local": "PR, SP e MS, com reflexos em MG e RJ, Brasil",
    "data": "2026-12-06",
    "lat": -22.3,
    "lon": -48.6,
-   "resumo": "O Inmet emitiu alerta laranja de tempestade para 1.256 cidades de seis estados, válido durante todo o domingo (6/12). A Climatempo prevê mais de 140 mm em pontos de SP e do sul de MG até segunda (7/12).",
+   "resumo": "O Inmet renovou neste domingo (6/12) o alerta laranja de chuva intensa para 535 cidades do Paraná, de São Paulo e de Mato Grosso do Sul, válido até 23h59. A Climatempo prevê mais de 140 mm em pontos de SP e do sul de MG até segunda (7/12).",
    "pontos": [
-    "Inmet: 30 a 60 mm por hora ou 50 a 100 mm por dia, ventos de 60 a 100 km/h e granizo em PR, SC, SP, MG, MS e RJ.",
-    "Alerta amarelo em outros 13 estados, com até 50 mm por dia e ventos de até 60 km/h.",
+    "Domingo, 10h15 a 23h59: 30 a 60 mm por hora ou 50 a 100 mm por dia e ventos de 60 a 100 km/h em PR, SP e MS (Inmet).",
+    "Risco de queda de árvores, cortes de energia e alagamentos na capital paulista, no ABC, no Vale do Paraíba e no norte do PR.",
     "Domingo: até 70 mm na capital paulista e mais de 100 mm em pontos do sul de MG (Climatempo).",
     "Defesa Civil de SP: estado em alerta de chuva desde 1º/12; houve alagamentos e deslizamentos em várias cidades."
    ],
-   "fonte": "Inmet via Jovem Pan (5/12) e NSC Total (5/12); Climatempo (4/12); Defesa Civil SP via Agência SP (4/12)",
-   "url": "https://jovempan.com.br/brasil/inmet-alerta-laranja-tempestade-06-12-2026/",
+   "fonte": "Inmet via Jovem Pan (6/12) e Diário do Grande ABC (6/12); Climatempo (4/12); Defesa Civil SP via Agência SP (4/12)",
+   "url": "https://jovempan.com.br/brasil/inmet-alerta-laranja-chuvas-intensas-06-12-2026/",
    "rotulo": "Temporais Sudeste",
    "lado": "r"
   },
@@ -751,27 +752,6 @@ footer{border-top:1px solid var(--line)}
    "url": "https://zoom.earth/storms/bertrand-2027/",
    "rotulo": "Ciclone Bertrand",
    "lado": "r"
-  },
-  {
-   "id": "xavier",
-   "tipo": "ciclone",
-   "gravidade": "moderado",
-   "titulo": "Xavier vira baixa remanescente; JTWC emite aviso final",
-   "local": "Pacífico Sul, a cerca de 750 km ao norte de Port Vila, Vanuatu",
-   "data": "2026-12-06",
-   "lat": -11.0,
-   "lon": 168.3,
-   "resumo": "O ciclone Xavier, que chegou à categoria 5 em novembro, virou uma baixa remanescente ao norte de Vanuatu. O JTWC emitiu o aviso final, e cisalhamento do vento e ar seco seguem enfraquecendo o sistema.",
-   "pontos": [
-    "6/12, 0h UTC: ventos de 45 km/h e pressão de 1006 hPa, a cerca de 750 km ao norte de Port Vila.",
-    "Move-se para oeste a 28 km/h; deve continuar enfraquecendo nas próximas 24 h.",
-    "Ondas de até 4,3 m na área do sistema; no pico, os ventos chegaram a 235 km/h.",
-    "Antes, o VMGD previa de 100 a 200 mm de chuva no norte de Vanuatu, com risco de alagamentos."
-   ],
-   "fonte": "JTWC via Zoom Earth (6/12); VMGD via Rus Tourism News (4/12)",
-   "url": "https://zoom.earth/storms/xavier-2027/",
-   "rotulo": "Ciclone Xavier",
-   "lado": "l"
   },
   {
    "id": "parana-temporal",
@@ -835,6 +815,27 @@ footer{border-top:1px solid var(--line)}
    "url": "https://abc7.com/story/body-72-year-old-man-trapped-ventura-county-debris-flow-found-3-days-powerful-storm/20119789/",
    "rotulo": "Chuva em LA",
    "lado": "l"
+  },
+  {
+   "id": "gaza-chuva",
+   "tipo": "enchente",
+   "gravidade": "moderado",
+   "titulo": "Chuva forte alaga 12 campos de deslocados em Gaza",
+   "local": "Faixa de Gaza",
+   "data": "2026-12-05",
+   "lat": 31.42,
+   "lon": 34.38,
+   "resumo": "A chuva forte da madrugada de sábado (5/12) alagou 12 campos de deslocados na Faixa de Gaza, atingindo mais de 1.000 famílias. Equipes de resgate tiveram dificuldade de chegar a algumas áreas por causa da água parada.",
+   "pontos": [
+    "Mais de 1.000 famílias e mais de 4.000 deslocados atingidos em 12 campos (WAFA).",
+    "Chuvas de novembro já danificaram ou destruíram mais de 40 mil abrigos (ONU).",
+    "Cerca de 295 mil famílias precisam de ajuda de abrigo para o inverno (OCHA, 3/12).",
+    "Cerca de 1,4 milhão de deslocados vivem em campos de barracas."
+   ],
+   "fonte": "WAFA (5/12); ONU/OCHA via Middle East Eye (6/12)",
+   "url": "https://english.wafa.ps/Pages/Details/177584",
+   "rotulo": "Chuva em Gaza",
+   "lado": "b"
   },
   {
    "id": "nepal-enchente",
@@ -1319,6 +1320,7 @@ footer{border-top:1px solid var(--line)}
   }
 })();
 </script>
+
 
 </body>
 </html>
