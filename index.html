@@ -54,6 +54,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -703,29 +704,28 @@ footer{border-top:1px solid var(--line)}
   </footer>
 </div>
 
-<script type="application/json" id="dados">
-{
- "atualizado": "2026-12-05T22:20:00+01:00",
- "manchete": "ciclone bertrand ganha força no índico com 155 km/h, xavier vira baixa remanescente e temporais seguem no sudeste do brasil",
+<script type="application/json" id="dados">{
+ "atualizado": "2026-12-06T04:25:00+01:00",
+ "manchete": "inmet põe 6 estados em alerta laranja de tempestade neste domingo, bertrand segue forte no índico e chuvas do el niño já somam 38 mortos no equador",
  "eventos": [
   {
    "id": "ciclone-sc",
    "tipo": "enchente",
    "gravidade": "critico",
-   "titulo": "Inmet põe 7 estados em alerta laranja de tempestade até domingo",
-   "local": "SP, MG, RJ, GO, MS, PR e SC, Brasil",
-   "data": "2026-12-05",
+   "titulo": "Inmet põe 6 estados em alerta laranja de tempestade neste domingo",
+   "local": "PR, SC, SP, MG, MS e RJ, Brasil",
+   "data": "2026-12-06",
    "lat": -22.3,
    "lon": -48.6,
-   "resumo": "O Inmet emitiu alerta laranja de tempestade para 1.438 cidades de sete estados, válido até domingo (6/12). A Climatempo prevê mais de 140 mm em pontos de SP e do sul de MG até segunda (7/12).",
+   "resumo": "O Inmet emitiu alerta laranja de tempestade para 1.256 cidades de seis estados, válido durante todo o domingo (6/12). A Climatempo prevê mais de 140 mm em pontos de SP e do sul de MG até segunda (7/12).",
    "pontos": [
-    "Inmet: 50 a 100 mm por dia, ventos de 60 a 100 km/h e granizo em SP, MG, RJ, GO, MS, PR e SC.",
-    "Domingo (6/12): até 70 mm na capital paulista e mais de 100 mm em pontos do sul de MG (Climatempo).",
-    "Agrotempo: pico das tempestades no domingo; até 173 mm em Fronteira (MG) até segunda.",
-    "Sábado (5/12): alerta laranja em Juiz de Fora (MG) e Zona da Mata, com 30 a 60 mm por hora e rajadas de até 100 km/h (Inmet)."
+    "Inmet: 30 a 60 mm por hora ou 50 a 100 mm por dia, ventos de 60 a 100 km/h e granizo em PR, SC, SP, MG, MS e RJ.",
+    "Alerta amarelo em outros 13 estados, com até 50 mm por dia e ventos de até 60 km/h.",
+    "Domingo: até 70 mm na capital paulista e mais de 100 mm em pontos do sul de MG (Climatempo).",
+    "Defesa Civil de SP: estado em alerta de chuva desde 1º/12; houve alagamentos e deslizamentos em várias cidades."
    ],
-   "fonte": "Inmet via Jovem Pan e O Tempo (5/12); Climatempo (4/12); Agrolink (4/12)",
-   "url": "https://jovempan.com.br/brasil/inmet-alerta-laranja-tempestade-05-12-2026/",
+   "fonte": "Inmet via Jovem Pan (5/12) e NSC Total (5/12); Climatempo (4/12); Defesa Civil SP via Agência SP (4/12)",
+   "url": "https://jovempan.com.br/brasil/inmet-alerta-laranja-tempestade-06-12-2026/",
    "rotulo": "Temporais Sudeste",
    "lado": "r"
   },
@@ -733,20 +733,20 @@ footer{border-top:1px solid var(--line)}
    "id": "bertrand",
    "tipo": "ciclone",
    "gravidade": "alto",
-   "titulo": "Ciclone Bertrand chega a 155 km/h e deve se intensificar no Índico",
+   "titulo": "Ciclone Bertrand mantém 155 km/h e deve se intensificar no Índico",
    "local": "Oceano Índico central, a cerca de 1.450 km a leste de Diego Garcia",
    "data": "2026-12-05",
-   "lat": -5.7,
-   "lon": 85.5,
-   "resumo": "O ciclone tropical Bertrand ganhou força e tem ventos de 155 km/h em alto-mar no Oceano Índico central. O JTWC prevê intensificação nas próximas 24 horas, sem ameaça a terra por enquanto.",
+   "lat": -5.2,
+   "lon": 85.3,
+   "resumo": "O ciclone tropical Bertrand tem ventos de 155 km/h em alto-mar no Oceano Índico central. O JTWC prevê que chegue a cerca de 195 km/h em 24 horas, sem ameaça a terra por enquanto.",
    "pontos": [
-    "5/12, 18h UTC: ventos de 155 km/h e pressão de 971 hPa, a 1.452 km a leste de Diego Garcia.",
+    "5/12, 18h UTC: ventos de 155 km/h e pressão de 971 hPa, a cerca de 1.450 km a leste de Diego Garcia.",
     "Avança para oeste-sudoeste a 7 km/h nas últimas 6 h.",
-    "Previsão de pico perto de 215 km/h, mantido por cerca de 4 dias.",
-    "Deve seguir para oeste por 36 h e depois curvar para sudoeste."
+    "Previsão do JTWC: 195 km/h em 24 h e até 215 km/h em 5 dias.",
+    "Deve seguir para oeste e depois curvar para sudoeste."
    ],
-   "fonte": "JTWC via Zoom Earth (5/12, 21h UTC)",
-   "url": "https://zoom.earth/storms/bertrand-2027/",
+   "fonte": "JTWC, aviso nº 7 (5/12, 21h UTC), via Cyclocane e Zoom Earth",
+   "url": "https://www.cyclocane.com/bertrand-storm-tracker/",
    "rotulo": "Ciclone Bertrand",
    "lado": "r"
   },
@@ -756,17 +756,17 @@ footer{border-top:1px solid var(--line)}
    "gravidade": "moderado",
    "titulo": "Xavier vira baixa remanescente; JTWC emite aviso final",
    "local": "Pacífico Sul, a cerca de 750 km ao norte de Port Vila, Vanuatu",
-   "data": "2026-12-05",
+   "data": "2026-12-06",
    "lat": -11.0,
    "lon": 168.3,
-   "resumo": "O ciclone Xavier, que chegou à categoria 5 em novembro, virou uma baixa remanescente ao norte de Vanuatu. O JTWC emitiu o aviso final, mas segue monitorando uma possível regeneração.",
+   "resumo": "O ciclone Xavier, que chegou à categoria 5 em novembro, virou uma baixa remanescente ao norte de Vanuatu. O JTWC emitiu o aviso final, e cisalhamento do vento e ar seco seguem enfraquecendo o sistema.",
    "pontos": [
-    "5/12: ventos de 55 km/h e pressão de 1004 hPa, a 748 km ao norte de Port Vila (JTWC).",
-    "Move-se para oeste a 28 km/h; tabela do JTWC indica 45 km/h às 0h UTC de 6/12.",
-    "Ondas de até 4,3 m na área do sistema.",
+    "6/12, 0h UTC: ventos de 45 km/h e pressão de 1006 hPa, a cerca de 750 km ao norte de Port Vila.",
+    "Move-se para oeste a 28 km/h; deve continuar enfraquecendo nas próximas 24 h.",
+    "Ondas de até 4,3 m na área do sistema; no pico, os ventos chegaram a 235 km/h.",
     "Antes, o VMGD previa de 100 a 200 mm de chuva no norte de Vanuatu, com risco de alagamentos."
    ],
-   "fonte": "JTWC via Zoom Earth (5/12); VMGD via Rus Tourism News (4/12)",
+   "fonte": "JTWC via Zoom Earth (6/12); VMGD via Rus Tourism News (4/12)",
    "url": "https://zoom.earth/storms/xavier-2027/",
    "rotulo": "Ciclone Xavier",
    "lado": "l"
@@ -775,41 +775,41 @@ footer{border-top:1px solid var(--line)}
    "id": "parana-temporal",
    "tipo": "enchente",
    "gravidade": "critico",
-   "titulo": "Ciclone se afasta do Sul; frio dá trégua, mas granizo volta no domingo",
+   "titulo": "Dois ciclones extratropicais devem se formar no Sul nesta semana",
    "local": "Paraná, Santa Catarina e Rio Grande do Sul, Brasil",
-   "data": "2026-12-02",
+   "data": "2026-12-06",
    "lat": -25.9,
    "lon": -53.0,
-   "resumo": "O ciclone extratropical que levou temporais ao Sul do Brasil na quarta (2/12) se afastou, e o ar frio derruba as mínimas para menos de 9 °C na serra. Uma nova frente fria traz risco elevado de granizo no domingo (6/12) no RS e no oeste de SC e do PR.",
+   "resumo": "Uma área de baixa pressão se fortalece sobre o RS, SC e PR neste domingo (6/12) e deve formar um ciclone extratropical na segunda (7/12), segundo a Meteored. Outro ciclone deve se formar na quarta (9/12), mantendo o Centro-Sul instável.",
    "pontos": [
-    "RS (Defesa Civil, 2/12): 2.466 afetados em 20 cidades, 45 casas destelhadas e 1 ferido; Estrela tem 2.010 afetados.",
-    "Governo federal reconheceu emergência em 22 cidades do PR (11), RS (7) e SC (4) em portaria de 2/12.",
-    "Quinta (3/12): mínimas abaixo de 9 °C na serra gaúcha e catarinense (Meteored).",
-    "Domingo (6/12): tempestades com risco elevado de granizo; até 140 mm no norte e noroeste do PR até o fim do dia."
+    "Domingo (6/12): alerta laranja do Inmet em quase todo o PR e no oeste de SC, com até 100 mm e ventos de até 100 km/h.",
+    "Segunda (7/12): primeiro ciclone extratropical se forma no Atlântico; quarta (9/12): nova baixa repete o processo.",
+    "RS (Defesa Civil, 2/12): o ciclone anterior deixou 2.466 afetados em 20 cidades e 45 casas destelhadas.",
+    "Governo federal reconheceu emergência em 22 cidades do PR (11), RS (7) e SC (4) em 2/12."
    ],
-   "fonte": "Defesa Civil do RS via Rádio Progresso e Agora RS (2/12); MIDR via Atlas Público (2/12); Meteored via ND Mais (2/12)",
-   "url": "https://ndmais.com.br/tempo/temperaturas-caem-abaixo-de-10c-em-pleno-dezembro-e-dao-tregua-aos-temporais-em-tres-estados-mas-nova-frente-fria-traz-risco-de-granizo-no-fim-de-semana/",
-   "rotulo": "Ciclone no Sul",
+   "fonte": "Meteored e Inmet via NSC Total (5/12); Defesa Civil do RS via Agora RS (2/12); MIDR via Atlas Público (2/12)",
+   "url": "https://www.nsctotal.com.br/tempo/seis-estados-entram-em-alerta-para-ventos-de-ate-100-km-h-em-meio-a-formacao-de-dois-ciclones-na-costa-do-brasil",
+   "rotulo": "Ciclones no Sul",
    "lado": "t"
   },
   {
    "id": "peru-equador",
    "tipo": "enchente",
    "gravidade": "critico",
-   "titulo": "El Niño já deixa 36 mortos e 141 mil impactados no Equador",
+   "titulo": "Chuvas do El Niño já deixam 38 mortos no Equador",
    "local": "Manta (Equador) e Piura (Peru)",
-   "data": "2026-12-03",
+   "data": "2026-12-05",
    "lat": -3.1,
    "lon": -80.7,
-   "resumo": "As chuvas ligadas ao El Niño já mataram 36 pessoas e impactaram quase 142 mil no Equador desde agosto, segundo a SNGR. Na quinta (3/12), 24 rios e córregos transbordaram em quatro províncias.",
+   "resumo": "As chuvas ligadas ao El Niño já mataram 38 pessoas e afetaram mais de 155 mil no Equador desde agosto, segundo a SNGR. No sábado (5/12), enchentes fecharam trechos de estradas costeiras em Manabí.",
    "pontos": [
-    "Equador: 36 mortos, 23 feridos e 141.754 impactados de 29/8 a 1º/12 (SNGR, informe 118).",
-    "59.686 damnificados; 37.760 casas com danos e 147 destruídas.",
-    "3/12: 24 transbordamentos — 16 em Guayas, 6 em Los Ríos, 1 em El Oro e 1 em Santa Elena.",
+    "Equador: 38 mortos e mais de 155 mil afetados de 29/8 a 5/12 (SNGR); duas mortes nas últimas horas.",
+    "Mais de 2.500 eventos registrados desde agosto; 1 desaparecido em Manabí e 2 pescadores em Esmeraldas (ECU 911).",
+    "5/12: a rodovia E15 foi fechada em San Vicente e em Cañitas, e a E383 perto de Bahía de Caráquez.",
     "Piura (Peru): mais de 2.000 famílias afetadas (Indeci)."
    ],
-   "fonte": "SNGR via Teleamazonas (1º/12) e El Comercio (3/12); Indeci via La República (28/11)",
-   "url": "https://www.elcomercio.com/actualidad/ecuador/ecuador-registra-24-desbordamientosen-cuatro-provincias/",
+   "fonte": "SNGR via EFE/Infobae (5/12); Ministério de Infraestrutura via Deep Arrival (5/12); Indeci via La República (28/11)",
+   "url": "https://www.infobae.com/america/agencias/2026/12/05/asciende-a-38-el-numero-de-fallecidos-desde-el-29-de-agosto-por-el-nino-en-ecuador/",
    "rotulo": "Chuva Peru/Equador",
    "lado": "l"
   },
@@ -922,20 +922,20 @@ footer{border-top:1px solid var(--line)}
    "id": "mayon",
    "tipo": "vulcao",
    "gravidade": "alto",
-   "titulo": "Mayon segue em alerta 3 com novo domo de lava",
+   "titulo": "Domo de lava do Mayon cresce; alerta 3 continua",
    "local": "Albay, ilha de Luzon, Filipinas",
-   "data": "2026-11-29",
+   "data": "2026-12-03",
    "lat": 13.26,
    "lon": 123.69,
-   "resumo": "O vulcão Mayon, nas Filipinas, segue no nível de alerta 3, com novo domo de lava na cratera. A zona de perigo de 6 km continua proibida.",
+   "resumo": "O novo domo de lava do vulcão Mayon, nas Filipinas, cresceu 63.300 m³ desde 13 de novembro, segundo o Phivolcs. O alerta segue no nível 3, e a zona de perigo de 6 km continua proibida.",
    "pontos": [
-    "Sábado (28/11), 18h45: novo desmoronamento de rocha da cratera registrado pelo Phivolcs.",
-    "Boletim de 27/11: 8 terremotos vulcânicos e 9 desmoronamentos de rocha em 24 horas.",
-    "Emissão de 2.361 toneladas de SO₂ por dia medida em 26/11.",
-    "Quase 4.000 pessoas foram retiradas no início do mês; uma erupção em 11/11 lançou cinzas."
+    "Domo cresceu 63.300 m³ desde 13/11, com desmoronamentos ocasionais de rocha.",
+    "7 terremotos vulcânicos em 24 horas no boletim de 3/12.",
+    "Emissão de 3.215 toneladas de SO₂ por dia medida na quarta (2/12).",
+    "Quase 4.000 pessoas foram retiradas no início de novembro; uma erupção em 11/11 lançou cinzas."
    ],
-   "fonte": "Phivolcs via DZRH (29/11) e Geology Science (27/11)",
-   "url": "https://www.dzrh.com.ph/post/mayon-volcano-records-rockfall-from-summit-crater-alert-level-3-remains",
+   "fonte": "Phivolcs via GMA News (3/12); DZRH (29/11)",
+   "url": "https://www.gmanetwork.com/news/topstories/regions/1011558/mayon-volcano-s-new-lava-dome-has-grown-phivolcs/story/",
    "rotulo": "Vulcão Mayon",
    "lado": "r"
   },
@@ -943,26 +943,25 @@ footer{border-top:1px solid var(--line)}
    "id": "charles-leste",
    "tipo": "outro",
    "gravidade": "moderado",
-   "titulo": "Dana traz pancadas à Catalunha e Baleares; frio aperta na segunda",
-   "local": "Catalunha, Baleares e litoral mediterrâneo, Espanha",
-   "data": "2026-12-05",
+   "titulo": "Aviso amarelo de chuva em Valência e Alicante; frio aperta na segunda",
+   "local": "Litoral mediterrâneo e Catalunha, Espanha",
+   "data": "2026-12-06",
    "lat": 41.5,
    "lon": 1.6,
-   "resumo": "Uma pequena dana leva pancadas de chuva à Catalunha, Aragão e Baleares no sábado (5/12), segundo a AEMET. No domingo, a instabilidade chega ao litoral de Valência, Múrcia e leste da Andaluzia, e o frio se intensifica a partir de segunda.",
+   "resumo": "A AEMET emitiu aviso amarelo de chuva para o litoral sul de Valência e norte de Alicante neste domingo (6/12), por causa de uma pequena dana. Na Catalunha, o Meteocat prevê chuva fraca no litoral, tramontana forte e frio a partir de segunda.",
    "pontos": [
-    "Sexta (4/12): avisos amarelos por neblina densa, com visibilidade de cerca de 100 m no interior.",
-    "Sábado (5/12): pancadas na Catalunha, Aragão, norte de Valência e Baleares, fortes em pontos das ilhas.",
-    "Domingo (6/12): possíveis temporais entre o sul de Valência e o norte de Alicante.",
-    "Segunda (7/12): mínimas de 0 a -4 °C em algumas capitais do interior e geadas nas duas mesetas."
+    "Domingo, 4h a 23h59: até 20 l/m² em 1 hora ou 60 l/m² em 12 horas no sul de Valência e norte de Alicante (AEMET).",
+    "Catalunha: chuva fraca no litoral central e sul e rajadas acima de 50 km/h na Costa Brava (Meteocat).",
+    "Segunda (7/12): mínimas de 0 a -4 °C em capitais do interior e geadas nas duas mesetas (AEMET).",
+    "Quinta e sexta (10–11/12): nova tempestade entre Córsega e Sardenha traz neve aos Pireneus (Meteocat)."
    ],
-   "fonte": "AEMET via El Independiente (4/12)",
-   "url": "https://www.elindependiente.com/futuro/meteorologia/2026/12/04/aemet-alerta-lluvias-heladas-puente-diciembre-dana-mediterraneo/",
-   "rotulo": "Dana Espanha",
+   "fonte": "AEMET via Ecoticias (5/12) e El Independiente (4/12); Meteocat via Moncloa.com (5/12)",
+   "url": "https://www.ecoticias.com/hoyeco/aviso-amarillo-lluvia-domingo-litoral-sur-valencia-norte-alicante-aemet/53922/",
+   "rotulo": "Chuva Valência",
    "lado": "t"
   }
  ]
-}
-</script>
+}</script>
 
 <script>
 (function(){
@@ -1317,6 +1316,7 @@ footer{border-top:1px solid var(--line)}
   }
 })();
 </script>
+
 
 
 
