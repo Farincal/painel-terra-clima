@@ -60,6 +60,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -709,30 +710,29 @@ footer{border-top:1px solid var(--line)}
   </footer>
 </div>
 
-<script type="application/json" id="dados">
-{
- "atualizado": "2026-12-07T10:20:00+01:00",
- "manchete": "ciclone bertrand se intensifica a 205 km/h no índico, 623 cidades do brasil têm alerta de tempestade e chuva mata 5 crianças no equador",
+<script type="application/json" id="dados">{
+ "atualizado": "2026-12-07T16:30:00+01:00",
+ "manchete": "temporais deixam 850 mil casas sem luz na grande são paulo, ciclone bertrand segue a 205 km/h no índico e chuva do el niño soma 45 mortos no equador",
  "eventos": [
   {
    "id": "ciclone-sc",
    "tipo": "enchente",
    "gravidade": "critico",
-   "titulo": "Inmet põe 623 cidades de 5 estados em alerta laranja nesta segunda",
+   "titulo": "Temporal deixa mais de 850 mil imóveis sem luz na Grande SP",
    "local": "PR, SP, MS, MG e GO, Brasil",
    "data": "2026-12-07",
-   "lat": -22.3,
-   "lon": -48.6,
-   "resumo": "O Inmet emitiu alerta laranja de tempestade para 623 cidades do Paraná, São Paulo, Mato Grosso do Sul, Minas Gerais e Goiás nesta segunda (7/12). O aviso vale das 0h às 23h59 e inclui Campo Grande (MS).",
+   "lat": -23.6,
+   "lon": -46.6,
+   "resumo": "Ventos fortes deixaram mais de 853 mil clientes sem energia na Grande São Paulo na manhã desta segunda (7/12), segundo a Enel. O Inmet mantém alerta laranja de tempestade para 623 cidades de PR, SP, MS, MG e GO até as 23h59.",
    "pontos": [
-    "Segunda (7/12), 0h a 23h59: 30 a 60 mm por hora ou 50 a 100 mm por dia (Inmet).",
-    "Ventos de 60 a 100 km/h, com risco de queda de árvores e cortes de energia.",
-    "No domingo (6/12), o alerta laranja cobriu 535 cidades de PR, SP e MS.",
-    "Capital paulista: 25 mm previstos e rajadas acima de 50 km/h à tarde; risco elevado de alagamento e queda de árvores (Defesa Civil SP)."
+    "Enel: mais de 853 mil clientes sem luz às 6h48, 382 mil deles na capital; Ribeirão Pires ficou 100% sem energia.",
+    "Rajadas de até 75 km/h registradas; o Inmet prevê ventos de 60 a 100 km/h e até 100 mm de chuva por dia.",
+    "Defesa Civil de SP emitiu alerta severo de rajadas na região metropolitana, com alto risco de queda de árvores.",
+    "Terça (8/12): alertas de tempestade em 17 estados e no DF; quarta (9/12), alerta laranja no PR, SC, RS e MS."
    ],
-   "fonte": "Inmet via Jovem Pan (6/12); Defesa Civil SP e CGE via SP Agora (7/12)",
-   "url": "https://jovempan.com.br/brasil/inmet-alerta-laranja-tempestade-07-12-2026/",
-   "rotulo": "Temporais Centro-Sul",
+   "fonte": "Enel e Defesa Civil SP via Diário do Grande ABC (7/12); Inmet via O Tempo (7/12) e Jovem Pan (6/12)",
+   "url": "https://www.dgabc.com.br/Noticia/4372759/grande-sp-tem-alerta-para-vento-forte-e-chuva-ao-menos-850-mil-casas-estao-sem-luz",
+   "rotulo": "Temporal em SP",
    "lado": "r"
   },
   {
@@ -796,27 +796,6 @@ footer{border-top:1px solid var(--line)}
    "fonte": "ECU 911 e SNGR via Al Jazeera/AP (6/12); Indeci via La República (28/11)",
    "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador",
    "rotulo": "Chuva no Equador",
-   "lado": "l"
-  },
-  {
-   "id": "california-tempestade",
-   "tipo": "enchente",
-   "gravidade": "critico",
-   "titulo": "Achado corpo de idoso soterrado; tempestade deixa 3 mortos",
-   "local": "Sul da Califórnia (EUA) e Baja California (México)",
-   "data": "2026-12-04",
-   "lat": 34.1,
-   "lon": -118.4,
-   "resumo": "Bombeiros acharam na sexta (4/12) o corpo do homem de 72 anos soterrado por um fluxo de detritos em Lake Sherwood, no condado de Ventura, na Califórnia. A tempestade que trouxe chuva recorde ao sul da Califórnia e ao norte do México deixou ao menos três mortos.",
-   "pontos": [
-    "Long Beach: 103 mm num dia, recorde histórico diário; centro de LA: 92 mm em menos de 24 h.",
-    "Lake Sherwood: mais de 50 bombeiros removeram detritos e rochas por três dias até achar a vítima.",
-    "Camarillo: ao menos 267 de 1.772 animais morreram num rancho inundado após rompimento de dique.",
-    "Mortes: 1 em Oxnard, 1 em Lake Sherwood e 1 em Tijuana (México), onde 2 seguem desaparecidos."
-   ],
-   "fonte": "ABC7 Los Angeles (5/12); Ventura County Animal Services via Nature World News (4/12); weather.com (3/12)",
-   "url": "https://abc7.com/story/body-72-year-old-man-trapped-ventura-county-debris-flow-found-3-days-powerful-storm/20119789/",
-   "rotulo": "Chuva em LA",
    "lado": "l"
   },
   {
@@ -967,8 +946,7 @@ footer{border-top:1px solid var(--line)}
    "lado": "t"
   }
  ]
-}
-</script>
+}</script>
 
 <script>
 (function(){
@@ -1323,6 +1301,7 @@ footer{border-top:1px solid var(--line)}
   }
 })();
 </script>
+
 
 
 
