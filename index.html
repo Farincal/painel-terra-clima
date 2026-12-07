@@ -58,6 +58,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -707,48 +708,49 @@ footer{border-top:1px solid var(--line)}
   </footer>
 </div>
 
-<script type="application/json" id="dados">{
- "atualizado": "2026-12-06T22:25:00+01:00",
- "manchete": "bertrand sobe a 175 km/h no índico, enxurrada fere cinco nos açores e inmet mantém alerta de temporais em pr, sp e ms",
+<script type="application/json" id="dados">
+{
+ "atualizado": "2026-12-07T04:30:00+01:00",
+ "manchete": "deslizamento mata 5 crianças no equador, bertrand mantém 175 km/h no índico e 623 cidades do brasil têm alerta de tempestade",
  "eventos": [
   {
    "id": "ciclone-sc",
    "tipo": "enchente",
    "gravidade": "critico",
-   "titulo": "Inmet mantém alerta laranja de chuva intensa em PR, SP e MS",
-   "local": "PR, SP e MS, com reflexos em MG e RJ, Brasil",
-   "data": "2026-12-06",
+   "titulo": "Inmet põe 623 cidades de 5 estados em alerta laranja nesta segunda",
+   "local": "PR, SP, MS, MG e GO, Brasil",
+   "data": "2026-12-07",
    "lat": -22.3,
    "lon": -48.6,
-   "resumo": "O Inmet renovou neste domingo (6/12) o alerta laranja de chuva intensa para 535 cidades do Paraná, de São Paulo e de Mato Grosso do Sul, válido até 23h59. A Climatempo prevê mais de 140 mm em pontos de SP e do sul de MG até segunda (7/12).",
+   "resumo": "O Inmet emitiu alerta laranja de tempestade para 623 cidades do Paraná, São Paulo, Mato Grosso do Sul, Minas Gerais e Goiás nesta segunda (7/12). O aviso vale das 0h às 23h59 e inclui Campo Grande (MS).",
    "pontos": [
-    "Domingo, 10h15 a 23h59: 30 a 60 mm por hora ou 50 a 100 mm por dia e ventos de 60 a 100 km/h em PR, SP e MS (Inmet).",
-    "Risco de queda de árvores, cortes de energia e alagamentos na capital paulista, no ABC, no Vale do Paraíba e no norte do PR.",
-    "Domingo: até 70 mm na capital paulista e mais de 100 mm em pontos do sul de MG (Climatempo).",
-    "Defesa Civil de SP: estado em alerta de chuva desde 1º/12; houve alagamentos e deslizamentos em várias cidades."
+    "Segunda (7/12), 0h a 23h59: 30 a 60 mm por hora ou 50 a 100 mm por dia (Inmet).",
+    "Ventos de 60 a 100 km/h, com risco de queda de árvores e cortes de energia.",
+    "No domingo (6/12), o alerta laranja cobriu 535 cidades de PR, SP e MS.",
+    "Defesa Civil de SP: estado em alerta de chuva desde 1º/12, com alagamentos e deslizamentos."
    ],
-   "fonte": "Inmet via Jovem Pan (6/12) e Diário do Grande ABC (6/12); Climatempo (4/12); Defesa Civil SP via Agência SP (4/12)",
-   "url": "https://jovempan.com.br/brasil/inmet-alerta-laranja-chuvas-intensas-06-12-2026/",
-   "rotulo": "Temporais Sudeste",
+   "fonte": "Inmet via Jovem Pan (6/12); Defesa Civil SP via Agência SP (4/12)",
+   "url": "https://jovempan.com.br/brasil/inmet-alerta-laranja-tempestade-07-12-2026/",
+   "rotulo": "Temporais Centro-Sul",
    "lado": "r"
   },
   {
    "id": "bertrand",
    "tipo": "ciclone",
    "gravidade": "alto",
-   "titulo": "Ciclone Bertrand sobe a 175 km/h e pode passar de 200 km/h no Índico",
+   "titulo": "Ciclone Bertrand chega à categoria 3 com 175 km/h no Índico",
    "local": "Oceano Índico central, a cerca de 1.220 km a leste de Diego Garcia",
    "data": "2026-12-06",
-   "lat": -5.3,
-   "lon": 83.4,
-   "resumo": "O ciclone tropical Bertrand ganhou força e tem ventos de 175 km/h em alto-mar no Oceano Índico central. O JTWC prevê intensificação gradual e curva para sudoeste, sem ameaça a terra por enquanto.",
+   "lat": -4.8,
+   "lon": 83.3,
+   "resumo": "O ciclone tropical Bertrand tem ventos de 175 km/h em alto-mar no Oceano Índico central, sem ameaça a terra por enquanto. O JTWC prevê intensificação e curva para sudoeste nos próximos dias.",
    "pontos": [
-    "6/12, 18h UTC: ventos de 175 km/h e pressão de 965 hPa, a cerca de 1.220 km a leste de Diego Garcia.",
-    "Quase parado à tarde; anda para oés-noroeste a 7 km/h e deve curvar para sudoeste após 24 h.",
-    "Modelos indicam picos entre 165 e 230 km/h nas próximas 24 h; previsão máxima de 220 km/h.",
+    "Ventos sustentados de 175 km/h e rajadas de até 210 km/h; pressão de 965 hPa (6/12).",
+    "Cerca de 1.060 km a leste de Diego Garcia; anda para oés-noroeste a 7–8 km/h.",
+    "Deve curvar para sudoeste após 24 h; previsão máxima de 220 km/h.",
     "Ondas de até 8,5 m na área do ciclone."
    ],
-   "fonte": "JTWC via Zoom Earth (6/12, 21h UTC)",
+   "fonte": "JTWC via Zoom Earth (6/12, 21h UTC) e AccuWeather (6/12)",
    "url": "https://zoom.earth/storms/bertrand-2027/",
    "rotulo": "Ciclone Bertrand",
    "lado": "r"
@@ -778,21 +780,21 @@ footer{border-top:1px solid var(--line)}
    "id": "peru-equador",
    "tipo": "enchente",
    "gravidade": "critico",
-   "titulo": "Chuvas do El Niño já deixam 38 mortos no Equador",
-   "local": "Manta (Equador) e Piura (Peru)",
-   "data": "2026-12-05",
+   "titulo": "Deslizamento mata 5 crianças; chuvas do El Niño somam 45 mortos no Equador",
+   "local": "Santo Domingo e Manabí (Equador) e Piura (Peru)",
+   "data": "2026-12-06",
    "lat": -3.1,
    "lon": -80.7,
-   "resumo": "As chuvas ligadas ao El Niño já mataram 38 pessoas e afetaram mais de 155 mil no Equador desde agosto, segundo a SNGR. No sábado (5/12), enchentes fecharam trechos de estradas costeiras em Manabí.",
+   "resumo": "Um deslizamento soterrou a casa de uma família e matou cinco crianças em Nuevo Israel, em Santo Domingo de los Tsáchilas, no Equador. As chuvas ligadas ao El Niño já somam 45 mortos no país desde 29 de agosto.",
    "pontos": [
-    "Equador: 38 mortos e mais de 155 mil afetados de 29/8 a 5/12 (SNGR); duas mortes nas últimas horas.",
-    "Mais de 2.500 eventos registrados desde agosto; 1 desaparecido em Manabí e 2 pescadores em Esmeraldas (ECU 911).",
-    "5/12: a rodovia E15 foi fechada em San Vicente e em Cañitas, e a E383 perto de Bahía de Caráquez.",
+    "Nuevo Israel: 5 crianças da mesma família morreram na noite de sábado (5/12); 3 dias de luto.",
+    "San Vicente (Manabí): ao menos 3 mortos em enchentes e desaparecidos.",
+    "Equador: 45 mortos e mais de 2.500 ocorrências desde 29/8 (SNGR).",
     "Piura (Peru): mais de 2.000 famílias afetadas (Indeci)."
    ],
-   "fonte": "SNGR via EFE/Infobae (5/12); Ministério de Infraestrutura via Deep Arrival (5/12); Indeci via La República (28/11)",
-   "url": "https://www.infobae.com/america/agencias/2026/12/05/asciende-a-38-el-numero-de-fallecidos-desde-el-29-de-agosto-por-el-nino-en-ecuador/",
-   "rotulo": "Chuva Peru/Equador",
+   "fonte": "ECU 911 e SNGR via Al Jazeera/AP (6/12); Indeci via La República (28/11)",
+   "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador",
+   "rotulo": "Chuva no Equador",
    "lado": "l"
   },
   {
@@ -964,7 +966,8 @@ footer{border-top:1px solid var(--line)}
    "lado": "t"
   }
  ]
-}</script>
+}
+</script>
 
 <script>
 (function(){
@@ -1319,6 +1322,7 @@ footer{border-top:1px solid var(--line)}
   }
 })();
 </script>
+
 
 
 
