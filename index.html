@@ -66,6 +66,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -717,9 +718,72 @@ footer{border-top:1px solid var(--line)}
 
 <script type="application/json" id="dados">
 {
- "atualizado": "2026-12-08T22:30:00+01:00",
- "manchete": "ciclone bertrand chega a 230 km/h no índico, equador soma 47 mortos com o el niño e novo ciclone ameaça o sul na quarta",
+ "atualizado": "2026-12-09T04:25:00+01:00",
+ "manchete": "ciclone kaani nasce perto do sri lanka, bertrand segue a 230 km/h no índico e ciclone no prata traz temporais ao sul",
  "eventos": [
+  {
+   "id": "kaani",
+   "tipo": "ciclone",
+   "gravidade": "alto",
+   "titulo": "Ciclone Kaani se forma ao sul do Sri Lanka e ruma às Maldivas",
+   "local": "Oceano Índico, ao sul do Sri Lanka e a leste das Maldivas",
+   "data": "2026-12-09",
+   "lat": 3.5,
+   "lon": 78.6,
+   "resumo": "Formou-se o ciclone Kaani ao sul do Sri Lanka, muito perto da linha do Equador. Ele segue para oeste-sudoeste e deve cruzar as Maldivas por volta de sexta (11/12) com ventos de até 120 km/h.",
+   "pontos": [
+    "Nomeado pelo IMD na terça (8/12), às 17h30 da Índia; estava a cerca de 330 km a sudoeste de Galle na madrugada de quarta.",
+    "Previsão nas Maldivas: ventos de 110–120 km/h, com rajadas de até 130 km/h, na noite de 11/12.",
+    "Sri Lanka: chuva acima de 100 mm em partes das províncias Ocidental e Sabaragamuwa e rajadas de 60–70 km/h no litoral sul.",
+    "Alerta vermelho de deslizamentos em 13 divisões de Kandy, Matale e Nuwara Eliya."
+   ],
+   "fonte": "IMD e Departamento de Meteorologia do Sri Lanka via Newsfirst (9/12) e Matrix News (9/12)",
+   "url": "https://www.newsfirst.lk/2026/12/09/cyclone-kaani-intensifies-as-heavy-rain-and-strong-winds-expected-across-sri-lanka",
+   "rotulo": "Ciclone Kaani",
+   "lado": "t"
+  },
+  {
+   "id": "bertrand",
+   "tipo": "ciclone",
+   "gravidade": "alto",
+   "titulo": "Ciclone Bertrand ganha força e chega a 230 km/h no Índico",
+   "local": "Oceano Índico central, a cerca de 870 km a leste de Diego Garcia",
+   "data": "2026-12-09",
+   "lat": -7.0,
+   "lon": 80.2,
+   "resumo": "O ciclone tropical Bertrand mantém ventos de 230 km/h em alto-mar no Oceano Índico central, segundo o JTWC. Ele deve perder um pouco de força até quinta e voltar a se intensificar no fim de semana.",
+   "pontos": [
+    "Ventos de 230 km/h, com rajadas de 278 km/h; pressão de 937 hPa (JTWC, 8/12, 21h UTC).",
+    "Anda devagar para sudoeste, a 7 km/h, a cerca de 870 km a leste de Diego Garcia.",
+    "Previsão: cai para cerca de 213 km/h em 24–48 h e volta a 222 km/h em 60–96 h.",
+    "Em 5 dias deve estar perto de 15°S, 68°E, ainda longe de terra; ondas de até 11,9 m."
+   ],
+   "fonte": "JTWC, aviso nº 13, via Cyclocane (8/12, 21h UTC); Zoom Earth",
+   "url": "https://www.cyclocane.com/bertrand-storm-tracker/",
+   "rotulo": "Ciclone Bertrand",
+   "lado": "r"
+  },
+  {
+   "id": "parana-temporal",
+   "tipo": "enchente",
+   "gravidade": "critico",
+   "titulo": "Ciclone no Rio da Prata traz temporais e rajadas de até 90 km/h ao Sul",
+   "local": "Paraná, Santa Catarina e Rio Grande do Sul, Brasil",
+   "data": "2026-12-09",
+   "lat": -25.9,
+   "lon": -53.0,
+   "resumo": "Um ciclone extratropical se forma entre a noite de quarta (9/12) e a madrugada de quinta (10/12) perto da foz do Rio da Prata. O Rio Grande do Sul tem risco de temporais com granizo e vendavais, e a chuva forte se espalha por PR, SC, Centro-Oeste e Sudeste até sexta.",
+   "pontos": [
+    "Rajadas de 70 a 90 km/h na Lagoa dos Patos e no litoral gaúcho; 50 a 70 km/h no Sul e Leste do RS (MetSul).",
+    "Risco de chuva extrema no Noroeste e Norte do RS e no Oeste e Sudoeste do PR.",
+    "Quinta (10/12): pico do ciclone; temporais em SC e PR e, à tarde e noite, no Centro-Oeste e em SP.",
+    "Governo federal já reconheceu emergência em 22 cidades do PR, RS e SC (2/12)."
+   ],
+   "fonte": "MetSul (8/12, 19h26); Climatempo (8/12); MIDR (2/12)",
+   "url": "https://metsul.com/2026-12-08-quarta-tempo-ciclone/",
+   "rotulo": "Ciclone no Sul",
+   "lado": "t"
+  },
   {
    "id": "ciclone-sc",
    "tipo": "enchente",
@@ -731,57 +795,15 @@ footer{border-top:1px solid var(--line)}
    "lon": -46.6,
    "resumo": "Uma mulher morreu em Tarumã, no interior paulista, depois que o carro em que estava foi arrastado por uma enxurrada. Em Capivari, o rio bateu recorde de 4,48 m e cerca de 3.700 moradores foram afetados.",
    "pontos": [
-    "Capivari: rio a 4,48 m, acima do recorde de 4,34 m (2022); 242 pessoas em abrigos e emergência decretada.",
-    "Capivari: água cortada para 60% da população e aulas municipais suspensas até quarta (9/12).",
+    "Capivari: rio bateu 4,48 m, acima do recorde de 2022; na terça (8/12, 8h) já caía para 3,90 m, ainda acima da cota de transbordo (2,35 m).",
+    "Capivari: cerca de 1.200 casas afetadas e 254 pessoas em quatro abrigos; outras 9 cidades somam 311 desabrigados.",
     "Enel: pico de mais de 850 mil imóveis sem luz na segunda; à noite, cerca de 90% religados.",
     "Defesa Civil: 6 mortes por chuva em SP de 1 a 7/12 e 18 desde 15/10; alerta segue pelo solo encharcado."
    ],
-   "fonte": "Prefeitura de Capivari via Piranot (8/12); Defesa Civil via Metrópoles (7/12); Enel via Agência Brasil (7/12)",
+   "fonte": "Defesa Civil de Capivari via CNN Brasil (8/12); Piranot (8/12); Defesa Civil via Metrópoles (7/12); Enel via Agência Brasil (7/12)",
    "url": "https://www.piranot.com.br/2026/12/08/noticias/brasil/cheia-rio-capivari-capivari-sp/",
    "rotulo": "Temporal em SP",
    "lado": "r"
-  },
-  {
-   "id": "bertrand",
-   "tipo": "ciclone",
-   "gravidade": "alto",
-   "titulo": "Ciclone Bertrand ganha força e chega a 230 km/h no Índico",
-   "local": "Oceano Índico central, a cerca de 870 km a leste de Diego Garcia",
-   "data": "2026-12-08",
-   "lat": -6.6,
-   "lon": 80.4,
-   "resumo": "O ciclone tropical Bertrand se fortaleceu e tem ventos de 230 km/h em alto-mar no Oceano Índico central. Ele deve enfraquecer um pouco em 36 a 48 horas e voltar a se intensificar depois.",
-   "pontos": [
-    "Ventos sustentados de 230 km/h; pressão de 937 hPa (8/12, 18h UTC).",
-    "Está a cerca de 872 km a leste de Diego Garcia, andando devagar, a 7 km/h, para sudoeste.",
-    "Previsão: leve enfraquecimento em 36–48 h e nova intensificação quando acelerar.",
-    "Ondas de até 11,9 m perto do centro; segue em alto-mar."
-   ],
-   "fonte": "JTWC via Zoom Earth (8/12, 21h UTC)",
-   "url": "https://zoom.earth/storms/bertrand-2027/",
-   "rotulo": "Ciclone Bertrand",
-   "lado": "r"
-  },
-  {
-   "id": "parana-temporal",
-   "tipo": "enchente",
-   "gravidade": "critico",
-   "titulo": "Novo ciclone traz temporais e rajadas de até 90 km/h ao Sul na quarta",
-   "local": "Paraná, Santa Catarina e Rio Grande do Sul, Brasil",
-   "data": "2026-12-08",
-   "lat": -25.9,
-   "lon": -53.0,
-   "resumo": "Um novo ciclone extratropical deve se formar na quarta (9/12) perto da foz do Rio da Prata e provocar temporais no Sul do Brasil. O risco de tempestades com granizo e vendavais segue até a manhã de quinta (10/12).",
-   "pontos": [
-    "Quarta (9/12): rajadas de até 90 km/h no RS, SC e PR, com granizo e muitos raios (MetSul).",
-    "Mais de 70 mm em 24 h nas Missões (RS), como Santo Ângelo e Ijuí, e no sudoeste do PR.",
-    "Quinta e sexta (10–11/12): chuva forte segue no norte do RS, em SC e no PR.",
-    "Governo federal já reconheceu emergência em 22 cidades do PR, RS e SC (2/12)."
-   ],
-   "fonte": "MetSul via Correio do Povo (8/12); Climatempo via Clima ao Vivo (7/12); MIDR (2/12)",
-   "url": "https://www.climaaovivo.com.br/noticias/ciclone-extratropical-pode-trazer-temporais-e-rajadas-de-ate-90-km-h-ao-sul-na-quarta-feira-09-07-12-26",
-   "rotulo": "Ciclone no Sul",
-   "lado": "t"
   },
   {
    "id": "peru-equador",
@@ -794,12 +816,12 @@ footer{border-top:1px solid var(--line)}
    "lon": -80.7,
    "resumo": "As chuvas ligadas ao El Niño já deixaram 47 mortos e mais de 180 mil pessoas atingidas no Equador desde 29 de agosto. Em San Vicente (Manabí), equipes acharam 7 corpos e procuram cerca de 20 desaparecidos após um aluvião.",
    "pontos": [
-    "SNGR (7/12): 47 mortos, 74 feridos, 180.026 atingidos e 51.456 casas afetadas em 24 províncias.",
-    "San Vicente: 7 corpos encontrados e cerca de 20 desaparecidos (estimativa preliminar); 645 pessoas em abrigo.",
-    "Nuevo Israel (Santo Domingo): 5 crianças da mesma família morreram em deslizamento (5/12).",
+    "SNGR: 47 mortos, 74 feridos, 180.026 atingidos e cerca de 75 mil desabrigados em 24 províncias.",
+    "San Vicente: 7 mortos, cerca de 20 desaparecidos e mais de 600 casas afetadas; o presidente Noboa anunciou um plano de moradias (8/12).",
+    "Inamhi prevê novas chuvas fortes na Costa, com Manabí, e as mais intensas em El Oro e Loja.",
     "Piura (Peru): 142 mm em uma noite, cerca de 14 vezes a média de novembro."
    ],
-   "fonte": "SNGR via Teleamazonas (8/12); FM Mundo (8/12); AP (6–7/12)",
+   "fonte": "SNGR via Teleamazonas e La República (8/12); Metro Ecuador (8/12); AP (6–7/12)",
    "url": "https://www.teleamazonas.com/actualidad/noticias/ecuador/fenomeno-nino-fallecidos-impactados-ecuador-sngr-135258/",
    "rotulo": "Chuva no Equador",
    "lado": "l"
@@ -826,85 +848,43 @@ footer{border-top:1px solid var(--line)}
    "lado": "t"
   },
   {
-   "id": "gaza-chuva",
-   "tipo": "enchente",
-   "gravidade": "moderado",
-   "titulo": "Chuva forte alaga 12 campos de deslocados em Gaza",
-   "local": "Faixa de Gaza",
-   "data": "2026-12-05",
-   "lat": 31.42,
-   "lon": 34.38,
-   "resumo": "A chuva forte da madrugada de sábado (5/12) alagou 12 campos de deslocados na Faixa de Gaza, atingindo mais de 1.000 famílias. Equipes de resgate tiveram dificuldade de chegar a algumas áreas por causa da água parada.",
-   "pontos": [
-    "Mais de 1.000 famílias e mais de 4.000 deslocados atingidos em 12 campos (WAFA).",
-    "ONU: mais de 550 ações de resposta a enchentes desde o início das chuvas (OCHA, 7/12).",
-    "Cerca de 295 mil famílias precisam de ajuda de abrigo para o inverno (OCHA, 3/12).",
-    "Cerca de 1,4 milhão de deslocados vivem em campos de barracas."
-   ],
-   "fonte": "WAFA (5/12); ONU/OCHA via UN News (7/12)",
-   "url": "https://english.wafa.ps/Pages/Details/177584",
-   "rotulo": "Chuva em Gaza",
-   "lado": "b"
-  },
-  {
-   "id": "acores-enchente",
-   "tipo": "enchente",
-   "gravidade": "moderado",
-   "titulo": "Enxurrada deixa feridos e desalojados nos Açores",
-   "local": "Ilha de São Miguel, Açores, Portugal",
-   "data": "2026-12-05",
-   "lat": 37.75,
-   "lon": -25.57,
-   "resumo": "Uma enxurrada causada por chuva forte na madrugada de sábado (5/12) feriu ao menos cinco pessoas na ilha de São Miguel, nos Açores. Dezenas de moradores ficaram desalojados no município de Lagoa.",
-   "pontos": [
-    "Ao menos 5 feridos; cerca de 20 pessoas precisaram de atendimento, a maioria por hipotermia.",
-    "Áreas mais atingidas: Santa Cruz e Água de Pau, em Lagoa.",
-    "Moradores acamados foram retirados de casa.",
-    "O IPMA mantinha aviso amarelo de chuva forte e trovoadas."
-   ],
-   "fonte": "Prefeito de Lagoa via Al Jazeera/AFP (6/12)",
-   "url": "https://aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores",
-   "rotulo": "Enxurrada Açores",
-   "lado": "t"
-  },
-  {
-   "id": "nepal-enchente",
-   "tipo": "enchente",
+   "id": "mayon",
+   "tipo": "vulcao",
    "gravidade": "alto",
-   "titulo": "Mortes na enchente de agosto no Nepal passam de 5.300",
-   "local": "Nepal e fronteira com o Tibete (China)",
-   "data": "2026-12-04",
-   "lat": 27.9,
-   "lon": 85.2,
-   "resumo": "O total oficial de mortos na enxurrada de agosto no Nepal chegou a 5.366, depois que o governo declarou mortos 3.915 desaparecidos. A medida libera certidões de óbito para indenizações, seguros e heranças.",
+   "titulo": "Domo de lava do Mayon cresce; alerta 3 continua",
+   "local": "Albay, ilha de Luzon, Filipinas",
+   "data": "2026-12-03",
+   "lat": 13.26,
+   "lon": 123.69,
+   "resumo": "O novo domo de lava do vulcão Mayon, nas Filipinas, cresceu 63.300 m³ desde 13 de novembro, segundo o Phivolcs. O alerta segue no nível 3, e a zona de perigo de 6 km continua proibida.",
    "pontos": [
-    "Total oficial: 5.366 mortos; 3.915 eram desaparecidos, entre eles 623 estrangeiros.",
-    "No Tibete (China), autoridades locais relatam 43 mortos e 519 desaparecidos.",
-    "Dezenas de pontes e várias hidrelétricas destruídas ou muito danificadas.",
-    "Reconstrução estimada em cerca de US$ 5 bilhões; a ONU destinou US$ 21,6 milhões."
+    "Domo cresceu 63.300 m³ desde 13/11, com desmoronamentos ocasionais de rocha.",
+    "7 terremotos vulcânicos em 24 horas no boletim de 3/12.",
+    "Emissão de 3.215 toneladas de SO₂ por dia medida na quarta (2/12).",
+    "Quase 4.000 pessoas foram retiradas no início de novembro; uma erupção em 11/11 lançou cinzas."
    ],
-   "fonte": "NDRRMA do Nepal via NYT/GV Wire (4/12) e AP/weather.com (3/12)",
-   "url": "https://gvwire.com/2026/12/04/nepal-tibet-flood-death-toll/",
-   "rotulo": "Enchente Nepal",
-   "lado": "t"
+   "fonte": "Phivolcs via GMA News (3/12); DZRH (29/11)",
+   "url": "https://www.gmanetwork.com/news/topstories/regions/1011558/mayon-volcano-s-new-lava-dome-has-grown-phivolcs/story/",
+   "rotulo": "Vulcão Mayon",
+   "lado": "r"
   },
   {
    "id": "flinders-incendio",
    "tipo": "incendio",
    "gravidade": "alto",
-   "titulo": "Fogo na ilha Flinders chega a 17 mil hectares e volta a forçar retiradas",
+   "titulo": "Fogo na ilha Flinders passa de 17 mil hectares",
    "local": "Ilha Flinders, Tasmânia, Austrália",
-   "data": "2026-12-02",
+   "data": "2026-12-05",
    "lat": -39.9,
    "lon": 147.9,
-   "resumo": "O incêndio na ilha Flinders, na Tasmânia, já queimou cerca de 17 mil hectares, 13% da ilha. Um novo alerta de emergência na quarta (2/12) mandou moradores da área de Wingaroo saírem imediatamente.",
+   "resumo": "O incêndio na ilha Flinders, na Tasmânia, já queimou cerca de 17.400 hectares, quase 13% da ilha. O fogo não cresceu muito nos últimos dias, mas o vento forte ainda dificulta o controle.",
    "pontos": [
-    "Cerca de 17.000 hectares queimados no norte da ilha, que tem 136 mil hectares.",
+    "Cerca de 17.400 hectares queimados no norte da ilha, que tem 136 mil hectares (5/12).",
     "11 propriedades atingidas, com 24 estruturas: uma casa, 12 galpões e barracas de glamping.",
     "Cerca de 50 bombeiros combatem o fogo, que começou em 19/11 e segue ativo.",
-    "Tempo seco e ventoso reacendeu o incêndio; a ilha tem cerca de 900 moradores."
+    "Alertas seguem para Wingaroo, Foochow e Withers Hill; a ilha tem cerca de 900 moradores."
    ],
-   "fonte": "AAP (2/12); Tasmania Fire Service via ABC News (30/11)",
+   "fonte": "Tasmania Fire Service via Rus Tourism News (5/12); AAP (2/12)",
    "url": "https://aapnews.aap.com.au/news/remote-island-bushfire-flares-in-windy-drier-weather",
    "rotulo": "Fogo na Tasmânia",
    "lado": "l"
@@ -929,27 +909,6 @@ footer{border-top:1px solid var(--line)}
    "url": "https://www.1news.co.nz/2026/11/18/fiji-declares-nationwide-state-of-disaster-as-el-nino-drought-worsens/",
    "rotulo": "Seca em Fiji",
    "lado": "b"
-  },
-  {
-   "id": "mayon",
-   "tipo": "vulcao",
-   "gravidade": "alto",
-   "titulo": "Domo de lava do Mayon cresce; alerta 3 continua",
-   "local": "Albay, ilha de Luzon, Filipinas",
-   "data": "2026-12-03",
-   "lat": 13.26,
-   "lon": 123.69,
-   "resumo": "O novo domo de lava do vulcão Mayon, nas Filipinas, cresceu 63.300 m³ desde 13 de novembro, segundo o Phivolcs. O alerta segue no nível 3, e a zona de perigo de 6 km continua proibida.",
-   "pontos": [
-    "Domo cresceu 63.300 m³ desde 13/11, com desmoronamentos ocasionais de rocha.",
-    "7 terremotos vulcânicos em 24 horas no boletim de 3/12.",
-    "Emissão de 3.215 toneladas de SO₂ por dia medida na quarta (2/12).",
-    "Quase 4.000 pessoas foram retiradas no início de novembro; uma erupção em 11/11 lançou cinzas."
-   ],
-   "fonte": "Phivolcs via GMA News (3/12); DZRH (29/11)",
-   "url": "https://www.gmanetwork.com/news/topstories/regions/1011558/mayon-volcano-s-new-lava-dome-has-grown-phivolcs/story/",
-   "rotulo": "Vulcão Mayon",
-   "lado": "r"
   }
  ]
 }
@@ -1308,6 +1267,11 @@ footer{border-top:1px solid var(--line)}
   }
 })();
 </script>
+
+
+</body></html>
+
+</body></html>
 
 </body>
 </html>
