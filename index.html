@@ -72,6 +72,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -597,7 +598,7 @@ footer{border-top:1px solid var(--line)}
     <div class="eqlist" id="eq-list"></div>
   </section>
 
-  <div class="sechead" style="border-top:1px solid var(--line);padding-top:20px"><h2>Destaque: El Niño 2026–27</h2><span class="lbl">NOAA · IRI · nov/2026</span></div>
+  <div class="sechead" style="border-top:1px solid var(--line);padding-top:20px"><h2>Destaque: El Niño 2026–27</h2><span class="lbl">NOAA · IRI · dez/2026</span></div>
 
   <section id="boletins" class="bulls" aria-label="Boletins">
     <article class="panel bull">
@@ -622,12 +623,12 @@ footer{border-top:1px solid var(--line)}
     <article class="panel bull">
       <header><h3>Boletim de previsão</h3><span class="sev r">Muito forte</span></header>
       <div class="kv">
-        <span>Forte a muito forte até jan–mar 27</span><b class="h">&gt;79%</b>
-        <span>Recorde desde 1950 (out–dez)</span><b class="h">~60%</b>
+        <span>Forte a muito forte até jan–mar 27</span><b class="h">&gt;81%</b>
+        <span>Evento histórico (nov–jan)</span><b class="h">~25%</b>
         <span>Média de 27 modelos (out–dez)</span><b class="h">+3,5°</b>
         <span>El Niño em mai–jul 2027</span><b class="w">60%</b>
       </div>
-      <p>NOAA CPC (12/11/2026) e IRI (19/10/2026).</p>
+      <p>NOAA CPC (10/12/2026) e IRI (19/10/2026).</p>
     </article>
     <article class="panel bull">
       <header><h3>Oceano Índico</h3><span class="sev b">IOD positivo</span></header>
@@ -686,8 +687,9 @@ footer{border-top:1px solid var(--line)}
   </section>
 
   <section id="noticias" class="panel card" aria-label="Notícias">
-    <div class="sechead"><h2>Notícias do El Niño</h2><span class="lbl">Set–nov 2026</span></div>
+    <div class="sechead"><h2>Notícias do El Niño</h2><span class="lbl">Set–dez 2026</span></div>
     <div class="feed">
+      <div class="item"><time datetime="2026-12-10">10 DEZ</time><div><h3>NOAA: El Niño deve atingir o pico em um ou dois meses</h3><p>Boletim mensal do CPC de 10/12: chance acima de 81% de El Niño forte a muito forte até jan–mar 2027, com enfraquecimento na primavera do hemisfério norte. O Niño 3.4 de novembro recuou a +2,3 °C, enquanto Niño 3 (+3,6 °C) e Niño 1+2 (+5,0 °C) subiram. A chance de evento histórico em nov–jan caiu para cerca de 1 em 4.</p></div></div>
       <div class="item"><time datetime="2026-11-30">30 NOV</time><div><h3>Niño 3.4 sobe a +2,4 °C; Niño 1+2 chega a +5,2 °C</h3><p>Atualização semanal do CPC de 30/11: Niño 3.4 a +2,4 °C, Niño 3 a +3,9 °C e Niño 1+2 a +5,2 °C. Niño 4 fica em +0,3 °C.</p></div></div>
       <div class="item"><time datetime="2026-11-16">16 NOV</time><div><h3>Niño 3.4 recua a +2,2 °C; Niño 3 cai a +3,4 °C</h3><p>Atualização semanal do CPC de 16/11: Niño 3.4 a +2,2 °C, Niño 3 a +3,4 °C e Niño 1+2 a +4,6 °C. Niño 4 fica em 0,0 °C.</p></div></div>
       <div class="item"><time datetime="2026-11-12">12 NOV</time><div><h3>NOAA reduz para cerca de 60% a chance de El Niño recorde</h3><p>Boletim mensal do CPC de 12/11: El Niño segue se fortalecendo, com mais de 79% de chance de forte a muito forte até jan–mar 2027, e deve começar a enfraquecer no início de 2027. A chance de superar todos os eventos desde 1950 caiu de 83% para cerca de 60% em out–dez e nov–jan; a imprensa cita mais de 30% de chance de La Niña em jun–ago 2027.</p></div></div>
@@ -723,29 +725,50 @@ footer{border-top:1px solid var(--line)}
 
 <script type="application/json" id="dados">
 {
- "atualizado": "2026-12-10T10:30:00+01:00",
- "manchete": "ciclone kaani acelera rumo às maldivas, ciclone extratropical traz vendaval ao sul do brasil e temporal no paraguai deixa 11 mortos",
+ "atualizado": "2026-12-10T16:30:00+01:00",
+ "manchete": "maldivas declaram desastre nacional com a chegada do ciclone kaani, ciclone extratropical põe 10 estados em alerta e calor extremo atinge o centro do brasil",
  "eventos": [
   {
    "id": "kaani",
    "tipo": "ciclone",
    "gravidade": "critico",
-   "titulo": "Ciclone Kaani acelera e deve cruzar as Maldivas na sexta",
-   "local": "Oceano Índico, a cerca de 410 km ao sul de Malé (Maldivas)",
+   "titulo": "Maldivas declaram desastre nacional com a chegada do ciclone Kaani",
+   "local": "Oceano Índico, a cerca de 290 km a leste-sudeste do atol de Laamu (Maldivas)",
    "data": "2026-12-10",
-   "lat": 2.5,
-   "lon": 76.8,
-   "resumo": "O ciclone Kaani acelerou rumo às Maldivas e deve cruzar o país entre a manhã e o meio-dia de sexta (11/12), perto do atol de Laamu. O IMD prevê que ele chegue como tempestade ciclônica severa, com ventos de até 120 km/h.",
+   "lat": 0.9,
+   "lon": 75.9,
+   "resumo": "O presidente Mohamed Muizzu declarou desastre nacional nas Maldivas na tarde de quinta (10/12) por causa do ciclone Kaani. O serviço meteorológico prevê que a tempestade ciclônica severa cruze o país entre os atóis de Thaa e Laamu entre 5h e meio-dia de sexta (11/12).",
    "pontos": [
-    "Às 8h de quinta (10/12) estava a cerca de 410 km de Malé, andando para noroeste a 19 km/h (eram 12 km/h às 5h).",
-    "Ventos sustentados de 95–105 km/h, com rajadas perto de 115 km/h; na travessia, 110–120 km/h e rajadas de até 130 km/h.",
-    "Alerta amarelo em todo o país; chuva já atinge Addu City e há alagamentos em Malé, com bombas do MNDF.",
-    "Mergulho e esportes aquáticos suspensos; viagens por mar não essenciais desaconselhadas; deve virar depressão até 13/12."
+    "Às 14h de quinta, estava a cerca de 289 km a leste-sudeste de Kadhdhoo (Laamu), andando para oés-noroeste.",
+    "Ventos de 95–115 km/h e rajadas de até 130 km/h entre Meemu e Laamu; 40–50 km/h em Malé.",
+    "Alerta laranja em todo o país das 17h de quinta às 2h de sexta, com uso do mar proibido.",
+    "O IMD (Índia) alerta para maré de tempestade de 1,5 a 2,5 m acima da maré em áreas baixas."
    ],
-   "fonte": "IMD e Serviço Meteorológico das Maldivas via Edition.mv (10/12, 12h42) e DD News (10/12)",
-   "url": "https://edition.mv/news/56473",
+   "fonte": "MMS e IMD via Maldives Independent (10/12, 20h21); DD News (10/12)",
+   "url": "https://maldivesindependent.com/kaani",
    "rotulo": "Ciclone Kaani",
    "lado": "t"
+  },
+  {
+   "id": "parana-temporal",
+   "tipo": "enchente",
+   "gravidade": "critico",
+   "titulo": "Ciclone extratropical se aprofunda e põe 10 estados em alerta",
+   "local": "Paraná, Santa Catarina e Rio Grande do Sul, Brasil",
+   "data": "2026-12-10",
+   "lat": -25.9,
+   "lon": -53.0,
+   "resumo": "Um ciclone extratropical se formou na quinta (10/12) na costa do Uruguai e se aprofunda rápido, com temporais e vendaval no Sul do Brasil. O Inmet tem alertas para 2.377 municípios em 10 estados.",
+   "pontos": [
+    "Pressão central deve cair de cerca de 997 hPa para 984 hPa na tarde de quinta.",
+    "Alerta laranja de vendaval (60–100 km/h) em 244 cidades do RS e de SC, entre elas Porto Alegre, Pelotas e Rio Grande.",
+    "Alerta laranja de tempestade em 1.100 municípios de PR, SP, SC, MS e RJ: até 100 mm/dia e granizo.",
+    "Sexta (11/12): alerta laranja segue em 659 municípios de RS, SC, PR, MS e SP."
+   ],
+   "fonte": "Inmet via O Tempo (10/12); MetSul (9/12)",
+   "url": "https://www.otempo.com.br/tempo/2026/12/10/ciclone-se-forma-nesta-quinta-e-poe-10-estados-e-2-3-mil-cidades-em-alerta-de-temporal-veja-a-rota",
+   "rotulo": "Ciclone no Sul",
+   "lado": "r"
   },
   {
    "id": "paraguai-temporal",
@@ -767,27 +790,6 @@ footer{border-top:1px solid var(--line)}
    "url": "https://www.wlrn.org/americas/2026-12-09/storms-tear-through-paraguays-capital-killing-at-least-11-and-cutting-power-to-most-of-the-city",
    "rotulo": "Temporal Paraguai",
    "lado": "l"
-  },
-  {
-   "id": "parana-temporal",
-   "tipo": "enchente",
-   "gravidade": "critico",
-   "titulo": "Ciclone extratropical se forma no Uruguai e traz temporais ao Sul",
-   "local": "Paraná, Santa Catarina e Rio Grande do Sul, Brasil",
-   "data": "2026-12-10",
-   "lat": -25.9,
-   "lon": -53.0,
-   "resumo": "Um ciclone extratropical se aprofunda nesta quinta (10/12) na costa do Uruguai e traz vendaval e temporais ao Sul do Brasil. O Inmet emitiu alerta laranja de vendaval para o RS, com ventos de 60 a 100 km/h.",
-   "pontos": [
-    "Inmet: alerta laranja de vendaval no RS nesta quinta, com risco de queda de árvores e destelhamentos; Litoral, Serra, Região Metropolitana e Sul entre as áreas.",
-    "Rajadas de até 100 km/h nas serras gaúcha e catarinense; 70–90 km/h no resto do RS, SC e PR; até 70 km/h na Grande SP.",
-    "Chuva de até 100 mm/dia no PR e mais de 70 mm no oeste do RS; o pico do vento vai da manhã à tarde de quinta.",
-    "Em Clorinda (Argentina), na divisa com o Paraguai, ventos de cerca de 100 km/h derrubaram postes e telhados."
-   ],
-   "fonte": "Inmet via Agora RS (9/12) e TV Sim/g1 (10/12); MetSul (9/12)",
-   "url": "https://tvsimbrasil.com.br/brasil/infra/noticia/2026/12/10/ciclone-apos-mortes-paraguai-leva-ventos-100-km-h-sul",
-   "rotulo": "Ciclone no Sul",
-   "lado": "r"
   },
   {
    "id": "ciclone-sc",
@@ -832,22 +834,43 @@ footer{border-top:1px solid var(--line)}
    "lado": "l"
   },
   {
+   "id": "calor-brasil",
+   "tipo": "calor",
+   "gravidade": "alto",
+   "titulo": "Inmet põe 5 estados em alerta vermelho por onda de calor",
+   "local": "Bahia, Minas Gerais, Goiás, Tocantins e Piauí, Brasil",
+   "data": "2026-12-10",
+   "lat": -13.5,
+   "lon": -44.5,
+   "resumo": "O Inmet emitiu alerta vermelho, de grande perigo, por onda de calor em áreas de cinco estados até domingo (14/12). As temperaturas devem ficar cerca de 5 °C acima da média por mais de cinco dias.",
+   "pontos": [
+    "Alerta vermelho de 9/12 (10h55) até 14/12 (23h59), com risco à saúde.",
+    "Áreas: centro e oeste da Bahia, Norte e Noroeste de Minas, leste e norte de Goiás, leste do Tocantins e sudoeste do Piauí.",
+    "Temperatura cerca de 5 °C acima da média por mais de cinco dias seguidos.",
+    "O calor não tem relação com o ciclone que traz temporais ao Sul."
+   ],
+   "fonte": "Inmet via Clima ao Vivo (10/12) e O Tempo (9/12)",
+   "url": "https://www.climaaovivo.com.br/noticias/onda-de-calor-ate-14-de-dezembro-veja-quais-regioes-estao-em-alerta-vermelho-do-inmet-10-12-26",
+   "rotulo": "Calor no Brasil",
+   "lado": "t"
+  },
+  {
    "id": "bertrand",
    "tipo": "ciclone",
    "gravidade": "alto",
-   "titulo": "Ciclone Bertrand enfraquece, mas deve voltar a ganhar força",
-   "local": "Oceano Índico central, a cerca de 680 km a leste de Diego Garcia",
+   "titulo": "Ciclone Bertrand deve voltar a se intensificar em alto-mar",
+   "local": "Oceano Índico central, a cerca de 620 km a leste-sudeste de Diego Garcia",
    "data": "2026-12-10",
-   "lat": -8.0,
-   "lon": 78.6,
-   "resumo": "O ciclone tropical Bertrand enfraqueceu para cerca de 150 km/h em alto-mar no Oceano Índico central. A previsão é de nova intensificação para cerca de 215 km/h em 36 horas, ainda longe de terra.",
+   "lat": -9.4,
+   "lon": 77.6,
+   "resumo": "O ciclone tropical Bertrand mantém ventos de cerca de 150 km/h em alto-mar no Oceano Índico central. O JTWC prevê nova intensificação para cerca de 215 km/h em 36 horas, longe de terra.",
    "pontos": [
-    "Ventos de 150 km/h às 9h UTC de 10/12, após pico de 240 km/h em 9/12.",
-    "Pressão de 976 hPa às 6h UTC de 10/12; anda para sudoeste a cerca de 9 km/h, a cerca de 680 km a leste de Diego Garcia.",
-    "Previsão: cerca de 215 km/h em 36 horas; depois de uns 3 dias, vento em altitude e ar seco devem enfraquecê-lo rápido.",
+    "Ventos de 150 km/h às 15h UTC de 10/12, após pico de 240 km/h em 9/12.",
+    "Pressão de 974 hPa às 12h UTC; anda para oés-sudoeste a 11 km/h, a cerca de 620 km de Diego Garcia.",
+    "Deve virar para o sul em cerca de 3 dias e depois enfraquecer com vento em altitude e mar mais frio.",
     "Ondas de até 9,1 m; a rota prevista não atinge terra."
    ],
-   "fonte": "JTWC via Zoom Earth (10/12, 9h UTC)",
+   "fonte": "JTWC via Zoom Earth (10/12, 15h UTC)",
    "url": "https://zoom.earth/storms/bertrand-2027/",
    "rotulo": "Ciclone Bertrand",
    "lado": "r"
@@ -856,19 +879,19 @@ footer{border-top:1px solid var(--line)}
    "id": "sydney-incendio",
    "tipo": "incendio",
    "gravidade": "alto",
-   "titulo": "Incêndio queima 400 hectares perto de Sydney; calor de 40 °C a caminho",
+   "titulo": "Fogo perto de Sydney é rebaixado; calor de até 43 °C a caminho",
    "local": "St Helens Park e Wedderburn, sudoeste de Sydney, Austrália",
    "data": "2026-12-09",
    "lat": -34.1,
    "lon": 150.8,
-   "resumo": "Um incêndio queimou mais de 400 hectares em poucas horas no sudoeste de Sydney na quarta (9/12) e ameaçou cerca de duas dúzias de casas. Uma onda de calor com máximas acima de 40 °C deve elevar o risco de fogo em Nova Gales do Sul no domingo e na segunda (13–14/12).",
+   "resumo": "O incêndio de St Helens Park, no sudoeste de Sydney, foi rebaixado para o nível \"observe e aja\", mas ainda não está contido. Uma onda de calor severa deve atingir Nova Gales do Sul de sábado a segunda (12–14/12).",
    "pontos": [
-    "Aviso de emergência emitido; cerca de 400 bombeiros trabalharam até a noite de quarta.",
-    "Nenhuma casa destruída foi informada; os bombeiros esperavam novos focos na quinta (10/12).",
+    "Entre 364 e mais de 400 hectares queimados; o fogo chegou a 50 m de casas, sem casas perdidas.",
     "Alerta de onda de calor severa para Northern Rivers e Mid North Coast no sábado (12/12).",
-    "Sydney deve chegar a 39 °C na segunda (14/12)."
+    "Até 43 °C na periferia oeste de Sydney no domingo; 39 °C no centro na segunda (14/12).",
+    "O pico do risco de fogo é esperado na segunda, antes de uma frente fria à noite."
    ],
-   "fonte": "NSW Rural Fire Service e BoM via ABC News (10/12)",
+   "fonte": "NSW RFS e BoM via ABC News (10/12) e Around Prague/Nine (10/12)",
    "url": "https://www.abc.net.au/news/2026-12-10/nsw-st-helens-park-bushfire-season-wedderburn-sydney/107482458",
    "rotulo": "Fogo em Sydney",
    "lado": "r"
@@ -877,21 +900,21 @@ footer{border-top:1px solid var(--line)}
    "id": "charles-leste",
    "tipo": "outro",
    "gravidade": "moderado",
-   "titulo": "Frio abaixo do normal na Espanha; vento forte nos Pireneus na sexta",
+   "titulo": "Catalunha em alerta laranja por vento forte nos Pireneus na sexta",
    "local": "Interior da Espanha e Catalunha",
    "data": "2026-12-10",
-   "lat": 41.0,
-   "lon": -2.5,
-   "resumo": "A AEMET mantém avisos amarelos por frio nesta quinta (10/12), com mínimas de até -6 °C em Albarracín e Jiloca (Teruel). As temperaturas ficam abaixo do normal em boa parte da Espanha no fim da semana.",
+   "lat": 42.4,
+   "lon": 1.3,
+   "resumo": "O Meteocat emitiu alerta laranja por rajadas de vento acima de 90 km/h em cinco comarcas dos Pireneus catalães na sexta (11/12). A Espanha segue com frio abaixo do normal, com mínimas de até -6 °C no interior.",
    "pontos": [
-    "Quinta (10/12): mínimas de -4 °C na Ibérica de Zaragoza e de -6 °C em Albarracín e Jiloca; aviso por geada no sul de Ourense.",
-    "Nevoeiro denso no centro e sul de Lugo, com visibilidade de 200 m, até 10h de quinta.",
-    "Sexta (11/12): aviso amarelo por rajadas de até 90 km/h nos Pireneus de Aragão; chuva volta ao norte, com neve nos Pireneus.",
-    "Sábado (12/12): máximas de cerca de 17 °C em Zaragoza, 15 °C em Huesca e 13 °C em Teruel."
+    "Alerta laranja das 7h às 13h de sexta em Vall d'Aran, Alta Ribagorça, Pallars Sobirà, Cerdanya e Ripollès.",
+    "Alerta amarelo até a 1h de sábado em Baix Camp, Baix Ebre e Montsià, com vento de norte e oeste.",
+    "AEMET: avisos amarelos por frio, com -6 °C em Albarracín e Jiloca (Teruel) na quinta (10/12).",
+    "Sexta (11/12): rajadas de até 90 km/h também nos Pireneus de Aragão; neve volta aos Pireneus."
    ],
-   "fonte": "AEMET via elDiario.es Aragón e El Español (9/12); Hoy Aragón (9/12)",
-   "url": "https://www.eldiario.es/aragon/sociedad/aragon-afronta-primeros-avisos-frio-minimas-seis-grados-cero-fuertes-rachas-viento-zaragoza_1_13724554.html",
-   "rotulo": "Frio na Espanha",
+   "fonte": "Meteocat via La Ciutat (10/12); AEMET via elDiario.es Aragón (9/12)",
+   "url": "https://laciutat.cat/es/cataluna/cuidado-con-luces-navidad-en-balcones-ventoleras-hasta-90-km-h-en-8-comarcas_907435_102.html",
+   "rotulo": "Vento na Catalunha",
    "lado": "t"
   },
   {
@@ -1314,9 +1337,6 @@ footer{border-top:1px solid var(--line)}
   }
 })();
 </script>
-
-
-
 
 
 </body>
