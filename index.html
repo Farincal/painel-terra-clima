@@ -82,6 +82,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -733,29 +734,29 @@ footer{border-top:1px solid var(--line)}
 </div>
 
 <script type="application/json" id="dados">{
- "atualizado": "2026-12-12T22:30:00+01:00",
- "manchete": "chuvas do el niño somam 59 mortos no equador, 1.445 cidades do brasil têm alerta laranja de temporal e vulcão mayon baixa para alerta 2",
+ "atualizado": "2026-12-13T04:30:00+01:00",
+ "manchete": "equador chega a 60 mortos nas chuvas do el niño, sul do brasil tem alerta laranja de temporal e vulcão kanlaon entra em erupção nas filipinas",
  "eventos": [
   {
-   "id": "kaani",
-   "tipo": "ciclone",
-   "gravidade": "moderado",
-   "titulo": "Ciclone Kaani se afasta das Maldivas; alerta vermelho é suspenso",
-   "local": "Atóis de Laamu e Thaa, Maldivas",
-   "data": "2026-12-11",
-   "lat": 2.0,
-   "lon": 73.0,
-   "resumo": "O ciclone Kaani já se afastou das Maldivas, e o serviço meteorológico suspendeu o alerta vermelho às 13h de sexta (11/12). A tempestade cruzou o país perto de Kadhdhoo, no atol de Laamu, de madrugada, sem mortos ou feridos registrados.",
+   "id": "peru-equador",
+   "tipo": "enchente",
+   "gravidade": "critico",
+   "titulo": "Chuvas do El Niño somam 60 mortos no Equador",
+   "local": "Guayas, Los Ríos, Manabí e outras províncias (Equador) e Piura (Peru)",
+   "data": "2026-12-12",
+   "lat": -3.1,
+   "lon": -80.7,
+   "resumo": "As chuvas ligadas ao El Niño já deixaram 60 mortos no Equador desde agosto, segundo a Secretaria de Riscos. No sábado (12/12), um homem morreu atingido por um raio em Naranjito, na província de Guayas.",
    "pontos": [
-    "Cruzou o país entre 1h30 e 2h30 de sexta, com ventos sustentados de 110 a 120 km/h, segundo o IMD.",
-    "Mais de 5.000 pessoas passaram a noite em abrigos; Kadhdhoo teve 205,8 mm de chuva em 24 horas.",
-    "Telhados arrancados e alagamentos em ilhas de Thaa e Laamu; ondas alagaram ruas de Malé.",
-    "Segue alerta branco por vento e mar agitado até 20h; deve virar depressão profunda à noite."
+    "Secretaria de Riscos: 60 mortos e cerca de 225.100 pessoas atingidas (balanço de 12/12).",
+    "Eram 47 mortos na segunda (8/12) e 59 na sexta (11/12).",
+    "Paquisha (Zamora Chinchipe): córrego transbordou em área de mineração e matou dois mineiros.",
+    "14 rios transbordados e outros 9 em elevação."
    ],
-   "fonte": "MMS, NDMA e IMD via Maldives Independent (11/12, 14h12 hora local)",
-   "url": "https://maldivesindependent.com/kaani",
-   "rotulo": "Ciclone Kaani",
-   "lado": "t"
+   "fonte": "Secretaria de Riscos via Primicias (12/12) e Infobae/EFE (12/12)",
+   "url": "https://www.primicias.ec/sociedad/muertos-elnino-ecuador-victimas-rayo-tormentas-guayas-139296/",
+   "rotulo": "Chuva no Equador",
+   "lado": "l"
   },
   {
    "id": "paraguai-temporal",
@@ -779,25 +780,46 @@ footer{border-top:1px solid var(--line)}
    "lado": "l"
   },
   {
-   "id": "peru-equador",
+   "id": "parana-temporal",
+   "tipo": "enchente",
+   "gravidade": "alto",
+   "titulo": "Sul do Brasil tem alerta laranja de temporal neste domingo",
+   "local": "PR, SC, RS, MS e SP, Brasil",
+   "data": "2026-12-13",
+   "lat": -25.9,
+   "lon": -53.0,
+   "resumo": "O Inmet mantém alerta laranja de temporais para partes do RS, SC, PR e MS neste domingo (13/12), incluindo a Grande Porto Alegre. A Defesa Civil gaúcha prevê mais de 120 mm em 12 horas em pontos das Missões, Noroeste e Norte do RS.",
+   "pontos": [
+    "Alerta laranja do Inmet: 30 a 60 mm por hora ou 50 a 100 mm no dia, ventos de 60 a 100 km/h e granizo.",
+    "Defesa Civil RS: rajadas acima de 90 km/h e risco de cheias e transbordamentos no domingo e na segunda (14/12).",
+    "Alerta amarelo também em São Paulo, Rio, Belo Horizonte, Florianópolis e Distrito Federal.",
+    "Sábado (12/12) teve 1.445 cidades de cinco estados em alerta laranja."
+   ],
+   "fonte": "Inmet e Defesa Civil RS via CompreRural (12/12); Inmet via O Tempo (12/12)",
+   "url": "https://www.comprerural.com/alerta-tempestade-domingo-13-dezembro-chuva-120-mm/",
+   "rotulo": "Temporal no Sul",
+   "lado": "r"
+  },
+  {
+   "id": "ciclone-sc",
    "tipo": "enchente",
    "gravidade": "critico",
-   "titulo": "Chuvas do El Niño somam 59 mortos no Equador",
-   "local": "Guayas, Los Ríos, Manabí e outras províncias (Equador) e Piura (Peru)",
+   "titulo": "Temporais em SP: raio mata homem em Praia Grande",
+   "local": "Estado de São Paulo e PR, MS, MG e GO, Brasil",
    "data": "2026-12-12",
-   "lat": -3.1,
-   "lon": -80.7,
-   "resumo": "As chuvas ligadas ao El Niño já deixaram 59 mortos no Equador desde o fim de agosto, segundo a SNGR. Na sexta (11/12), um deslizamento matou dois mineiros em Zamora Chinchipe.",
+   "lat": -23.6,
+   "lon": -46.6,
+   "resumo": "Um homem morreu atingido por um raio em Praia Grande, no litoral de São Paulo, e duas pessoas ficaram feridas numa ventania no mesmo município. A Defesa Civil mantém alerta de temporais no estado até domingo (13/12).",
    "pontos": [
-    "SNGR: 59 mortos e 81 feridos até a noite de sexta (11/12); eram 47 na segunda (8/12).",
-    "57.082 casas danificadas e 229 destruídas; 3.006 ocorrências nas 24 províncias.",
-    "Paquisha (Zamora Chinchipe): lama atingiu acampamento de mineração com 8 trabalhadores; 2 mortos e 5 feridos.",
-    "Santa Elena: adolescente de 17 anos foi arrastado pelo mar em Chanduy; buscas seguem. 14 rios transbordados na sexta."
+    "Previsão de 40 a 60 mm na capital, Campinas, Ribeirão Preto, Sorocaba, Baixada Santista e outras regiões até domingo.",
+    "Sexta (11/12): 61 alertas emitidos à população; rio Paraitinga transbordou em São Luiz do Paraitinga.",
+    "Deslizamentos em Serra Negra e Guaratinguetá; alagamentos em Monte Mor, Piracicaba e Campinas.",
+    "Rio Capivari bateu recorde de 4,48 m na semana; 6 mortes por chuva em SP de 1 a 7/12."
    ],
-   "fonte": "SNGR via La República Ecuador (12/12) e Primicias (11/12)",
-   "url": "https://www.larepublica.ec/blog/2026/12/12/el-nino-en-las-ultimas-24-horas-dos-mineros-muertos-un-adolescente-desaparecido-en-el-mar-y-una-busqueda-que-ya-dura-diez-dias/",
-   "rotulo": "Chuva no Equador",
-   "lado": "l"
+   "fonte": "Defesa Civil SP via Agência Brasil (12/12); CNN Brasil (8/12)",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-alerta-para-temporais-no-estado-de-sp-ate-domingo",
+   "rotulo": "Temporal em SP",
+   "lado": "r"
   },
   {
    "id": "argentina-cheias",
@@ -819,48 +841,6 @@ footer{border-top:1px solid var(--line)}
    "url": "https://www.infobae.com/america/agencias/2026/12/10/inundaciones-en-argentina-dejan-tres-muertos-y-unos-4000-evacuados-en-cinco-provincias/",
    "rotulo": "Cheias Argentina",
    "lado": "b"
-  },
-  {
-   "id": "parana-temporal",
-   "tipo": "enchente",
-   "gravidade": "alto",
-   "titulo": "Inmet põe 1.445 cidades de 5 estados em alerta laranja de temporal",
-   "local": "PR, SC, RS, MS e SP, Brasil",
-   "data": "2026-12-12",
-   "lat": -25.9,
-   "lon": -53.0,
-   "resumo": "O Inmet mantém alerta laranja de temporais para 1.445 cidades do Paraná, Santa Catarina, Rio Grande do Sul, Mato Grosso do Sul e São Paulo até domingo (13/12). O pior dia no Rio Grande do Sul deve ser o domingo.",
-   "pontos": [
-    "Alerta laranja: 30 a 60 mm por hora ou 50 a 100 mm no dia, ventos de 60 a 100 km/h e granizo.",
-    "Cidades em alerta: 481 no RS, 399 no PR, 313 em SP, 194 em SC e 58 em MS.",
-    "RS pode somar até 212 mm em 72 horas, com rajadas de até 89 km/h.",
-    "RS: temporais de 9 e 10/12 já atingiram 7.717 pessoas em 10 municípios, quase todas em Uruguaiana."
-   ],
-   "fonte": "Inmet via O Tempo (12/12); Defesa Civil RS via Agora RS (10/12)",
-   "url": "https://otempo.com.br/tempo/2026/12/12/tempestade-com-granizo-e-ventos-de-ate-100-km-h-poe-1-445-cidades-em-alerta-laranja-ate-domingo-13",
-   "rotulo": "Temporal no Sul",
-   "lado": "r"
-  },
-  {
-   "id": "ciclone-sc",
-   "tipo": "enchente",
-   "gravidade": "critico",
-   "titulo": "Novo temporal em SP arrasta carros; Capivari teve cheia recorde",
-   "local": "Estado de São Paulo e PR, MS, MG e GO, Brasil",
-   "data": "2026-12-09",
-   "lat": -23.6,
-   "lon": -46.6,
-   "resumo": "Um novo temporal na quarta (9/12) arrastou carros no Capão Redondo, zona sul de São Paulo, e fez transbordar o córrego Guaratiba. No interior, uma mulher morreu em Tarumã e o rio Capivari bateu recorde de 4,48 m.",
-   "pontos": [
-    "Quarta (9/12): até 50,6 mm em Vila Carmosina; 588 km de congestionamento às 16h30; alerta de granizo enviado por celular.",
-    "Capivari: rio bateu 4,48 m, acima do recorde de 2022; cerca de 1.200 casas afetadas e 254 pessoas em abrigos.",
-    "Enel: pico de mais de 850 mil imóveis sem luz na Grande SP na segunda (7/12).",
-    "Defesa Civil: 6 mortes por chuva em SP de 1 a 7/12; novos temporais previstos para quinta e sexta (10–11/12)."
-   ],
-   "fonte": "CGE via NC News (9/12); Defesa Civil via CNN Brasil (8/12) e Metrópoles (7/12); Enel via Agência Brasil (7/12)",
-   "url": "https://ncnews.com.br/2026/12/09/temporal-sp-alagamentos-carros-alerta/",
-   "rotulo": "Temporal em SP",
-   "lado": "r"
   },
   {
    "id": "gaza-chuva",
@@ -887,19 +867,19 @@ footer{border-top:1px solid var(--line)}
    "id": "bertrand",
    "tipo": "ciclone",
    "gravidade": "alto",
-   "titulo": "Ciclone Bertrand mantém 230 km/h e deve enfraquecer",
+   "titulo": "Ciclone Bertrand começa a enfraquecer no Índico",
    "local": "Oceano Índico central, a cerca de 625 km a sul-sudoeste de Diego Garcia",
-   "data": "2026-12-12",
-   "lat": -12.6,
-   "lon": 70.8,
-   "resumo": "O ciclone tropical Bertrand mantém ventos de 230 km/h no Oceano Índico central, longe de terra. O JTWC avalia que ele já atingiu o pico e deve enfraquecer rápido a partir de segunda.",
+   "data": "2026-12-13",
+   "lat": -14.3,
+   "lon": 69.5,
+   "resumo": "O ciclone tropical Bertrand começou a perder força no Oceano Índico central, longe de terra, com ventos de 220 km/h. A tempestade deve seguir enfraquecendo e virar subtropical em cerca de quatro dias.",
    "pontos": [
-    "Ventos de 230 km/h (12/12, 15h UTC); pressão de 936 hPa às 12h UTC.",
-    "Anda para oés-sudoeste a cerca de 20 km/h, a 626 km de Diego Garcia.",
-    "Ondas de até 16,5 m perto do centro.",
-    "Ar seco e cisalhamento devem enfraquecê-lo em 2 a 3 dias; transição subtropical por volta do 3º dia."
+    "Ventos de 220 km/h (13/12, 3h UTC), abaixo do pico de 235 km/h; pressão de 941 hPa.",
+    "Anda para sudoeste a cerca de 24 km/h, a 835 km de Diego Garcia.",
+    "Ondas de até 15,8 m perto do centro.",
+    "Deve virar para sudeste em 2 dias e acelerar; transição subtropical em cerca de 4 dias."
    ],
-   "fonte": "JTWC via Zoom Earth (12/12, 15h UTC)",
+   "fonte": "JTWC via Zoom Earth (13/12, 3h UTC)",
    "url": "https://zoom.earth/storms/bertrand-2027/",
    "rotulo": "Ciclone Bertrand",
    "lado": "r"
@@ -913,14 +893,14 @@ footer{border-top:1px solid var(--line)}
    "data": "2026-12-10",
    "lat": -13.5,
    "lon": -44.5,
-   "resumo": "O Inmet emitiu alerta vermelho, de grande perigo, por onda de calor em áreas de cinco estados até domingo (14/12). As temperaturas devem ficar cerca de 5 °C acima da média por mais de cinco dias.",
+   "resumo": "O Inmet mantém alerta vermelho, de grande perigo, por onda de calor em áreas de cinco estados até segunda (14/12). As temperaturas devem ficar cerca de 5 °C acima da média por mais de cinco dias.",
    "pontos": [
-    "Alerta vermelho de 9/12 (10h55) até 14/12 (23h59), com risco à saúde.",
+    "Alerta vermelho prorrogado até 14/12 (23h59), com risco à saúde.",
     "Áreas: centro e oeste da Bahia, Norte e Noroeste de Minas, leste e norte de Goiás, leste do Tocantins e sudoeste do Piauí.",
     "Temperatura cerca de 5 °C acima da média por mais de cinco dias seguidos.",
     "O calor não tem relação com o ciclone que traz temporais ao Sul."
    ],
-   "fonte": "Inmet via Clima ao Vivo (10/12) e O Tempo (9/12)",
+   "fonte": "Inmet via CompreRural (12/12) e Clima ao Vivo (10/12)",
    "url": "https://www.climaaovivo.com.br/noticias/onda-de-calor-ate-14-de-dezembro-veja-quais-regioes-estao-em-alerta-vermelho-do-inmet-10-12-26",
    "rotulo": "Calor no Brasil",
    "lado": "t"
@@ -939,7 +919,7 @@ footer{border-top:1px solid var(--line)}
     "Sábado (12/12): máximas na casa dos 40 °C no interior da Austrália do Sul e de Victoria.",
     "Partes de Sydney devem chegar a 40–43 °C no domingo (13/12), antes de uma frente fria na segunda.",
     "O incêndio de St Helens Park, no sudoeste de Sydney, queimou mais de 360 hectares e ainda não está contido.",
-    "É a segunda grande onda de calor do verão no país."
+    "BoM: onda de calor extrema no nordeste de Nova Gales do Sul e severa em Sydney, Canberra e Brisbane."
    ],
    "fonte": "BoM via Reuters/93.3 The Drive (12/12); NSW RFS via ABC News (10/12)",
    "url": "https://933thedrive.com/2026/12/11/australias-south-sweats-in-heatwave-elevates-bushfire-risk",
@@ -947,25 +927,25 @@ footer{border-top:1px solid var(--line)}
    "lado": "r"
   },
   {
-   "id": "charles-leste",
-   "tipo": "outro",
+   "id": "kanlaon",
+   "tipo": "vulcao",
    "gravidade": "moderado",
-   "titulo": "Catalunha em alerta laranja por vento forte nos Pireneus na sexta",
-   "local": "Interior da Espanha e Catalunha",
-   "data": "2026-12-10",
-   "lat": 42.4,
-   "lon": 1.3,
-   "resumo": "O Meteocat emitiu alerta laranja por rajadas de vento acima de 90 km/h em cinco comarcas dos Pireneus catalães na sexta (11/12). A Espanha segue com frio abaixo do normal, com mínimas de até -6 °C no interior.",
+   "titulo": "Vulcão Kanlaon tem erupção explosiva moderada",
+   "local": "Negros, Filipinas",
+   "data": "2026-12-13",
+   "lat": 10.41,
+   "lon": 123.13,
+   "resumo": "O vulcão Kanlaon, na ilha de Negros, nas Filipinas, teve uma erupção explosiva moderada na madrugada de domingo (13/12). A coluna de cinzas subiu cerca de 3.000 m acima da cratera.",
    "pontos": [
-    "Alerta laranja das 7h às 13h de sexta em Vall d'Aran, Alta Ribagorça, Pallars Sobirà, Cerdanya e Ripollès.",
-    "Alerta amarelo até a 1h de sábado em Baix Camp, Baix Ebre e Montsià, com vento de norte e oeste.",
-    "AEMET: avisos amarelos por frio, com -6 °C em Albarracín e Jiloca (Teruel) na quinta (10/12).",
-    "Sexta (11/12): rajadas de até 90 km/h também nos Pireneus de Aragão; neve volta aos Pireneus."
+    "Dois eventos seguidos entre 4h35 e 4h52 (hora local) de 13/12.",
+    "Cinzas seguiram para oés-sudoeste.",
+    "Segue o alerta nível 2; proibido entrar na zona de perigo de 4 km e voar perto da cratera.",
+    "27 terremotos vulcânicos em 24 h e emissão média de 1.087 t/dia de SO₂ em 12/12."
    ],
-   "fonte": "Meteocat via La Ciutat (10/12); AEMET via elDiario.es Aragón (9/12)",
-   "url": "https://laciutat.cat/es/cataluna/cuidado-con-luces-navidad-en-balcones-ventoleras-hasta-90-km-h-en-8-comarcas_907435_102.html",
-   "rotulo": "Vento na Catalunha",
-   "lado": "t"
+   "fonte": "Phivolcs via GMA News (13/12)",
+   "url": "https://www.gmanetwork.com/news/topstories/regions/1012461/moderately-explosive-eruption-logged-in-kanlaon-volcano-on-dec-13/story/",
+   "rotulo": "Vulcão Kanlaon",
+   "lado": "b"
   },
   {
    "id": "mayon",
@@ -987,6 +967,27 @@ footer{border-top:1px solid var(--line)}
    "url": "https://mb.com.ph/2026/12/10/mayon-alert-status-downgraded-to-level-2-phivolcs",
    "rotulo": "Vulcão Mayon",
    "lado": "r"
+  },
+  {
+   "id": "charles-leste",
+   "tipo": "outro",
+   "gravidade": "moderado",
+   "titulo": "Espanha tem fim de semana de frio, neblina e tramontana",
+   "local": "Interior da Espanha e Catalunha",
+   "data": "2026-12-12",
+   "lat": 42.4,
+   "lon": 1.3,
+   "resumo": "A AEMET prevê um fim de semana de frio, geadas e neblina no interior da Espanha. Na Catalunha, sopra tramontana no Empordà, com mar agitado no litoral, e há neve fraca nos Pireneus.",
+   "pontos": [
+    "Sábado (12/12): rajadas de até 80 km/h no sul do pré-litoral de Tarragona e no norte de Castellón.",
+    "Neve nos Pireneus acima de 1.600–1.800 m no sábado.",
+    "Aviso amarelo por neblina em oito províncias de Castilla y León, com visibilidade perto de 100 m.",
+    "Máximas de só 5–7 °C em Burgos, Valladolid, Palencia e León; sexta (11/12) teve alerta laranja por vento nos Pireneus catalães."
+   ],
+   "fonte": "AEMET via El Folio (11/12); Meteocat via La Ciutat (10/12)",
+   "url": "https://elfolio.es/tiempo-del-fin-de-semana-del-12-y-13-de-diciembre/",
+   "rotulo": "Frio na Espanha",
+   "lado": "t"
   }
  ]
 }</script>
@@ -1344,16 +1345,6 @@ footer{border-top:1px solid var(--line)}
   }
 })();
 </script>
-
-
-
-
-
-
-
-
-
-
 
 </body>
 </html>
