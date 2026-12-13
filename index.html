@@ -84,6 +84,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -734,9 +735,10 @@ footer{border-top:1px solid var(--line)}
   </footer>
 </div>
 
-<script type="application/json" id="dados">{
- "atualizado": "2026-12-13T10:30:00+01:00",
- "manchete": "equador chega a 60 mortos nas chuvas do el niño, 879 cidades do sul do brasil e do ms estão em alerta laranja de tempestade e vulcão kanlaon entra em erupção nas filipinas",
+<script type="application/json" id="dados">
+{
+ "atualizado": "2026-12-13T16:30:00+01:00",
+ "manchete": "145 cidades do rs entram em alerta vermelho de tempestade, equador soma 60 mortos nas chuvas do el niño e calor de até 45 °C espalha focos de incêndio na austrália",
  "eventos": [
   {
    "id": "peru-equador",
@@ -784,21 +786,21 @@ footer{border-top:1px solid var(--line)}
    "id": "parana-temporal",
    "tipo": "enchente",
    "gravidade": "alto",
-   "titulo": "879 cidades do Sul e do MS em alerta laranja de tempestade",
-   "local": "PR, SC, RS, MS e SP, Brasil",
+   "titulo": "Inmet põe 145 cidades do RS em alerta vermelho de tempestade",
+   "local": "RS, SC, PR e MS, Brasil",
    "data": "2026-12-13",
    "lat": -25.9,
    "lon": -53.0,
-   "resumo": "O Inmet pôs 879 cidades de RS, SC, PR e MS em alerta laranja de tempestade até segunda (14/12). No RS e em SC o dia mais crítico deve ser segunda; no PR e no MS, este domingo (13/12).",
+   "resumo": "O Inmet emitiu alerta vermelho, de grande perigo, de tempestade para 145 cidades do Rio Grande do Sul, das 21h de domingo (13/12) às 9h de segunda (14/12). Outras 879 cidades de RS, SC, PR e MS estão em alerta laranja até segunda.",
    "pontos": [
-    "Cidades em alerta: 497 no RS, 206 em SC, 162 no PR e 14 no MS.",
-    "Previsão de 30 a 60 mm por hora ou 50 a 100 mm no dia, ventos de 60 a 100 km/h e granizo.",
-    "Defesa Civil RS prevê mais de 120 mm em 12 horas em pontos das Missões, Noroeste e Norte do estado.",
+    "Alerta vermelho: chuva acima de 60 mm/h ou 100 mm/dia, ventos acima de 100 km/h e granizo.",
+    "Alerta laranja: 497 cidades no RS, 206 em SC, 162 no PR e 14 no MS.",
+    "Ponto mais chuvoso do RS pode somar 175 mm em 72 horas.",
     "Risco de queda de árvores, falta de luz e alagamentos; em emergência, ligue 199 (Defesa Civil) ou 193."
    ],
-   "fonte": "Inmet via O Tempo (13/12); Defesa Civil RS via CompreRural (12/12)",
-   "url": "https://www.otempo.com.br/tempo/2026/12/13/tempestade-com-granizo-e-ventos-de-ate-100-km-h-poe-879-cidades-em-alerta-laranja-ate-segunda-14",
-   "rotulo": "Temporal no Sul",
+   "fonte": "Inmet via O Tempo e Jovem Pan (13/12)",
+   "url": "https://www.otempo.com.br/tempo/2026/12/13/granizo-ventos-de-ate-100-km-h-e-chuva-de-ate-60-mm-por-hora-poem-145-cidades-em-alerta-vermelho",
+   "rotulo": "Alerta vermelho RS",
    "lado": "r"
   },
   {
@@ -868,21 +870,42 @@ footer{border-top:1px solid var(--line)}
    "id": "bertrand",
    "tipo": "ciclone",
    "gravidade": "alto",
-   "titulo": "Ciclone Bertrand começa a enfraquecer no Índico",
-   "local": "Oceano Índico central, a cerca de 625 km a sul-sudoeste de Diego Garcia",
+   "titulo": "Ciclone Bertrand perde força no Índico, longe de terra",
+   "local": "Oceano Índico central, a cerca de 940 km a sul-sudoeste de Diego Garcia",
    "data": "2026-12-13",
-   "lat": -14.3,
-   "lon": 69.5,
-   "resumo": "O ciclone tropical Bertrand começou a perder força no Oceano Índico central, longe de terra, com ventos de 220 km/h. A tempestade deve seguir enfraquecendo e virar subtropical em cerca de quatro dias.",
+   "lat": -15.1,
+   "lon": 68.6,
+   "resumo": "O ciclone tropical Bertrand segue enfraquecendo no Oceano Índico central, longe de terra, com ventos de 195 km/h. A tempestade deve virar subtropical em cerca de três dias e se dissipar em quatro.",
    "pontos": [
-    "Ventos de 220 km/h (13/12, 3h UTC), abaixo do pico de 235 km/h; pressão de 941 hPa.",
-    "Anda para sudoeste a cerca de 24 km/h, a 835 km de Diego Garcia.",
-    "Ondas de até 15,8 m perto do centro.",
-    "Deve virar para sudeste em 2 dias e acelerar; transição subtropical em cerca de 4 dias."
+    "Ventos de 195 km/h (13/12, 12h UTC), abaixo do pico de 235 km/h; pressão de 954 hPa.",
+    "Anda para sudoeste a cerca de 15 km/h, a 941 km de Diego Garcia.",
+    "Deve virar para sul e depois sudeste, com cisalhamento acelerando o enfraquecimento.",
+    "Transição subtropical em cerca de 3 dias; dissipação em cerca de 4 dias."
    ],
-   "fonte": "JTWC via Zoom Earth (13/12, 3h UTC)",
+   "fonte": "JTWC via Zoom Earth (13/12, 12h UTC)",
    "url": "https://zoom.earth/storms/bertrand-2027/",
    "rotulo": "Ciclone Bertrand",
+   "lado": "r"
+  },
+  {
+   "id": "yani",
+   "tipo": "ciclone",
+   "gravidade": "moderado",
+   "titulo": "Ciclone Yani ganha força no Pacífico Sul",
+   "local": "Pacífico Sul, a cerca de 730 km a norte-nordeste de Pago Pago (Samoa Americana)",
+   "data": "2026-12-13",
+   "lat": -8.2,
+   "lon": -168.1,
+   "resumo": "O ciclone tropical Yani se fortalece no Pacífico Sul, a cerca de 730 km de Pago Pago, na Samoa Americana. Deve chegar ao pico de 150 km/h em cerca de 24 horas e depois enfraquecer.",
+   "pontos": [
+    "Ventos de 120 km/h e pressão de 985 hPa (13/12, 6h UTC).",
+    "Anda para lés-sudeste a cerca de 15 km/h.",
+    "Deve virar para o sul em cerca de 24 horas; a trajetória após 3 dias é incerta.",
+    "Cisalhamento e ar seco devem enfraquecê-lo depois do pico."
+   ],
+   "fonte": "JTWC via Zoom Earth (13/12)",
+   "url": "https://zoom.earth/storms/yani-2027/",
+   "rotulo": "Ciclone Yani",
    "lado": "r"
   },
   {
@@ -910,20 +933,20 @@ footer{border-top:1px solid var(--line)}
    "id": "sydney-incendio",
    "tipo": "incendio",
    "gravidade": "alto",
-   "titulo": "Onda de calor eleva risco de fogo no sul da Austrália",
-   "local": "Austrália do Sul, Victoria e Nova Gales do Sul, Austrália",
-   "data": "2026-12-12",
+   "titulo": "Calor de até 45 °C e dezenas de focos de fogo no sudeste australiano",
+   "local": "Nova Gales do Sul, Victoria e Austrália do Sul, Austrália",
+   "data": "2026-12-13",
    "lat": -34.1,
    "lon": 150.8,
-   "resumo": "Uma nova onda de calor leva temperaturas acima de 40 °C ao interior da Austrália do Sul e de Victoria neste sábado (12/12). O risco de incêndio é alto em quase todos os estados, e Sydney deve passar dos 40 °C no domingo.",
+   "resumo": "Uma onda de calor leva máximas de até 45 °C ao sul de Nova Gales do Sul e ao norte de Victoria neste fim de semana. Dezenas de incêndios florestais foram registrados na costa leste de Nova Gales do Sul.",
    "pontos": [
-    "Sábado (12/12): máximas na casa dos 40 °C no interior da Austrália do Sul e de Victoria.",
-    "Partes de Sydney devem chegar a 40–43 °C no domingo (13/12), antes de uma frente fria na segunda.",
-    "O incêndio de St Helens Park, no sudoeste de Sydney, queimou mais de 360 hectares e ainda não está contido.",
-    "BoM: onda de calor extrema no nordeste de Nova Gales do Sul e severa em Sydney, Canberra e Brisbane."
+    "Deniliquin, Narrandera, Griffith e Hay podem chegar a 45 °C; Swan Hill, a 43 °C.",
+    "Oeste de Sydney (Penrith, Richmond, Parramatta): máximas na casa dos 40 °C.",
+    "Perigo extremo de incêndio no Riverland, na Austrália do Sul; avisos de fumaça em Kinglake e Clonbinane (Victoria).",
+    "O incêndio de St Helens Park, no sudoeste de Sydney, queimou mais de 360 hectares."
    ],
-   "fonte": "BoM via Reuters/93.3 The Drive (12/12); NSW RFS via ABC News (10/12)",
-   "url": "https://933thedrive.com/2026/12/11/australias-south-sweats-in-heatwave-elevates-bushfire-risk",
+   "fonte": "BoM via SBS News (12/12); NSW RFS via ABC News (10/12)",
+   "url": "https://www.sbs.com.au/news/article/temperatures-in-sydney-melbourne-brisbane-adelaide-as-heatwave-grows/iqz7b4khw",
    "rotulo": "Calor na Austrália",
    "lado": "r"
   },
@@ -949,27 +972,6 @@ footer{border-top:1px solid var(--line)}
    "lado": "b"
   },
   {
-   "id": "mayon",
-   "tipo": "vulcao",
-   "gravidade": "moderado",
-   "titulo": "Vulcão Mayon baixa para alerta 2; zona de 6 km segue proibida",
-   "local": "Albay, ilha de Luzon, Filipinas",
-   "data": "2026-12-10",
-   "lat": 13.26,
-   "lon": 123.69,
-   "resumo": "O Phivolcs rebaixou o alerta do vulcão Mayon, nas Filipinas, do nível 3 para o nível 2 na quinta (10/12). O órgão avisa que a agitação não acabou e mantém proibida a zona de perigo de 6 km.",
-   "pontos": [
-    "O domo de lava chegou a 110–120 m de largura e parou de crescer; mostrou afundamento em 7 e 8/12.",
-    "Média de 9 a 10 terremotos vulcânicos por dia, pouco acima do normal.",
-    "SO₂ em média de 1.922 toneladas por dia desde 25/11, abaixo da média do início do ano.",
-    "Chuva forte pode gerar lahares nos canais de Mi-isi, Bonga e Basud."
-   ],
-   "fonte": "Phivolcs via Manila Bulletin (10/12)",
-   "url": "https://mb.com.ph/2026/12/10/mayon-alert-status-downgraded-to-level-2-phivolcs",
-   "rotulo": "Vulcão Mayon",
-   "lado": "r"
-  },
-  {
    "id": "charles-leste",
    "tipo": "outro",
    "gravidade": "moderado",
@@ -991,7 +993,8 @@ footer{border-top:1px solid var(--line)}
    "lado": "t"
   }
  ]
-}</script>
+}
+</script>
 
 <script>
 (function(){
@@ -1346,6 +1349,7 @@ footer{border-top:1px solid var(--line)}
   }
 })();
 </script>
+
 
 
 
