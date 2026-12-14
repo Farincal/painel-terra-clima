@@ -86,6 +86,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -736,10 +737,9 @@ footer{border-top:1px solid var(--line)}
   </footer>
 </div>
 
-<script type="application/json" id="dados">
-{
- "atualizado": "2026-12-13T22:30:00+01:00",
- "manchete": "tempestades chegam a 145 cidades do rs em alerta vermelho, ciclone yani se aproxima do pico no pacífico e equador soma 60 mortos nas chuvas do el niño",
+<script type="application/json" id="dados">{
+ "atualizado": "2026-12-14T04:30:00+01:00",
+ "manchete": "rs amanhece em alerta vermelho de tempestade, ciclone yani perto do pico no pacífico e vulcão semeru lança fluxo piroclástico na indonésia",
  "eventos": [
   {
    "id": "peru-equador",
@@ -787,20 +787,20 @@ footer{border-top:1px solid var(--line)}
    "id": "parana-temporal",
    "tipo": "enchente",
    "gravidade": "alto",
-   "titulo": "Inmet põe 145 cidades do RS em alerta vermelho de tempestade",
+   "titulo": "RS tem alerta vermelho de tempestade até 9h desta segunda",
    "local": "RS, SC, PR e MS, Brasil",
-   "data": "2026-12-13",
+   "data": "2026-12-14",
    "lat": -25.9,
    "lon": -53.0,
-   "resumo": "O Inmet emitiu alerta vermelho, de grande perigo, de tempestade para 145 cidades do Rio Grande do Sul, das 21h de domingo (13/12) às 9h de segunda (14/12). Outras 879 cidades de RS, SC, PR e MS estão em alerta laranja até segunda.",
+   "resumo": "O Inmet mantém alerta vermelho, de grande perigo, de tempestade na metade oeste e no extremo sul do Rio Grande do Sul até as 9h de segunda (14/12). A Defesa Civil prevê chuva que pode passar de 120 mm em 12 horas.",
    "pontos": [
     "Alerta vermelho: chuva acima de 60 mm/h ou 100 mm/dia, ventos acima de 100 km/h e granizo.",
-    "Alerta laranja: 497 cidades no RS, 206 em SC, 162 no PR e 14 no MS.",
-    "Ponto mais chuvoso do RS pode somar 175 mm em 72 horas.",
-    "Defesa Civil do RS: temporais começam pelo Norte e Noroeste (Santo Ângelo, Ijuí, Santa Rosa) e avançam ao Centro; em emergência, ligue 199 ou 193."
+    "Alerta laranja até 12h e amarelo em todo o RS até o fim de segunda; SC, PR e MS também em alerta laranja.",
+    "Defesa Civil: 30 a 100 mm por dia, com mais de 120 mm em 12 h nas Missões, Noroeste, Norte e Centro.",
+    "Rajadas acima de 90 km/h e granizo; em emergência, ligue 199 ou 193."
    ],
-   "fonte": "Inmet via O Tempo e Jovem Pan (13/12); Defesa Civil RS via Grupo A Hora (13/12)",
-   "url": "https://www.otempo.com.br/tempo/2026/12/13/granizo-ventos-de-ate-100-km-h-e-chuva-de-ate-60-mm-por-hora-poem-145-cidades-em-alerta-vermelho",
+   "fonte": "Defesa Civil RS e Inmet via Agora RS (13/12, 19h41); Inmet via O Tempo (13/12)",
+   "url": "https://agorars.com/agora-no-tempo/chuvas-podem-superar-os-120mm-em-12-horas-no-rs-na-segunda-feira-14/",
    "rotulo": "Alerta vermelho RS",
    "lado": "r"
   },
@@ -847,43 +847,22 @@ footer{border-top:1px solid var(--line)}
    "lado": "b"
   },
   {
-   "id": "gaza-chuva",
-   "tipo": "enchente",
-   "gravidade": "alto",
-   "titulo": "Temporal mata 4 em Gaza e alaga tendas de deslocados",
-   "local": "Cidade de Gaza, Faixa de Gaza",
-   "data": "2026-12-10",
-   "lat": 31.5,
-   "lon": 34.45,
-   "resumo": "Chuva forte e ventania mataram quatro pessoas em Gaza na quinta (10/12), entre elas um menino de 14 anos. Mais de 120 mil tendas de deslocados foram alagadas ou danificadas.",
-   "pontos": [
-    "Um muro caiu sobre uma tenda e matou o menino; três pessoas morreram no desabamento de parte de um prédio.",
-    "Mais de 220 mil deslocados afetados; mais de 1.000 acampamentos declarados área de desastre.",
-    "Ao menos 40 feridos, segundo a defesa civil.",
-    "Ministério da Saúde: 13 mortes ligadas ao clima no último mês, incluindo um bebê por hipotermia."
-   ],
-   "fonte": "Reuters via Business Recorder (10/12)",
-   "url": "https://www.brecorder.com/news/40453002/rainstorm-kills-four-including-a-child-in-gaza-as-floods-wash-away-tents-of-displaced-families",
-   "rotulo": "Chuva em Gaza",
-   "lado": "r"
-  },
-  {
    "id": "bertrand",
    "tipo": "ciclone",
    "gravidade": "alto",
    "titulo": "Ciclone Bertrand perde força no Índico, longe de terra",
-   "local": "Oceano Índico central, a cerca de 940 km a sul-sudoeste de Diego Garcia",
-   "data": "2026-12-13",
-   "lat": -15.1,
-   "lon": 68.6,
-   "resumo": "O ciclone tropical Bertrand segue enfraquecendo no Oceano Índico central, longe de terra, com ventos de 195 km/h. A tempestade deve virar subtropical em cerca de três dias e se dissipar em quatro.",
+   "local": "Oceano Índico central, a cerca de 1.065 km a sul-sudoeste de Diego Garcia",
+   "data": "2026-12-14",
+   "lat": -16.0,
+   "lon": 68.0,
+   "resumo": "O ciclone tropical Bertrand segue enfraquecendo no Oceano Índico central, longe de terra, com ventos de 185 km/h. A tempestade deve virar subtropical e se dissipar em cerca de três dias.",
    "pontos": [
-    "Ventos de 195 km/h (13/12, 12h UTC), abaixo do pico de 235 km/h; pressão de 954 hPa.",
-    "Anda para sudoeste a cerca de 15 km/h, a 941 km de Diego Garcia.",
-    "Deve virar para sul e depois sudeste, com cisalhamento acelerando o enfraquecimento.",
-    "Transição subtropical em cerca de 3 dias; dissipação em cerca de 4 dias."
+    "Ventos de 185 km/h (14/12, 0h UTC), abaixo do pico de 235 km/h; pressão de 959 hPa.",
+    "Anda para sul-sudoeste a cerca de 13 km/h, a 1.065 km de Diego Garcia.",
+    "Deve virar para sudeste em cerca de 36 horas e para leste em cerca de 60 horas.",
+    "Ondas de até 10,7 m; transição subtropical e dissipação em cerca de 3 dias."
    ],
-   "fonte": "JTWC via Zoom Earth (13/12, 12h UTC)",
+   "fonte": "JTWC via Zoom Earth (14/12, 0h UTC)",
    "url": "https://zoom.earth/storms/bertrand-2027/",
    "rotulo": "Ciclone Bertrand",
    "lado": "r"
@@ -932,22 +911,22 @@ footer{border-top:1px solid var(--line)}
   },
   {
    "id": "sydney-incendio",
-   "tipo": "incendio",
+   "tipo": "calor",
    "gravidade": "alto",
-   "titulo": "Calor de até 45 °C e dezenas de focos de fogo no sudeste australiano",
+   "titulo": "Onda de calor leva Nova Gales do Sul a 44,8 °C",
    "local": "Nova Gales do Sul, Victoria e Austrália do Sul, Austrália",
    "data": "2026-12-13",
-   "lat": -34.1,
-   "lon": 150.8,
-   "resumo": "Uma onda de calor leva máximas de até 45 °C ao sul de Nova Gales do Sul e ao norte de Victoria neste fim de semana. Dezenas de incêndios florestais foram registrados na costa leste de Nova Gales do Sul.",
+   "lat": -32.9,
+   "lon": 144.3,
+   "resumo": "Ivanhoe, no interior de Nova Gales do Sul, registrou 44,8 °C no sábado (13/12), na segunda onda de calor severa em duas semanas. O BoM emitiu aviso de calor extremo até quarta (16/12) e prevê tempestades fortes em Sydney.",
    "pontos": [
-    "Deniliquin, Narrandera, Griffith e Hay podem chegar a 45 °C; Swan Hill, a 43 °C.",
-    "Oeste de Sydney (Penrith, Richmond, Parramatta): máximas na casa dos 40 °C.",
-    "Perigo extremo de incêndio no Riverland, na Austrália do Sul; avisos de fumaça em Kinglake e Clonbinane (Victoria).",
-    "O incêndio de St Helens Park, no sudoeste de Sydney, queimou mais de 360 hectares."
+    "44,8 °C em Ivanhoe; 44 °C em Smithville e 43 °C em Mount Hope e Cobar.",
+    "Aviso de calor extremo em Northern Rivers, Mid North Coast, Hunter e Illawarra de 13 a 16/12.",
+    "Segunda (14/12): tempestades possivelmente severas no oeste de Sydney, com granizo grande e ventos danosos.",
+    "O incêndio de St Helens Park, no sudoeste de Sydney, já queimou mais de 360 hectares."
    ],
-   "fonte": "BoM via SBS News (12/12); NSW RFS via ABC News (10/12)",
-   "url": "https://www.sbs.com.au/news/article/temperatures-in-sydney-melbourne-brisbane-adelaide-as-heatwave-grows/iqz7b4khw",
+   "fonte": "BoM via The Watchers (13/12); NSW RFS via ABC News (10/12)",
+   "url": "https://watchers.news/2026/12/13/new-south-wales-44-8c-severe-thunderstorms-sydney/",
    "rotulo": "Calor na Austrália",
    "lado": "r"
   },
@@ -973,6 +952,27 @@ footer{border-top:1px solid var(--line)}
    "lado": "b"
   },
   {
+   "id": "semeru",
+   "tipo": "vulcao",
+   "gravidade": "moderado",
+   "titulo": "Vulcão Semeru lança fluxo piroclástico de 2 km",
+   "local": "Java Oriental, Indonésia",
+   "data": "2026-12-13",
+   "lat": -8.11,
+   "lon": 112.92,
+   "resumo": "O vulcão Semeru, em Java Oriental, na Indonésia, lançou um fluxo piroclástico de cerca de 2 km no sábado (13/12). Não há registro de vítimas.",
+   "pontos": [
+    "Fluxo piroclástico às 16h28 (hora local) rumo ao vale de Besuk Kobokan, a sudeste.",
+    "Coluna de cinzas de cerca de 1.000 m acima do cume, levada para o sul.",
+    "VAAC de Darwin estimou cinzas a cerca de 4.570 m de altitude.",
+    "Segue o alerta nível III (Siaga), com as zonas de exclusão mantidas."
+   ],
+   "fonte": "MAGMA Indonésia e VAAC Darwin via The Watchers (13/12)",
+   "url": "https://watchers.news/2026/12/13/mount-semeru-eruption-pyroclastic-flow-december-13-2026/",
+   "rotulo": "Vulcão Semeru",
+   "lado": "b"
+  },
+  {
    "id": "charles-leste",
    "tipo": "outro",
    "gravidade": "moderado",
@@ -994,8 +994,7 @@ footer{border-top:1px solid var(--line)}
    "lado": "t"
   }
  ]
-}
-</script>
+}</script>
 
 <script>
 (function(){
@@ -1350,20 +1349,6 @@ footer{border-top:1px solid var(--line)}
   }
 })();
 </script>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 </body>
 </html>
