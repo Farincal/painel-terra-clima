@@ -88,6 +88,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -738,10 +739,32 @@ footer{border-top:1px solid var(--line)}
   </footer>
 </div>
 
-<script type="application/json" id="dados">{
- "atualizado": "2026-12-14T10:30:00+01:00",
- "manchete": "temporal com granizo destelha casas nas missões do rs, ciclone yani ganha força no pacífico e espanha amanhece com neblina e geada",
+<script type="application/json" id="dados">
+{
+ "atualizado": "2026-12-14T16:30:00+01:00",
+ "manchete": "terremoto mata pelo menos 61 no noroeste da china, temporais afetam 58 mil pessoas no rs e ciclones yani e bertrand seguem no mar",
  "eventos": [
+  {
+   "id": "china-gansu",
+   "tipo": "terremoto",
+   "gravidade": "critico",
+   "titulo": "Terremoto no noroeste da China mata pelo menos 61",
+   "local": "Condado de Huining, Gansu, e Ningxia, China",
+   "data": "2026-12-14",
+   "lat": 35.7,
+   "lon": 105.05,
+   "resumo": "Um terremoto atingiu o condado de Huining, na província de Gansu, no noroeste da China, e matou pelo menos 61 pessoas. Casas e prédios desabaram em áreas rurais, sob neve e temperaturas abaixo de zero.",
+   "pontos": [
+    "Magnitude 5,4 pelo USGS e 5,8 pela rede sismológica chinesa; 10 km de profundidade.",
+    "Ocorreu às 5h13 de segunda (14/12), hora local (21h13 UTC de domingo).",
+    "Balanço da Xinhua: 61 mortos (59 em Gansu e 2 em Ningxia) e 121 feridos.",
+    "Mais de 900 socorristas enviados; buscas no local dadas como praticamente concluídas à tarde."
+   ],
+   "fonte": "Xinhua via Dawn (14/12) e AP/Reuters via Al Jazeera (14/12); USGS",
+   "url": "https://www.dawn.com/news/2051146/54-magnitude-earthquake-in-northwestern-china-kills-61-injures-121",
+   "rotulo": "Sismo na China",
+   "lado": "t"
+  },
   {
    "id": "peru-equador",
    "tipo": "enchente",
@@ -767,20 +790,20 @@ footer{border-top:1px solid var(--line)}
    "id": "parana-temporal",
    "tipo": "enchente",
    "gravidade": "alto",
-   "titulo": "Temporal com granizo destelha casas nas Missões do RS",
+   "titulo": "Temporais no RS afetam 58 mil pessoas nas Missões",
    "local": "RS, SC, PR e MS, Brasil",
    "data": "2026-12-14",
    "lat": -28.4,
    "lon": -54.96,
-   "resumo": "Um temporal na noite de domingo (13/12) e na madrugada de segunda (14/12) destelhou dezenas de casas em São Luiz Gonzaga, nas Missões do Rio Grande do Sul. O Inmet manteve alerta vermelho de tempestade para 145 cidades gaúchas até segunda.",
+   "resumo": "Os temporais desde sexta (11/12) afetaram 58.308 pessoas em 16 municípios do Rio Grande do Sul, segundo a Defesa Civil. Santo Ângelo e São Luiz Gonzaga, nas Missões, foram as cidades mais atingidas.",
    "pontos": [
-    "São Luiz Gonzaga: dezenas de casas com telhados danificados, cobertura de posto destruída e árvores caídas.",
-    "Falta de luz e chuva forte também em Santo Ângelo, Ijuí, Santa Rosa, Três de Maio e São Borja.",
-    "Alerta vermelho do Inmet: chuva acima de 60 mm/h ou 100 mm/dia, ventos acima de 100 km/h e granizo.",
-    "Defesa Civil ainda não tem balanço oficial; em emergência, ligue 199 ou 193."
+    "Defesa Civil (14/12, 7h45): 90 casas destelhadas, 1 ferido em Erechim e 4 desalojados em Putinga; sem mortes.",
+    "Santo Ângelo: cerca de 50 mil afetados e 40 casas destelhadas; São Luiz Gonzaga: 5 mil afetados e 23 casas.",
+    "Chuva de 130 mm em Barra do Quaraí e 109 mm em Uruguaiana; rajadas de cerca de 90 km/h em Porto Alegre.",
+    "Inmet manteve alerta vermelho de tempestade até segunda; tempo firme só a partir de quarta (16/12)."
    ],
-   "fonte": "Rádio Mundial (14/12); Inmet via O Tempo (14/12)",
-   "url": "https://mundial.fm.br/temporal-provoca-estragos-no-noroeste-e-nas-missoes-do-rs/",
+   "fonte": "Defesa Civil RS via Agora RS (14/12); MetSul via Clic Portela (14/12)",
+   "url": "https://agorars.com/agora-no-tempo/temporais-rs-balanco-danos-defesa-civil/",
    "rotulo": "Temporal RS",
    "lado": "r"
   },
@@ -827,27 +850,6 @@ footer{border-top:1px solid var(--line)}
    "lado": "b"
   },
   {
-   "id": "bertrand",
-   "tipo": "ciclone",
-   "gravidade": "alto",
-   "titulo": "Ciclone Bertrand perde força no Índico, longe de terra",
-   "local": "Oceano Índico central, a cerca de 1.065 km a sul-sudoeste de Diego Garcia",
-   "data": "2026-12-14",
-   "lat": -16.0,
-   "lon": 68.0,
-   "resumo": "O ciclone tropical Bertrand segue enfraquecendo no Oceano Índico central, longe de terra, com ventos de 185 km/h. A tempestade deve virar subtropical e se dissipar em cerca de três dias.",
-   "pontos": [
-    "Ventos de 185 km/h (14/12, 0h UTC), abaixo do pico de 235 km/h; pressão de 959 hPa.",
-    "Anda para sul-sudoeste a cerca de 13 km/h, a 1.065 km de Diego Garcia.",
-    "Deve virar para sudeste em cerca de 36 horas e para leste em cerca de 60 horas.",
-    "Ondas de até 10,7 m; transição subtropical e dissipação em cerca de 3 dias."
-   ],
-   "fonte": "JTWC via Zoom Earth (14/12, 0h UTC)",
-   "url": "https://zoom.earth/storms/bertrand-2027/",
-   "rotulo": "Ciclone Bertrand",
-   "lado": "r"
-  },
-  {
    "id": "yani",
    "tipo": "ciclone",
    "gravidade": "alto",
@@ -861,11 +863,32 @@ footer{border-top:1px solid var(--line)}
     "Ventos de 155 km/h e pressão de 970 hPa (14/12, 6h UTC).",
     "Anda devagar para sul-sudeste, a cerca de 7 km/h.",
     "Enfraquecimento rápido previsto a partir de cerca de 60 horas, com ar seco.",
-    "Modelos divergem muito sobre a trajetória; dissipação prevista em cerca de 5 dias."
+    "Modelos divergem muito sobre a trajetória; dissipação prevista em cerca de 5 dias, a leste da ilha Swains."
    ],
    "fonte": "JTWC via Zoom Earth (14/12, 6h UTC)",
    "url": "https://zoom.earth/storms/yani-2027/",
    "rotulo": "Ciclone Yani",
+   "lado": "r"
+  },
+  {
+   "id": "bertrand",
+   "tipo": "ciclone",
+   "gravidade": "alto",
+   "titulo": "Ciclone Bertrand perde força no Índico, longe de terra",
+   "local": "Oceano Índico, a cerca de 1.130 km a leste-nordeste de Port Louis (Maurício)",
+   "data": "2026-12-14",
+   "lat": -17.3,
+   "lon": 67.5,
+   "resumo": "O ciclone tropical Bertrand segue para o sul no Oceano Índico, longe de terra, com ventos de 185 km/h. Deve enfraquecer rápido a partir de terça e virar tempestade subtropical em cerca de 60 horas.",
+   "pontos": [
+    "Ventos de 185 km/h, abaixo do pico de 235 km/h; pressão de 959 hPa (14/12, 12h UTC).",
+    "Anda para o sul a cerca de 20 km/h, a 1.128 km de Port Louis, nas Ilhas Maurício.",
+    "Cisalhamento do vento deve enfraquecê-lo rápido após cerca de 24 horas; curva para leste em 2 dias.",
+    "Ondas de até 10,4 m; sem ameaça direta a áreas habitadas."
+   ],
+   "fonte": "JTWC via Zoom Earth (14/12, 12h UTC)",
+   "url": "https://zoom.earth/storms/bertrand-2027/",
+   "rotulo": "Ciclone Bertrand",
    "lado": "r"
   },
   {
@@ -974,7 +997,8 @@ footer{border-top:1px solid var(--line)}
    "lado": "t"
   }
  ]
-}</script>
+}
+</script>
 
 <script>
 (function(){
@@ -1329,22 +1353,6 @@ footer{border-top:1px solid var(--line)}
   }
 })();
 </script>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 </body>
 </html>
