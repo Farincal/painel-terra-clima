@@ -22,93 +22,6 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://farincaltec.com/#org","name":"FarincalTec","url":"https://farincaltec.com","address":{"@type":"PostalAddress","addressLocality":"Barcelona","addressCountry":"ES"}},{"@type":"WebSite","@id":"https://farincal.github.io/painel-terra-clima/#site","name":"Painel Terra e Clima","url":"https://farincal.github.io/painel-terra-clima/","inLanguage":"pt-BR","description":"Plantão de fenômenos naturais e monitoramento do El Niño 2026–27, em português.","publisher":{"@id":"https://farincaltec.com/#org"}}]}</script>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -759,10 +672,32 @@ footer{border-top:1px solid var(--line)}
   </footer>
 </div>
 
-<script type="application/json" id="dados">{
- "atualizado": "2026-12-19T16:25:00+01:00",
- "manchete": "chuva do el niño mata 12 no equador, rio paraguai passa de 8 m em assunção e borrasca diane traz ondas de até 12 m à espanha",
+<script type="application/json" id="dados">
+{
+ "atualizado": "2026-12-19T22:25:00+01:00",
+ "manchete": "el niño já matou 24 no paraguai, deslizamento no peru chega a 21 mortos e borrasca diane leva ondas de mais de 10 m à galícia",
  "eventos": [
+  {
+   "id": "paraguai-el-nino",
+   "tipo": "enchente",
+   "gravidade": "critico",
+   "titulo": "Rio Paraguai passa de 8 m; El Niño já matou 24 no país",
+   "local": "Assunção, Presidente Hayes, Concepción, Amambay e outros departamentos, Paraguai",
+   "data": "2026-12-19",
+   "lat": -25.28,
+   "lon": -57.63,
+   "resumo": "As chuvas do El Niño já deixaram 24 mortos no Paraguai, e o rio Paraguai chegou a 8,07 m em Assunção neste sábado (19/12). Cerca de 34 mil famílias foram evacuadas no país.",
+   "pontos": [
+    "Rio a 8,07 m em Assunção (19/12), alta de 37 cm em 24 h; o alerta começa em 5,5 m.",
+    "Em Concepción, o rio está a 8,68 m, nível de desastre segundo a DMH.",
+    "34.314 famílias evacuadas (SEN) e cerca de 54.835 pessoas em abrigos em Assunção.",
+    "Projeção oficial: 8,90 m em Assunção em 27/12, perto do recorde de 9,01 m de 1983."
+   ],
+   "fonte": "SEN, DMH e Prefeitura de Assunção via EFE/Metro (19/12); Última Hora (19/12)",
+   "url": "https://www.metro.pr/noticias/2026/12/19/el-nino-causa-24-muertos-en-paraguay-azotado-por-lluvias-que-dejan-graves-inundaciones",
+   "rotulo": "Cheia no Paraguai",
+   "lado": "l"
+  },
   {
    "id": "peru-equador",
    "tipo": "enchente",
@@ -785,46 +720,67 @@ footer{border-top:1px solid var(--line)}
    "lado": "l"
   },
   {
-   "id": "paraguai-el-nino",
-   "tipo": "enchente",
+   "id": "peru-huancavelica",
+   "tipo": "outro",
    "gravidade": "critico",
-   "titulo": "Rio Paraguai passa de 8 m em Assunção; El Niño já matou 21",
-   "local": "Assunção, Presidente Hayes, Concepción, Amambay e outros departamentos, Paraguai",
-   "data": "2026-12-19",
-   "lat": -25.28,
-   "lon": -57.63,
-   "resumo": "O rio Paraguai chegou a 8,07 m em Assunção neste sábado (19/12), nível de desastre, depois de subir 37 cm. As chuvas do El Niño já deixaram 21 mortos e 32.830 famílias afetadas no país.",
+   "titulo": "Deslizamento em Huancavelica, no Peru, já tem 21 mortos",
+   "local": "Distrito de Ascensión, Huancavelica, Peru",
+   "data": "2026-12-16",
+   "lat": -12.78,
+   "lon": -74.98,
+   "resumo": "O deslizamento de 16/12 no distrito de Ascensión, em Huancavelica, nos Andes do Peru, deixou ao menos 21 mortos, segundo o vice-ministro da Defesa. Há ainda 11 desaparecidos, segundo o governo.",
    "pontos": [
-    "Rio a 8,07 m em 19/12, contra 7,70 m em 18/12; subiu 37 cm em 24 horas.",
-    "Projeção oficial: 8,90 m na baía de Assunção em 27/12, 11 cm abaixo do recorde de 9,01 m de 1983.",
-    "21 mortes e 32.830 famílias afetadas, segundo o governo (18/12).",
-    "Em Nanawa, cerca de 95% dos 6 mil moradores deixaram suas casas; novo alerta de tempestades para Assunção e 10 departamentos."
+    "Entre os mortos há 4 crianças e 3 adolescentes.",
+    "Cerca de 350 pessoas foram levadas para abrigos.",
+    "40 casas destruídas e 48 danificadas.",
+    "O Indeci havia informado 13 mortos em 17/12; o governo ativou ponte aérea com ajuda."
    ],
-   "fonte": "Última Hora (19/12); El Litoral (19/12); Governo do Paraguai via ANSA (18/12)",
-   "url": "https://www.ultimahora.com/asuncion-el-rio-paraguay-trepa-a-8-07-m-y-agrava-la-emergencia",
-   "rotulo": "Cheia no Paraguai",
+   "fonte": "Governo do Peru via AP/AFP/GDA (19/12); Indeci via The Watchers (17/12)",
+   "url": "https://es-us.noticias.yahoo.com/ni%C3%B1o-golpea-am%C3%A9rica-sur-lluvias-194134988.html",
+   "rotulo": "Deslizamento Peru",
    "lado": "l"
   },
   {
    "id": "charles-leste",
    "tipo": "outro",
    "gravidade": "alto",
-   "titulo": "Borrasca Diane: aviso vermelho por ondas de até 12 m",
+   "titulo": "Borrasca Diane: ondas de mais de 10 m e 331 ocorrências na Galícia",
    "local": "Litoral da Galícia, Astúrias, Cantábria e País Basco; Tarragona (Catalunha) em aviso laranja",
    "data": "2026-12-19",
    "lat": 43.3,
    "lon": -8.4,
-   "resumo": "A borrasca Diane mantém aviso vermelho no litoral da Galícia, das Astúrias e da Cantábria neste sábado (19/12), com ondas de 8 a 12 m. As Astúrias enviaram alerta por celular a cerca de 21 municípios costeiros.",
+   "resumo": "A borrasca Diane levou ondas de mais de 10 m e rajadas de 122 km/h à Costa da Morte, na Galícia, neste sábado (19/12). O aviso vermelho por ondas de 9 a 12 m segue no litoral da Galícia, das Astúrias e da Cantábria.",
    "pontos": [
-    "Vermelho desde as 12h na Galícia, das 18h nas Astúrias (até 11h59 de domingo) e das 21h na Cantábria.",
-    "Rajadas de até 100 km/h na Galícia e 110 km/h no litoral asturiano.",
-    "Domingo: vermelho em Biscaia e Guipúzcoa; laranja no litoral de Tarragona, Almería e Melilla.",
-    "Madri fecha o Retiro e outros 5 parques históricos; Renfe alerta para atrasos."
+    "Galícia: 331 intervenções e 1.673 chamadas ao 112 até as 18h de 19/12.",
+    "Uma jovem ficou ferida por uma árvore em Cangas (Pontevedra).",
+    "Astúrias em vermelho até 11h59 de domingo; Biscaia e Guipúzcoa em vermelho no domingo.",
+    "Litoral de Tarragona, na Catalunha, em aviso laranja no domingo (20/12)."
    ],
-   "fonte": "AEMET via OKDiario (19/12) e tiempo.com (18/12)",
-   "url": "https://okdiario.com/espana/alerta-roja-asturias-galicia-cantabria-borrasca-diane-amenaza-vientos-110-km-h-olas-hasta-12-metros-21435324",
+   "fonte": "112 Galicia via Metropolitano.gal (19/12); Diario de Bergantiños (19/12); AEMET via OKDiario (19/12)",
+   "url": "https://metropolitano.gal/enfoque/la-borrasca-diane-desata-la-alerta-roja-en-galicia-con-mas-de-300-incidencias-y-una-joven-herida-en-cangas/",
    "rotulo": "Borrasca Diane",
    "lado": "t"
+  },
+  {
+   "id": "ciclone-sc",
+   "tipo": "enchente",
+   "gravidade": "critico",
+   "titulo": "Capital paulista entra em atenção para alagamentos",
+   "local": "Capital e interior de São Paulo; alerta em SP, RJ, MG, ES, PR, GO, MS e MT",
+   "data": "2026-12-19",
+   "lat": -23.55,
+   "lon": -46.63,
+   "resumo": "A cidade de São Paulo entrou em estado de atenção para alagamentos na tarde deste sábado (19/12), com a Operação El Niño ativada pelo governo estadual. A Defesa Civil põe Campinas, Osasco e Guarulhos em nível vermelho no fim de semana.",
+   "pontos": [
+    "CGE em atenção desde 13h19 em todas as zonas, incluindo as marginais Tietê e Pinheiros.",
+    "A capital já soma 205,8 mm em dezembro, 11,8% acima da média do mês.",
+    "INMET: alerta amarelo com até 50 mm por dia e rajadas de 40 a 60 km/h no sábado e no domingo.",
+    "Estado soma 22 mortes por chuvas desde 15 de outubro."
+   ],
+   "fonte": "CGE e Defesa Civil SP via NC News (19/12); Mix Vale (19/12); Defesa Civil SP via Portal R10 (17/12)",
+   "url": "https://ncnews.com.br/2026/12/19/sao-paulo-entra-em-atencao-para-alagam/",
+   "rotulo": "Chuva em SP",
+   "lado": "r"
   },
   {
    "id": "parana-temporal",
@@ -848,25 +804,24 @@ footer{border-top:1px solid var(--line)}
    "lado": "r"
   },
   {
-   "id": "ciclone-sc",
+   "id": "misiones-cheia",
    "tipo": "enchente",
-   "gravidade": "critico",
-   "titulo": "SP ativa Operação El Niño com alerta de chuva no fim de semana",
-   "local": "Capital e interior de São Paulo; alerta em SP, RJ, MG, ES, PR, GO, MS e MT",
+   "gravidade": "moderado",
+   "titulo": "Cheia tira mais de 500 de casa em Misiones, na Argentina",
+   "local": "Puerto Iguazú e outras cidades de Misiones, Argentina",
    "data": "2026-12-19",
-   "lat": -23.55,
-   "lon": -46.63,
-   "resumo": "O governo de São Paulo ativou o gabinete da Operação El Niño após alerta da Defesa Civil para pancadas, raios e rajadas de vento em 19 e 20/12. O solo já está encharcado, e o estado tinha cerca de 2,1 mil desalojados na quinta (17/12).",
+   "lat": -25.6,
+   "lon": -54.57,
+   "resumo": "Mais de 500 pessoas tiveram de deixar suas casas na província de Misiones, no nordeste da Argentina, com as chuvas do El Niño. Em Puerto Iguazú, o rio subiu cerca de 2 m em 48 horas.",
    "pontos": [
-    "Domingo (20/12): baixa pressão no litoral deve trazer chuva mais forte às regiões de Itapeva, Sorocaba e Registro.",
-    "Jardim Pantanal, na zona leste da capital, seguia alagado na noite de 17/12.",
-    "A capital recebeu 123 mm em três dias, chuva esperada para 20 dias.",
-    "Estado soma 22 mortes por chuvas desde 15 de outubro."
+    "Mais de 500 desalojados em Misiones.",
+    "Rio subiu cerca de 2 m em 48 h em Puerto Iguazú.",
+    "Sem mortes informadas até 19/12."
    ],
-   "fonte": "Mix Vale (19/12); Metrópoles (17/12); Defesa Civil SP via Portal R10 (17/12)",
-   "url": "https://www.mixvale.com.br/2026/12/19/operacao-el-nino-mobiliza-gabinete-em-sp-com-alerta-de-chuva-no-fim/",
-   "rotulo": "Chuva em SP",
-   "lado": "r"
+   "fonte": "AP/AFP/Reuters/GDA via Yahoo Noticias (19/12)",
+   "url": "https://es-us.noticias.yahoo.com/ni%C3%B1o-golpea-am%C3%A9rica-sur-lluvias-194134988.html",
+   "rotulo": "Cheia em Misiones",
+   "lado": "b"
   },
   {
    "id": "calor-wa",
@@ -888,27 +843,6 @@ footer{border-top:1px solid var(--line)}
    "url": "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050",
    "rotulo": "Calor na Austrália",
    "lado": "r"
-  },
-  {
-   "id": "peru-huancavelica",
-   "tipo": "outro",
-   "gravidade": "alto",
-   "titulo": "Deslizamento mata 13 em Huancavelica, no Peru",
-   "local": "Distrito de Ascensión, Huancavelica, Peru",
-   "data": "2026-12-16",
-   "lat": -12.78,
-   "lon": -74.98,
-   "resumo": "Um deslizamento causado pela chuva matou 13 pessoas no distrito de Ascensión, em Huancavelica, nos Andes do Peru. Quatro pessoas seguem desaparecidas.",
-   "pontos": [
-    "13 mortos e 4 desaparecidos, segundo o Indeci (17/12).",
-    "12 feridos, 7 em estado grave.",
-    "23 casas destruídas e 54 afetadas.",
-    "Um canal de água desabou em terreno íngreme e encharcado, segundo autoridade local."
-   ],
-   "fonte": "Indeci/COEN via The Watchers (17/12)",
-   "url": "https://watchers.news/2026/12/17/huancavelica-landslide-peru/",
-   "rotulo": "Deslizamento Peru",
-   "lado": "l"
   },
   {
    "id": "eua-rio-atmosferico",
@@ -972,30 +906,10 @@ footer{border-top:1px solid var(--line)}
    "url": "https://watchers.news/2026/12/17/dar-es-salaam-floods-tanzania/",
    "rotulo": "Cheia na Tanzânia",
    "lado": "r"
-  },
-  {
-   "id": "kanlaon",
-   "tipo": "vulcao",
-   "gravidade": "moderado",
-   "titulo": "Vulcão Kanlaon dobra o número de sismos após erupção",
-   "local": "Negros, Filipinas",
-   "data": "2026-12-15",
-   "lat": 10.41,
-   "lon": 123.13,
-   "resumo": "O vulcão Kanlaon, na ilha de Negros, nas Filipinas, registrou 36 terremotos vulcânicos em 24 horas, quase o dobro do dia anterior. A erupção explosiva da madrugada de 13/12 foi a sexta do ano.",
-   "pontos": [
-    "36 sismos vulcânicos no boletim de 15/12, contra 19 no de 14/12; três foram tremores de 4 a 111 minutos.",
-    "Dióxido de enxofre: 2.800 t/dia em 14/12, abaixo das 7.211 t/dia de 13/12.",
-    "Coluna explosiva chegou a 3.000 m acima da cratera em 13/12.",
-    "Segue o alerta nível 2; proibido entrar na zona de perigo de 4 km."
-   ],
-   "fonte": "Phivolcs via The Watchers (15/12)",
-   "url": "https://watchers.news/2026/12/15/kanlaon-volcano-earthquakes-eruption-philippines/",
-   "rotulo": "Vulcão Kanlaon",
-   "lado": "b"
   }
  ]
-}</script>
+}
+</script>
 
 <script>
 (function(){
@@ -1350,5 +1264,6 @@ footer{border-top:1px solid var(--line)}
   }
 })();
 </script>
+
 </body>
 </html>
