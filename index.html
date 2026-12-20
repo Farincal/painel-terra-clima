@@ -22,6 +22,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://farincaltec.com/#org","name":"FarincalTec","url":"https://farincaltec.com","address":{"@type":"PostalAddress","addressLocality":"Barcelona","addressCountry":"ES"}},{"@type":"WebSite","@id":"https://farincal.github.io/painel-terra-clima/#site","name":"Painel Terra e Clima","url":"https://farincal.github.io/painel-terra-clima/","inLanguage":"pt-BR","description":"Plantão de fenômenos naturais e monitoramento do El Niño 2026–27, em português.","publisher":{"@id":"https://farincaltec.com/#org"}}]}</script>
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -436,7 +437,7 @@ footer{border-top:1px solid var(--line)}
     <div class="lbl">Monitoramento de fenômenos naturais · plantão a cada 6 horas · sismos ao vivo</div>
     <h1>O planeta hoje: <span id="headline"></span></h1>
     <div class="counts" id="counts"></div>
-    <p>Clique nos ícones do mapa ou nos cartões do plantão para ver os detalhes. Os pontos redondos mostram os impactos previstos do El Niño 2026–27, que está a <b id="nino-val" style="color:var(--hot)">+2,4 °C</b> no Pacífico.</p>
+    <p>Clique nos ícones do mapa ou nos cartões do plantão para ver os detalhes. Os pontos redondos mostram os impactos previstos do El Niño 2026–27, que está a <b id="nino-val" style="color:var(--hot)">+2,5 °C</b> no Pacífico.</p>
     <div class="globe" aria-hidden="true">
       <div class="g-sphere"></div>
       <div class="g-hot"></div>
@@ -553,9 +554,9 @@ footer{border-top:1px solid var(--line)}
     <article class="panel bull">
       <header><h3>Boletim oceânico</h3><span class="sev r">Extremo</span></header>
       <div class="kv">
-        <span>Niño 3.4 · CPC, boletim 30/11</span><b class="h">+2,4°</b>
-        <span>Niño 3 · CPC, boletim 30/11</span><b class="h">+3,9°</b>
-        <span>Niño 1+2 · CPC, boletim 30/11</span><b class="h">+5,2°</b>
+        <span>Niño 3.4 · CPC, boletim 14/12</span><b class="h">+2,5°</b>
+        <span>Niño 3 · CPC, boletim 14/12</span><b class="h">+3,9°</b>
+        <span>Niño 1+2 · CPC, boletim 14/12</span><b class="h">+5,8°</b>
         <span>Niño 3.4 · IRI, semana 14/10</span><b class="h">+3,3°</b>
       </div>
       <p>Anomalias em °C sobre a média 1991–2020. A NOAA CPC e o IRI usam produtos de temperatura do mar diferentes, por isso os valores do Niño 3.4 divergem.</p>
@@ -638,6 +639,7 @@ footer{border-top:1px solid var(--line)}
   <section id="noticias" class="panel card" aria-label="Notícias">
     <div class="sechead"><h2>Notícias do El Niño</h2><span class="lbl">Set–dez 2026</span></div>
     <div class="feed">
+      <div class="item"><time datetime="2026-12-14">14 DEZ</time><div><h3>Niño 3.4 sobe a +2,5 °C; Niño 1+2 chega a +5,8 °C</h3><p>Atualização semanal do CPC de 14/12: Niño 3.4 a +2,5 °C, Niño 3 a +3,9 °C e Niño 1+2 a +5,8 °C. Niño 4 fica em 0,0 °C.</p></div></div>
       <div class="item"><time datetime="2026-12-10">10 DEZ</time><div><h3>NOAA: El Niño deve atingir o pico em um ou dois meses</h3><p>Boletim mensal do CPC de 10/12: chance acima de 81% de El Niño forte a muito forte até jan–mar 2027, com enfraquecimento na primavera do hemisfério norte. O Niño 3.4 de novembro recuou a +2,3 °C, enquanto Niño 3 (+3,6 °C) e Niño 1+2 (+5,0 °C) subiram. A chance de evento histórico em nov–jan caiu para cerca de 1 em 4.</p></div></div>
       <div class="item"><time datetime="2026-11-30">30 NOV</time><div><h3>Niño 3.4 sobe a +2,4 °C; Niño 1+2 chega a +5,2 °C</h3><p>Atualização semanal do CPC de 30/11: Niño 3.4 a +2,4 °C, Niño 3 a +3,9 °C e Niño 1+2 a +5,2 °C. Niño 4 fica em +0,3 °C.</p></div></div>
       <div class="item"><time datetime="2026-11-16">16 NOV</time><div><h3>Niño 3.4 recua a +2,2 °C; Niño 3 cai a +3,4 °C</h3><p>Atualização semanal do CPC de 16/11: Niño 3.4 a +2,2 °C, Niño 3 a +3,4 °C e Niño 1+2 a +4,6 °C. Niño 4 fica em 0,0 °C.</p></div></div>
@@ -674,240 +676,240 @@ footer{border-top:1px solid var(--line)}
 
 <script type="application/json" id="dados">
 {
- "atualizado": "2026-12-19T22:25:00+01:00",
- "manchete": "el niño já matou 24 no paraguai, deslizamento no peru chega a 21 mortos e borrasca diane leva ondas de mais de 10 m à galícia",
- "eventos": [
-  {
-   "id": "paraguai-el-nino",
-   "tipo": "enchente",
-   "gravidade": "critico",
-   "titulo": "Rio Paraguai passa de 8 m; El Niño já matou 24 no país",
-   "local": "Assunção, Presidente Hayes, Concepción, Amambay e outros departamentos, Paraguai",
-   "data": "2026-12-19",
-   "lat": -25.28,
-   "lon": -57.63,
-   "resumo": "As chuvas do El Niño já deixaram 24 mortos no Paraguai, e o rio Paraguai chegou a 8,07 m em Assunção neste sábado (19/12). Cerca de 34 mil famílias foram evacuadas no país.",
-   "pontos": [
-    "Rio a 8,07 m em Assunção (19/12), alta de 37 cm em 24 h; o alerta começa em 5,5 m.",
-    "Em Concepción, o rio está a 8,68 m, nível de desastre segundo a DMH.",
-    "34.314 famílias evacuadas (SEN) e cerca de 54.835 pessoas em abrigos em Assunção.",
-    "Projeção oficial: 8,90 m em Assunção em 27/12, perto do recorde de 9,01 m de 1983."
-   ],
-   "fonte": "SEN, DMH e Prefeitura de Assunção via EFE/Metro (19/12); Última Hora (19/12)",
-   "url": "https://www.metro.pr/noticias/2026/12/19/el-nino-causa-24-muertos-en-paraguay-azotado-por-lluvias-que-dejan-graves-inundaciones",
-   "rotulo": "Cheia no Paraguai",
-   "lado": "l"
-  },
-  {
-   "id": "peru-equador",
-   "tipo": "enchente",
-   "gravidade": "critico",
-   "titulo": "Chuva mata 12 em Manabí; Equador chega a 74 mortes",
-   "local": "Manabí (San Vicente e Manta), Guayas, Los Ríos e outras províncias, Equador",
-   "data": "2026-12-18",
-   "lat": -0.95,
-   "lon": -80.6,
-   "resumo": "Chuvas do El Niño mataram ao menos 12 pessoas em Manabí, no litoral do Equador, na sexta (18/12), 9 delas em San Vicente. O país soma 74 mortos e 17 desaparecidos desde agosto, segundo a SNGR.",
-   "pontos": [
-    "San Vicente teve 9 mortes e Manta 3; o prefeito de San Vicente declarou estado de desastre.",
-    "Manta chamou a chuva de 'a mais forte de todos os tempos'.",
-    "Balanço SNGR (18/12): 74 mortos, 83 feridos e 141.887 desabrigados ou com danos.",
-    "70.745 casas afetadas e 307 destruídas; 82 pontes afetadas e 19 destruídas."
-   ],
-   "fonte": "SNGR via El Diario (19/12); EFE/Infobae (19/12)",
-   "url": "https://www.eldiario.ec/ecuador/el-fenomeno-de-el-nino-deja-74-fallecidos-y-mas-de-70000-viviendas-afectadas-en-ecuador-19122026",
-   "rotulo": "Chuva no Equador",
-   "lado": "l"
-  },
-  {
-   "id": "peru-huancavelica",
-   "tipo": "outro",
-   "gravidade": "critico",
-   "titulo": "Deslizamento em Huancavelica, no Peru, já tem 21 mortos",
-   "local": "Distrito de Ascensión, Huancavelica, Peru",
-   "data": "2026-12-16",
-   "lat": -12.78,
-   "lon": -74.98,
-   "resumo": "O deslizamento de 16/12 no distrito de Ascensión, em Huancavelica, nos Andes do Peru, deixou ao menos 21 mortos, segundo o vice-ministro da Defesa. Há ainda 11 desaparecidos, segundo o governo.",
-   "pontos": [
-    "Entre os mortos há 4 crianças e 3 adolescentes.",
-    "Cerca de 350 pessoas foram levadas para abrigos.",
-    "40 casas destruídas e 48 danificadas.",
-    "O Indeci havia informado 13 mortos em 17/12; o governo ativou ponte aérea com ajuda."
-   ],
-   "fonte": "Governo do Peru via AP/AFP/GDA (19/12); Indeci via The Watchers (17/12)",
-   "url": "https://es-us.noticias.yahoo.com/ni%C3%B1o-golpea-am%C3%A9rica-sur-lluvias-194134988.html",
-   "rotulo": "Deslizamento Peru",
-   "lado": "l"
-  },
-  {
-   "id": "charles-leste",
-   "tipo": "outro",
-   "gravidade": "alto",
-   "titulo": "Borrasca Diane: ondas de mais de 10 m e 331 ocorrências na Galícia",
-   "local": "Litoral da Galícia, Astúrias, Cantábria e País Basco; Tarragona (Catalunha) em aviso laranja",
-   "data": "2026-12-19",
-   "lat": 43.3,
-   "lon": -8.4,
-   "resumo": "A borrasca Diane levou ondas de mais de 10 m e rajadas de 122 km/h à Costa da Morte, na Galícia, neste sábado (19/12). O aviso vermelho por ondas de 9 a 12 m segue no litoral da Galícia, das Astúrias e da Cantábria.",
-   "pontos": [
-    "Galícia: 331 intervenções e 1.673 chamadas ao 112 até as 18h de 19/12.",
-    "Uma jovem ficou ferida por uma árvore em Cangas (Pontevedra).",
-    "Astúrias em vermelho até 11h59 de domingo; Biscaia e Guipúzcoa em vermelho no domingo.",
-    "Litoral de Tarragona, na Catalunha, em aviso laranja no domingo (20/12)."
-   ],
-   "fonte": "112 Galicia via Metropolitano.gal (19/12); Diario de Bergantiños (19/12); AEMET via OKDiario (19/12)",
-   "url": "https://metropolitano.gal/enfoque/la-borrasca-diane-desata-la-alerta-roja-en-galicia-con-mas-de-300-incidencias-y-una-joven-herida-en-cangas/",
-   "rotulo": "Borrasca Diane",
-   "lado": "t"
-  },
-  {
-   "id": "ciclone-sc",
-   "tipo": "enchente",
-   "gravidade": "critico",
-   "titulo": "Capital paulista entra em atenção para alagamentos",
-   "local": "Capital e interior de São Paulo; alerta em SP, RJ, MG, ES, PR, GO, MS e MT",
-   "data": "2026-12-19",
-   "lat": -23.55,
-   "lon": -46.63,
-   "resumo": "A cidade de São Paulo entrou em estado de atenção para alagamentos na tarde deste sábado (19/12), com a Operação El Niño ativada pelo governo estadual. A Defesa Civil põe Campinas, Osasco e Guarulhos em nível vermelho no fim de semana.",
-   "pontos": [
-    "CGE em atenção desde 13h19 em todas as zonas, incluindo as marginais Tietê e Pinheiros.",
-    "A capital já soma 205,8 mm em dezembro, 11,8% acima da média do mês.",
-    "INMET: alerta amarelo com até 50 mm por dia e rajadas de 40 a 60 km/h no sábado e no domingo.",
-    "Estado soma 22 mortes por chuvas desde 15 de outubro."
-   ],
-   "fonte": "CGE e Defesa Civil SP via NC News (19/12); Mix Vale (19/12); Defesa Civil SP via Portal R10 (17/12)",
-   "url": "https://ncnews.com.br/2026/12/19/sao-paulo-entra-em-atencao-para-alagam/",
-   "rotulo": "Chuva em SP",
-   "lado": "r"
-  },
-  {
-   "id": "parana-temporal",
-   "tipo": "enchente",
-   "gravidade": "alto",
-   "titulo": "Alerta laranja de tempestade em 675 cidades do Sul e de SP",
-   "local": "Paraná, Rio Grande do Sul, Santa Catarina, Mato Grosso do Sul e São Paulo, Brasil",
-   "data": "2026-12-19",
-   "lat": -28.3,
-   "lon": -54.26,
-   "resumo": "O INMET mantém alerta laranja de tempestade com granizo para 675 cidades em cinco estados até este sábado (19/12). No RS, a Defesa Civil soma 80.727 pessoas afetadas por temporais desde 11/12.",
-   "pontos": [
-    "Cidades em alerta: 293 no PR, 240 no RS, 127 em SC, 11 em MS e 4 em SP.",
-    "Previsão: 50 a 100 mm por dia e ventos de 60 a 100 km/h, com granizo.",
-    "RS desde 11/12: 396 casas destelhadas, 240 alagadas, 35 desabrigados e 168 desalojados; sem mortes.",
-    "Em 18/12, granizo e vendaval atingiram Jaguari e Saldanha Marinho; rio Uruguai em queda em São Borja e Itaqui."
-   ],
-   "fonte": "INMET via O Tempo (19/12); Defesa Civil RS via Studio TV (19/12)",
-   "url": "https://www.otempo.com.br/tempo/2026/12/19/so-5-estados-nao-tempestade-com-granizo-avanca-sobre-675-cidades-sob-alerta-laranja-ate-hoje",
-   "rotulo": "Temporais no Sul",
-   "lado": "r"
-  },
-  {
-   "id": "misiones-cheia",
-   "tipo": "enchente",
-   "gravidade": "moderado",
-   "titulo": "Cheia tira mais de 500 de casa em Misiones, na Argentina",
-   "local": "Puerto Iguazú e outras cidades de Misiones, Argentina",
-   "data": "2026-12-19",
-   "lat": -25.6,
-   "lon": -54.57,
-   "resumo": "Mais de 500 pessoas tiveram de deixar suas casas na província de Misiones, no nordeste da Argentina, com as chuvas do El Niño. Em Puerto Iguazú, o rio subiu cerca de 2 m em 48 horas.",
-   "pontos": [
-    "Mais de 500 desalojados em Misiones.",
-    "Rio subiu cerca de 2 m em 48 h em Puerto Iguazú.",
-    "Sem mortes informadas até 19/12."
-   ],
-   "fonte": "AP/AFP/Reuters/GDA via Yahoo Noticias (19/12)",
-   "url": "https://es-us.noticias.yahoo.com/ni%C3%B1o-golpea-am%C3%A9rica-sur-lluvias-194134988.html",
-   "rotulo": "Cheia em Misiones",
-   "lado": "b"
-  },
-  {
-   "id": "calor-wa",
-   "tipo": "calor",
-   "gravidade": "alto",
-   "titulo": "Onda de calor avança pelo sul da Austrália antes do Natal",
-   "local": "Austrália Ocidental, Austrália do Sul, Victoria, Tasmânia e Nova Gales do Sul",
-   "data": "2026-12-19",
-   "lat": -33.9,
-   "lon": 121.9,
-   "resumo": "Uma onda de calor deve deixar o sul da Austrália até 16 °C acima da média antes do Natal. Perth teve 38 °C na quinta e na sexta, e o interior da Austrália Ocidental deve chegar a 40 °C no fim de semana.",
-   "pontos": [
-    "Previsões: Adelaide 39 °C (seg. e ter.), Melbourne 40 °C (ter.), Sydney 34 °C (qua.).",
-    "Aviso de calor severo em partes do sul da Austrália Ocidental, Tasmânia, Victoria e sudeste de NSW.",
-    "Perigo extremo de incêndio provável em quase toda a Austrália do Sul na terça (22/12).",
-    "Uma frente fria deve trazer ventos fortes antes de encerrar o calor."
-   ],
-   "fonte": "BoM via ABC News (19/12)",
-   "url": "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050",
-   "rotulo": "Calor na Austrália",
-   "lado": "r"
-  },
-  {
-   "id": "eua-rio-atmosferico",
-   "tipo": "enchente",
-   "gravidade": "moderado",
-   "titulo": "Rio atmosférico traz chuva forte a Oregon e Washington",
-   "local": "Noroeste do Oregon e oeste de Washington, EUA",
-   "data": "2026-12-18",
-   "lat": 45.9,
-   "lon": -123.2,
-   "resumo": "Um rio atmosférico deve despejar até 165 mm de chuva no noroeste do Oregon e no sudoeste de Washington até domingo (20/12). Há alerta de cheia no condado de Mason e de tempestade de inverno nas Cascades.",
-   "pontos": [
-    "Até 165 mm no litoral, na Coast Range e nas Cascades de 17 a 20/12.",
-    "Rio Skokomish deve passar do nível de alagamento na sexta (18/12).",
-    "Ondas de 9 a 11 m no litoral do Oregon e do sul de Washington em 18 e 19/12.",
-    "Neve de 46 a 76 cm nas passagens das Cascades até sábado."
-   ],
-   "fonte": "NWS via The Watchers (17/12)",
-   "url": "https://watchers.news/2026/12/17/pacific-northwest-atmospheric-river-flood-risk/",
-   "rotulo": "Chuva nos EUA",
-   "lado": "r"
-  },
-  {
-   "id": "china-neve",
-   "tipo": "outro",
-   "gravidade": "moderado",
-   "titulo": "Segunda tempestade de neve atinge o centro da China",
-   "local": "Hubei, Anhui, Hunan, Guizhou e Shaanxi, China",
-   "data": "2026-12-18",
-   "lat": 30.6,
-   "lon": 114.3,
-   "resumo": "Uma segunda tempestade de neve e chuva congelante atinge o centro da China de 17 a 19/12, depois da que cancelou mais de 830 voos. Wuhan pode ter mais 5 a 10 cm de neve.",
-   "pontos": [
-    "Primeira tempestade: 832 voos cancelados em quatro aeroportos até 15/12.",
-    "Wuhan teve 16 cm de neve, recorde de dezembro desde 1961.",
-    "Pico em 18 e 19/12, com neve de 3 a 12 cm e mais de 20 cm nas serras.",
-    "Temperaturas mais de 5 °C abaixo do normal até 20/12."
-   ],
-   "fonte": "NMC via The Watchers (17/12)",
-   "url": "https://watchers.news/2026/12/17/china-second-winter-storm-heavy-snow-freezing-rain/",
-   "rotulo": "Neve na China",
-   "lado": "b"
-  },
-  {
-   "id": "tanzania-cheias",
-   "tipo": "enchente",
-   "gravidade": "moderado",
-   "titulo": "Enchentes matam 5 em Dar es Salaam, na Tanzânia",
-   "local": "Dar es Salaam e região de Pwani, Tanzânia",
-   "data": "2026-12-17",
-   "lat": -6.8,
-   "lon": 39.28,
-   "resumo": "Chuvas fortes alagaram Dar es Salaam, maior cidade da Tanzânia, e cinco mortes foram confirmadas em 16/12. Ruas e linhas de ônibus foram interrompidas.",
-   "pontos": [
-    "5 mortes nos distritos de Ilala e Kinondoni, segundo o comissário regional.",
-    "Aviso laranja de chuva forte para Dar es Salaam, Pwani, Morogoro, Lindi e Mtwara (16/12).",
-    "2 linhas de ônibus rápido suspensas; rodovia para Morogoro chegou a fechar em 15/12.",
-    "Chuva ainda provável em 18/12, sem alertas severos até 20/12."
-   ],
-   "fonte": "TMA e autoridades regionais via The Watchers (17/12)",
-   "url": "https://watchers.news/2026/12/17/dar-es-salaam-floods-tanzania/",
-   "rotulo": "Cheia na Tanzânia",
-   "lado": "r"
-  }
- ]
+  "atualizado": "2026-12-20T04:30:00+01:00",
+  "manchete": "rio paraguai atinge nível de desastre em assunção, equador soma 74 mortos e borrasca diane mantém aviso vermelho no norte da espanha",
+  "eventos": [
+    {
+      "id": "paraguai-el-nino",
+      "tipo": "enchente",
+      "gravidade": "critico",
+      "titulo": "Rio Paraguai passa de 8 m e atinge nível de desastre em Assunção",
+      "local": "Assunção, Presidente Hayes, Concepción, Amambay e outros departamentos, Paraguai",
+      "data": "2026-12-20",
+      "lat": -25.28,
+      "lon": -57.63,
+      "resumo": "O rio Paraguai chegou a 8,07 m em Assunção e atingiu o nível de desastre, com 24 mortos pelas chuvas do El Niño no país. Cerca de 34 mil famílias foram evacuadas.",
+      "pontos": [
+        "Rio a 8,07 m em Assunção, alta de 37 cm em 24 h (ANNP); o alerta começa em 5,5 m.",
+        "Em Concepción, o rio está a 8,68 m, nível de desastre segundo a DMH.",
+        "34.314 famílias evacuadas (SEN) e cerca de 54.835 pessoas em abrigos em Assunção.",
+        "DMH projeta 8,75 m em Assunção no Natal; o recorde é de 9,01 m, de 1983."
+      ],
+      "fonte": "ANNP e DMH via La Nación (20/12); SEN via EFE/Metro (19/12); ABC Color (19/12)",
+      "url": "https://www.lanacion.com.py/pais_edicion_impresa/2026/12/20/rio-paraguay-llega-a-807-m-y-mantiene-en-alerta-a-banados/",
+      "rotulo": "Cheia no Paraguai",
+      "lado": "l"
+    },
+    {
+      "id": "peru-equador",
+      "tipo": "enchente",
+      "gravidade": "critico",
+      "titulo": "Chuva mata 12 em Manabí; Equador chega a 74 mortes",
+      "local": "Manabí (San Vicente e Manta), Guayas, Los Ríos e outras províncias, Equador",
+      "data": "2026-12-18",
+      "lat": -0.95,
+      "lon": -80.6,
+      "resumo": "Chuvas do El Niño mataram ao menos 12 pessoas em Manabí, no litoral do Equador, na sexta (18/12), 9 delas em San Vicente. O país soma 74 mortos e 17 desaparecidos desde agosto, segundo a SNGR.",
+      "pontos": [
+        "San Vicente teve 9 mortes e Manta 3; o prefeito de San Vicente declarou estado de desastre.",
+        "Manta chamou a chuva de 'a mais forte de todos os tempos'.",
+        "Balanço SNGR (18/12): 74 mortos, 83 feridos e 141.887 desabrigados ou com danos.",
+        "70.745 casas afetadas e 307 destruídas; 82 pontes afetadas e 19 destruídas."
+      ],
+      "fonte": "SNGR via El Diario (19/12); EFE/Infobae (19/12)",
+      "url": "https://www.eldiario.ec/ecuador/el-fenomeno-de-el-nino-deja-74-fallecidos-y-mas-de-70000-viviendas-afectadas-en-ecuador-19122026",
+      "rotulo": "Chuva no Equador",
+      "lado": "l"
+    },
+    {
+      "id": "peru-huancavelica",
+      "tipo": "outro",
+      "gravidade": "critico",
+      "titulo": "Deslizamento em Huancavelica, no Peru, já tem 21 mortos",
+      "local": "Distrito de Ascensión, Huancavelica, Peru",
+      "data": "2026-12-16",
+      "lat": -12.78,
+      "lon": -74.98,
+      "resumo": "O deslizamento de 16/12 no distrito de Ascensión, em Huancavelica, nos Andes do Peru, deixou ao menos 21 mortos, segundo o vice-ministro da Defesa. Há ainda 11 desaparecidos, segundo o governo.",
+      "pontos": [
+        "Entre os mortos há 4 crianças e 3 adolescentes.",
+        "Cerca de 350 pessoas foram levadas para abrigos.",
+        "40 casas destruídas e 48 danificadas.",
+        "O Indeci havia informado 13 mortos em 17/12; o governo ativou ponte aérea com ajuda."
+      ],
+      "fonte": "Governo do Peru via AP/AFP/GDA (19/12); Indeci via The Watchers (17/12)",
+      "url": "https://es-us.noticias.yahoo.com/ni%C3%B1o-golpea-am%C3%A9rica-sur-lluvias-194134988.html",
+      "rotulo": "Deslizamento Peru",
+      "lado": "l"
+    },
+    {
+      "id": "charles-leste",
+      "tipo": "outro",
+      "gravidade": "alto",
+      "titulo": "Borrasca Diane mantém aviso vermelho por ondas de até 12 m",
+      "local": "Litoral da Galícia, Astúrias, Cantábria e País Basco; Tarragona (Catalunha) em aviso laranja",
+      "data": "2026-12-20",
+      "lat": 43.3,
+      "lon": -8.4,
+      "resumo": "A borrasca Diane mantém neste domingo (20/12) aviso vermelho por ondas de 8 a 12 m na Galícia, nas Astúrias e no País Basco. No sábado, foram 331 ocorrências na Galícia e uma jovem ferida.",
+      "pontos": [
+        "Aviso vermelho: A Coruña até 15h59, Astúrias até o meio-dia, Biscaia e Guipúzcoa até 17h59.",
+        "Rajadas de até 110 km/h no litoral da Cantábria e de Biscaia.",
+        "Sul de Tarragona, na Catalunha: rajadas de até 100 km/h e ondas de até 4 m a partir do meio-dia.",
+        "Galícia em 19/12: 331 intervenções e 1.673 chamadas ao 112."
+      ],
+      "fonte": "AEMET via El Folio (20/12); 112 Galicia via Metropolitano.gal (19/12)",
+      "url": "https://elfolio.es/el-tiempo-en-espana-hoy-20-de-diciembre/",
+      "rotulo": "Borrasca Diane",
+      "lado": "t"
+    },
+    {
+      "id": "ciclone-sc",
+      "tipo": "enchente",
+      "gravidade": "critico",
+      "titulo": "Capital paulista entra em atenção para alagamentos",
+      "local": "Capital e interior de São Paulo; alerta em SP, RJ, MG, ES, PR, GO, MS e MT",
+      "data": "2026-12-19",
+      "lat": -23.55,
+      "lon": -46.63,
+      "resumo": "A cidade de São Paulo entrou em estado de atenção para alagamentos na tarde deste sábado (19/12), com a Operação El Niño ativada pelo governo estadual. A Defesa Civil põe Campinas, Osasco e Guarulhos em nível vermelho no fim de semana.",
+      "pontos": [
+        "CGE em atenção desde 13h19 em todas as zonas, incluindo as marginais Tietê e Pinheiros.",
+        "A capital já soma 205,8 mm em dezembro, 11,8% acima da média do mês.",
+        "INMET: alerta amarelo com até 50 mm por dia e rajadas de 40 a 60 km/h no sábado e no domingo.",
+        "Estado soma 22 mortes por chuvas desde 15 de outubro."
+      ],
+      "fonte": "CGE e Defesa Civil SP via NC News (19/12); Mix Vale (19/12); Defesa Civil SP via Portal R10 (17/12)",
+      "url": "https://ncnews.com.br/2026/12/19/sao-paulo-entra-em-atencao-para-alagam/",
+      "rotulo": "Chuva em SP",
+      "lado": "r"
+    },
+    {
+      "id": "parana-temporal",
+      "tipo": "enchente",
+      "gravidade": "alto",
+      "titulo": "Alerta laranja de tempestade em 675 cidades do Sul e de SP",
+      "local": "Paraná, Rio Grande do Sul, Santa Catarina, Mato Grosso do Sul e São Paulo, Brasil",
+      "data": "2026-12-19",
+      "lat": -28.3,
+      "lon": -54.26,
+      "resumo": "O INMET mantém alerta laranja de tempestade com granizo para 675 cidades em cinco estados até este sábado (19/12). No RS, a Defesa Civil soma 80.727 pessoas afetadas por temporais desde 11/12.",
+      "pontos": [
+        "Cidades em alerta: 293 no PR, 240 no RS, 127 em SC, 11 em MS e 4 em SP.",
+        "Previsão: 50 a 100 mm por dia e ventos de 60 a 100 km/h, com granizo.",
+        "RS desde 11/12: 396 casas destelhadas, 240 alagadas, 35 desabrigados e 168 desalojados; sem mortes.",
+        "Em 18/12, granizo e vendaval atingiram Jaguari e Saldanha Marinho; rio Uruguai em queda em São Borja e Itaqui."
+      ],
+      "fonte": "INMET via O Tempo (19/12); Defesa Civil RS via Studio TV (19/12)",
+      "url": "https://www.otempo.com.br/tempo/2026/12/19/so-5-estados-nao-tempestade-com-granizo-avanca-sobre-675-cidades-sob-alerta-laranja-ate-hoje",
+      "rotulo": "Temporais no Sul",
+      "lado": "r"
+    },
+    {
+      "id": "misiones-cheia",
+      "tipo": "enchente",
+      "gravidade": "moderado",
+      "titulo": "Cheia tira mais de 500 de casa em Misiones, na Argentina",
+      "local": "Puerto Iguazú e outras cidades de Misiones, Argentina",
+      "data": "2026-12-19",
+      "lat": -25.6,
+      "lon": -54.57,
+      "resumo": "Mais de 500 pessoas tiveram de deixar suas casas na província de Misiones, no nordeste da Argentina, com as chuvas do El Niño. Em Puerto Iguazú, o rio subiu cerca de 2 m em 48 horas.",
+      "pontos": [
+        "Mais de 500 desalojados em Misiones.",
+        "Rio subiu cerca de 2 m em 48 h em Puerto Iguazú.",
+        "Sem mortes informadas até 19/12."
+      ],
+      "fonte": "AP/AFP/Reuters/GDA via Yahoo Noticias (19/12)",
+      "url": "https://es-us.noticias.yahoo.com/ni%C3%B1o-golpea-am%C3%A9rica-sur-lluvias-194134988.html",
+      "rotulo": "Cheia em Misiones",
+      "lado": "b"
+    },
+    {
+      "id": "calor-wa",
+      "tipo": "calor",
+      "gravidade": "alto",
+      "titulo": "Onda de calor avança pelo sul da Austrália antes do Natal",
+      "local": "Austrália Ocidental, Austrália do Sul, Victoria, Tasmânia e Nova Gales do Sul",
+      "data": "2026-12-19",
+      "lat": -33.9,
+      "lon": 121.9,
+      "resumo": "Uma onda de calor deve deixar o sul da Austrália até 16 °C acima da média antes do Natal. Perth teve 38 °C na quinta e na sexta, e o interior da Austrália Ocidental deve chegar a 40 °C no fim de semana.",
+      "pontos": [
+        "Previsões: Adelaide 39 °C (seg. e ter.), Melbourne 40 °C (ter.), Sydney 34 °C (qua.).",
+        "Aviso de calor severo em partes do sul da Austrália Ocidental, Tasmânia, Victoria e sudeste de NSW.",
+        "Perigo extremo de incêndio provável em quase toda a Austrália do Sul na terça (22/12).",
+        "Uma frente fria deve trazer ventos fortes antes de encerrar o calor."
+      ],
+      "fonte": "BoM via ABC News (19/12)",
+      "url": "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050",
+      "rotulo": "Calor na Austrália",
+      "lado": "r"
+    },
+    {
+      "id": "eua-rio-atmosferico",
+      "tipo": "enchente",
+      "gravidade": "moderado",
+      "titulo": "Rio atmosférico traz chuva forte a Oregon e Washington",
+      "local": "Noroeste do Oregon e oeste de Washington, EUA",
+      "data": "2026-12-18",
+      "lat": 45.9,
+      "lon": -123.2,
+      "resumo": "Um rio atmosférico deve despejar até 165 mm de chuva no noroeste do Oregon e no sudoeste de Washington até domingo (20/12). Há alerta de cheia no condado de Mason e de tempestade de inverno nas Cascades.",
+      "pontos": [
+        "Até 165 mm no litoral, na Coast Range e nas Cascades de 17 a 20/12.",
+        "Rio Skokomish deve passar do nível de alagamento na sexta (18/12).",
+        "Ondas de 9 a 11 m no litoral do Oregon e do sul de Washington em 18 e 19/12.",
+        "Neve de 46 a 76 cm nas passagens das Cascades até sábado."
+      ],
+      "fonte": "NWS via The Watchers (17/12)",
+      "url": "https://watchers.news/2026/12/17/pacific-northwest-atmospheric-river-flood-risk/",
+      "rotulo": "Chuva nos EUA",
+      "lado": "r"
+    },
+    {
+      "id": "china-neve",
+      "tipo": "outro",
+      "gravidade": "moderado",
+      "titulo": "Segunda tempestade de neve atinge o centro da China",
+      "local": "Hubei, Anhui, Hunan, Guizhou e Shaanxi, China",
+      "data": "2026-12-18",
+      "lat": 30.6,
+      "lon": 114.3,
+      "resumo": "Uma segunda tempestade de neve e chuva congelante atinge o centro da China de 17 a 19/12, depois da que cancelou mais de 830 voos. Wuhan pode ter mais 5 a 10 cm de neve.",
+      "pontos": [
+        "Primeira tempestade: 832 voos cancelados em quatro aeroportos até 15/12.",
+        "Wuhan teve 16 cm de neve, recorde de dezembro desde 1961.",
+        "Pico em 18 e 19/12, com neve de 3 a 12 cm e mais de 20 cm nas serras.",
+        "Temperaturas mais de 5 °C abaixo do normal até 20/12."
+      ],
+      "fonte": "NMC via The Watchers (17/12)",
+      "url": "https://watchers.news/2026/12/17/china-second-winter-storm-heavy-snow-freezing-rain/",
+      "rotulo": "Neve na China",
+      "lado": "b"
+    },
+    {
+      "id": "tanzania-cheias",
+      "tipo": "enchente",
+      "gravidade": "moderado",
+      "titulo": "Enchentes matam 5 em Dar es Salaam, na Tanzânia",
+      "local": "Dar es Salaam e região de Pwani, Tanzânia",
+      "data": "2026-12-17",
+      "lat": -6.8,
+      "lon": 39.28,
+      "resumo": "Chuvas fortes alagaram Dar es Salaam, maior cidade da Tanzânia, e cinco mortes foram confirmadas em 16/12. Ruas e linhas de ônibus foram interrompidas.",
+      "pontos": [
+        "5 mortes nos distritos de Ilala e Kinondoni, segundo o comissário regional.",
+        "Aviso laranja de chuva forte para Dar es Salaam, Pwani, Morogoro, Lindi e Mtwara (16/12).",
+        "2 linhas de ônibus rápido suspensas; rodovia para Morogoro chegou a fechar em 15/12.",
+        "Chuva ainda provável em 18/12, sem alertas severos até 20/12."
+      ],
+      "fonte": "TMA e autoridades regionais via The Watchers (17/12)",
+      "url": "https://watchers.news/2026/12/17/dar-es-salaam-floods-tanzania/",
+      "rotulo": "Cheia na Tanzânia",
+      "lado": "r"
+    }
+  ]
 }
 </script>
 
@@ -1264,6 +1266,5 @@ footer{border-top:1px solid var(--line)}
   }
 })();
 </script>
-
 </body>
 </html>
