@@ -28,6 +28,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -680,27 +681,27 @@ footer{border-top:1px solid var(--line)}
 </div>
 
 <script type="application/json" id="dados">{
- "atualizado": "2026-12-21T10:30:00+01:00",
- "manchete": "equador chega a 85 mortos, paraguai tem seis cidades em nível de desastre e sul da austrália terá perigo catastrófico de incêndio",
+ "atualizado": "2026-12-21T16:30:00+01:00",
+ "manchete": "rio paraguai bate 8,50 m em assunção, equador soma 85 mortos e sul da austrália terá perigo catastrófico de incêndio",
  "eventos": [
   {
    "id": "paraguai-el-nino",
    "tipo": "enchente",
    "gravidade": "critico",
-   "titulo": "Paraguai chega a 25 mortos; Concepción supera recorde de 1992",
+   "titulo": "Rio Paraguai chega a 8,50 m em Assunção; 7 locais em desastre",
    "local": "Assunção, Presidente Hayes, Concepción, Amambay e outros departamentos, Paraguai",
-   "data": "2026-12-20",
+   "data": "2026-12-21",
    "lat": -25.28,
    "lon": -57.63,
-   "resumo": "As enchentes do El Niño já mataram 25 pessoas no Paraguai, e o rio Paraguai chegou a 8,26 m em Assunção neste domingo (20/12). Em Concepción, o rio marcou 9,04 m e superou o recorde de 8,66 m de 1992.",
+   "resumo": "O rio Paraguai chegou a 8,50 m em Assunção nesta segunda (21/12), a 51 cm do recorde de 1983, e já são sete localidades em nível de desastre. As enchentes do El Niño somam 25 mortos no país.",
    "pontos": [
-    "Assunção: 8,26 m, acima do nível de desastre de 8 m; a prefeitura projeta passar dos 9,01 m de 1983.",
-    "Cerca de 55.905 pessoas em 152 abrigos em Assunção; 34.593 famílias afetadas no país.",
-    "Seis localidades em nível de desastre: Concepción (9,04 m), Rosário (8,75 m), Pilar (8,28 m), Assunção (8,26 m), Villeta (8,15 m) e Vallemí (7,81 m).",
-    "No Paraná, Ayolas marca 6,49 m e cerca de 1.000 famílias foram retiradas."
+    "Concepción marca 9,30 m, acima do recorde de 8,66 m de 1992; Rosário tem 8,90 m.",
+    "Também em desastre: Pilar (8,47 m), Villeta (8,36 m), Vallemí (7,84 m) e Isla Margarita (7,37 m).",
+    "A DMH projeta alta até 28/12, mesmo com pausa nas chuvas nesta semana.",
+    "Cerca de 55.905 pessoas em 152 abrigos em Assunção; 34.593 famílias afetadas no país."
    ],
-   "fonte": "Governo do Paraguai via EFE/Yahoo Noticias (20/12); DMH via La Nación (21/12)",
-   "url": "https://es-us.noticias.yahoo.com/inundaciones-desborde-r%C3%ADos-extienden-paraguay-192512098.html",
+   "fonte": "DMH via RDN e La Nación (21/12); Governo do Paraguai via EFE (20/12)",
+   "url": "https://www.rdn.com.py/2026/12/21/el-rio-paraguay-alcanzo-los-850-metros-en-asuncion-y-siete-zonas-estan-en-nivel-de-desastre",
    "rotulo": "Cheia no Paraguai",
    "lado": "l"
   },
@@ -786,6 +787,27 @@ footer{border-top:1px solid var(--line)}
    "fonte": "AEMET via Infobae (21/12); Bombers via Metrópoli Abierta (20/12)",
    "url": "https://www.infobae.com/espana/agencias/2026/12/21/la-borrasca-diane-mantiene-a-11-ccaa-en-aviso-por-olas-de-8-metros-lluvia-viento-o-nieve/",
    "rotulo": "Borrasca Diane",
+   "lado": "t"
+  },
+  {
+   "id": "hokkaido-sismo",
+   "tipo": "terremoto",
+   "gravidade": "moderado",
+   "titulo": "Sismo de magnitude 7,1 atinge o leste de Hokkaido, no Japão",
+   "local": "Mar a leste de Hokkaido, perto de Shikotan (Curilas), Japão",
+   "data": "2026-12-18",
+   "lat": 43.6,
+   "lon": 147.4,
+   "resumo": "Um terremoto de magnitude 7,1 (USGS) atingiu o mar a leste de Hokkaido, no Japão, na noite de sexta (18/12). Não houve feridos nem danos informados, e o risco de tsunami foi descartado.",
+   "pontos": [
+    "Profundidade de cerca de 80 km, segundo o USGS; a JMA estimou 7,2.",
+    "Intensidade 5 superior em Betsukai e 5 inferior em Nemuro.",
+    "Previsão de variação do mar abaixo de 20 cm; o alerta de tsunami foi suspenso.",
+    "Japão emitiu aviso de possível sismo maior entre Nemuro e Sanriku."
+   ],
+   "fonte": "USGS e JMA via Science Times (18/12); Ecoticias (20/12)",
+   "url": "https://sciencetimes.com/articles/63084/20261218/magnitude-72-earthquake-shakes-hokkaido-japan-forecasts-minor-sea-level-changes.htm",
+   "rotulo": "Sismo Hokkaido",
    "lado": "t"
   },
   {
@@ -912,27 +934,6 @@ footer{border-top:1px solid var(--line)}
    "url": "https://watchers.news/2026/12/17/pacific-northwest-atmospheric-river-flood-risk/",
    "rotulo": "Chuva nos EUA",
    "lado": "r"
-  },
-  {
-   "id": "china-neve",
-   "tipo": "outro",
-   "gravidade": "moderado",
-   "titulo": "Segunda tempestade de neve atinge o centro da China",
-   "local": "Hubei, Anhui, Hunan, Guizhou e Shaanxi, China",
-   "data": "2026-12-18",
-   "lat": 30.6,
-   "lon": 114.3,
-   "resumo": "Uma segunda tempestade de neve e chuva congelante atinge o centro da China de 17 a 19/12, depois da que cancelou mais de 830 voos. Wuhan pode ter mais 5 a 10 cm de neve.",
-   "pontos": [
-    "Primeira tempestade: 832 voos cancelados em quatro aeroportos até 15/12.",
-    "Wuhan teve 16 cm de neve, recorde de dezembro desde 1961.",
-    "Pico em 18 e 19/12, com neve de 3 a 12 cm e mais de 20 cm nas serras.",
-    "Temperaturas mais de 5 °C abaixo do normal até 20/12."
-   ],
-   "fonte": "NMC via The Watchers (17/12)",
-   "url": "https://watchers.news/2026/12/17/china-second-winter-storm-heavy-snow-freezing-rain/",
-   "rotulo": "Neve na China",
-   "lado": "b"
   }
  ]
 }</script>
@@ -1290,6 +1291,7 @@ footer{border-top:1px solid var(--line)}
   }
 })();
 </script>
+
 
 
 </body>
