@@ -29,6 +29,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -680,28 +681,29 @@ footer{border-top:1px solid var(--line)}
   </footer>
 </div>
 
-<script type="application/json" id="dados">{
- "atualizado": "2026-12-21T16:30:00+01:00",
- "manchete": "rio paraguai bate 8,50 m em assunção, equador soma 85 mortos e sul da austrália terá perigo catastrófico de incêndio",
+<script type="application/json" id="dados">
+{
+ "atualizado": "2026-12-21T22:30:00+01:00",
+ "manchete": "rio paraguai pode passar o recorde de 1983, sul da austrália em perigo catastrófico de incêndio e rs em alerta laranja",
  "eventos": [
   {
    "id": "paraguai-el-nino",
    "tipo": "enchente",
    "gravidade": "critico",
-   "titulo": "Rio Paraguai chega a 8,50 m em Assunção; 7 locais em desastre",
+   "titulo": "Rio Paraguai a 8,50 m em Assunção pode passar recorde de 1983",
    "local": "Assunção, Presidente Hayes, Concepción, Amambay e outros departamentos, Paraguai",
    "data": "2026-12-21",
    "lat": -25.28,
    "lon": -57.63,
-   "resumo": "O rio Paraguai chegou a 8,50 m em Assunção nesta segunda (21/12), a 51 cm do recorde de 1983, e já são sete localidades em nível de desastre. As enchentes do El Niño somam 25 mortos no país.",
+   "resumo": "O rio Paraguai chegou a 8,50 m em Assunção nesta segunda (21/12), e a DMH projeta até 9,95 m no fim de dezembro, acima do recorde de 9,01 m de 1983. As enchentes já afetam cerca de 160 mil pessoas no país.",
    "pontos": [
-    "Concepción marca 9,30 m, acima do recorde de 8,66 m de 1992; Rosário tem 8,90 m.",
-    "Também em desastre: Pilar (8,47 m), Villeta (8,36 m), Vallemí (7,84 m) e Isla Margarita (7,37 m).",
-    "A DMH projeta alta até 28/12, mesmo com pausa nas chuvas nesta semana.",
-    "Cerca de 55.905 pessoas em 152 abrigos em Assunção; 34.593 famílias afetadas no país."
+    "Sete localidades em nível de desastre; Concepción marca 9,30 m e Rosário, 8,90 m.",
+    "Em Assunção, cerca de 12 mil famílias deixaram suas casas, o dobro de uma semana antes.",
+    "Cerca de 41 mil famílias afetadas no país, segundo o governo.",
+    "As enchentes do El Niño somam 25 mortos no Paraguai."
    ],
-   "fonte": "DMH via RDN e La Nación (21/12); Governo do Paraguai via EFE (20/12)",
-   "url": "https://www.rdn.com.py/2026/12/21/el-rio-paraguay-alcanzo-los-850-metros-en-asuncion-y-siete-zonas-estan-en-nivel-de-desastre",
+   "fonte": "DMH via ABC Color e Última Hora (21/12); SEN via La Nación (21/12); Governo do Paraguai via EFE (20/12)",
+   "url": "https://ultimahora.com/estiman-que-el-rio-paraguay-alcance-9-95-metros-en-asuncion-y-supere-la-crecida-de-1983",
    "rotulo": "Cheia no Paraguai",
    "lado": "l"
   },
@@ -711,60 +713,39 @@ footer{border-top:1px solid var(--line)}
    "gravidade": "critico",
    "titulo": "Equador chega a 85 mortos com chuvas do El Niño",
    "local": "Manabí (San Vicente e Manta), Guayas, Los Ríos e outras províncias, Equador",
-   "data": "2026-12-20",
+   "data": "2026-12-21",
    "lat": -0.95,
    "lon": -80.6,
    "resumo": "As chuvas do El Niño já mataram 85 pessoas no Equador desde o fim de agosto, segundo a SNGR. Manabí, no litoral, concentra 32 mortes, muitas delas na tempestade de 18/12 em San Vicente e Manta.",
    "pontos": [
-    "Balanço SNGR (20/12): 85 mortos, 86 feridos e 4 desaparecidos.",
+    "Balanço SNGR (21/12): 85 mortos desde 29 de agosto; eram 75 no domingo de manhã.",
     "307.746 pessoas impactadas, 150.009 delas desabrigadas.",
-    "79.315 casas afetadas e 311 destruídas.",
-    "Estado de emergência nacional por 90 dias e alerta vermelho em todo o país."
+    "Los Ríos, Guayas, Manabí e Esmeraldas são as províncias mais atingidas.",
+    "79.315 casas afetadas e 311 destruídas; alerta vermelho em todo o país."
    ],
-   "fonte": "SNGR via Teleamazonas (20/12); Al Jazeera (21/12)",
-   "url": "https://www.teleamazonas.com/actualidad/noticias/ecuador/nino-ecuador-85-fallecidos-307000-afectados-lluvias-136452/",
+   "fonte": "SNGR via Primicias (21/12); Teleamazonas (20/12)",
+   "url": "https://www.primicias.ec/sociedad/alerta-roja-lluvia-fallecidos-fenomeno-nino-ecuador-139920/",
    "rotulo": "Chuva no Equador",
-   "lado": "l"
-  },
-  {
-   "id": "peru-huancavelica",
-   "tipo": "outro",
-   "gravidade": "critico",
-   "titulo": "Deslizamento em Huancavelica, no Peru, já tem 21 mortos",
-   "local": "Distrito de Ascensión, Huancavelica, Peru",
-   "data": "2026-12-16",
-   "lat": -12.78,
-   "lon": -74.98,
-   "resumo": "O deslizamento de 16/12 no distrito de Ascensión, em Huancavelica, nos Andes do Peru, deixou ao menos 21 mortos, segundo o vice-ministro da Defesa. Há ainda 11 desaparecidos, segundo o governo.",
-   "pontos": [
-    "Entre os mortos há 4 crianças e 3 adolescentes.",
-    "Cerca de 350 pessoas foram levadas para abrigos.",
-    "40 casas destruídas e 48 danificadas.",
-    "O Indeci havia informado 13 mortos em 17/12; o governo ativou ponte aérea com ajuda."
-   ],
-   "fonte": "Governo do Peru via AP/AFP/GDA (19/12); Indeci via The Watchers (17/12)",
-   "url": "https://es-us.noticias.yahoo.com/ni%C3%B1o-golpea-am%C3%A9rica-sur-lluvias-194134988.html",
-   "rotulo": "Deslizamento Peru",
    "lado": "l"
   },
   {
    "id": "calor-wa",
    "tipo": "calor",
    "gravidade": "critico",
-   "titulo": "Sul da Austrália terá perigo catastrófico de incêndio na terça",
+   "titulo": "Sul da Austrália em perigo catastrófico de incêndio nesta terça",
    "local": "Austrália Ocidental, Austrália do Sul, Victoria, Tasmânia e Nova Gales do Sul",
-   "data": "2026-12-21",
+   "data": "2026-12-22",
    "lat": -33.9,
    "lon": 121.9,
-   "resumo": "O perigo de incêndio deve chegar a catastrófico na terça (22/12) nas penínsulas de Eyre e Yorke, na Austrália do Sul. Adelaide deve ter 40 °C, a máxima mais alta desde janeiro.",
+   "resumo": "O perigo de incêndio é catastrófico nesta terça (22/12) nas penínsulas de Yorke e de Eyre, na Austrália do Sul, com cerca de 40 °C. São as piores condições desde o incêndio de Cudlee Creek, em 2019.",
    "pontos": [
-    "Segunda (21/12): proibição total de fogo nas penínsulas de Eyre leste e inferior.",
-    "Terça: outros oito distritos com perigo extremo; interior de SA, Victoria e NSW acima de 40 °C.",
-    "Rajadas de até 50 km/h podem impedir o uso de aviões de combate ao fogo.",
-    "Uma frente traz chuva e possíveis tempestades no fim da terça."
+    "Proibição total de fogo em todos os distritos da Austrália do Sul, exceto Adelaide.",
+    "O resto do estado fora de Adelaide está em perigo extremo.",
+    "40 aeronaves e 3 aviões-tanque de prontidão, o maior reforço da história do CFS.",
+    "Mudança com rajadas e raios secos atinge a península de Eyre a partir do meio-dia."
    ],
-   "fonte": "BoM e CFS via ABC News (21/12)",
-   "url": "https://www.abc.net.au/news/2026-12-21/adelaide-highest-temperature-since-january/107522708",
+   "fonte": "CFS e BoM via ABC News (22/12)",
+   "url": "https://www.abc.net.au/news/2026-12-22/sa-alert-ahead-of-worst-conditions-since-cudlee-creek-bushfire/107524274",
    "rotulo": "Fogo na Austrália",
    "lado": "r"
   },
@@ -772,21 +753,21 @@ footer{border-top:1px solid var(--line)}
    "id": "charles-leste",
    "tipo": "outro",
    "gravidade": "alto",
-   "titulo": "Borrasca Diane se afasta, mas mantém 11 comunidades em aviso",
-   "local": "Litoral de Astúrias, Cantábria, País Basco e Galícia; Catalunha (vento)",
-   "data": "2026-12-21",
-   "lat": 43.3,
-   "lon": -8.4,
-   "resumo": "A borrasca Diane se afasta da Espanha nesta segunda (21/12), mas a AEMET mantém 11 comunidades em aviso, com aviso laranja por ondas de 5 a 8 m na Cantábria e no País Basco. No fim de semana, uma boia na Galícia registrou onda de 26,13 m.",
+   "titulo": "Nova borrasca traz neve ao Pireneu e vendaval à Catalunha",
+   "local": "Pireneus e sul da Catalunha; Almería, Granada e Málaga, Espanha",
+   "data": "2026-12-22",
+   "lat": 42.3,
+   "lon": 1.4,
+   "resumo": "Uma nova borrasca profunda sobre a Córsega e a Sardenha traz nesta terça (22/12) temporal de neve no Pireneu e ventos fortes à Catalunha. No sul, a AEMET pôs Almería em aviso laranja por vento de até 90 km/h e ondas de 3 a 4 m.",
    "pontos": [
-    "Cantábria e Navarra: até 60 l/m² de chuva em 12 horas (aviso amarelo).",
-    "Pireneus de Huesca e Vale de Arán: neve, com até 40 cm no episódio e ventisca.",
-    "Catalunha: rajadas de até 80 km/h em Girona, Lleida e no litoral de Tarragona.",
-    "No domingo, o vento deixou 10 feridos na Catalunha e 272 ocorrências nas Astúrias."
+    "Pireneu: cerca de 50 cm de neve nas montanhas, com cota perto de 1.000 m.",
+    "Sul da Catalunha: mistral de 70 a 100 km/h; tramontana perto de 100 km/h no Empordà.",
+    "Granada e Málaga em aviso amarelo por vento e ondas de 2 a 3 m.",
+    "No domingo, o vento da borrasca Diane deixou 10 feridos na Catalunha."
    ],
-   "fonte": "AEMET via Infobae (21/12); Bombers via Metrópoli Abierta (20/12)",
-   "url": "https://www.infobae.com/espana/agencias/2026/12/21/la-borrasca-diane-mantiene-a-11-ccaa-en-aviso-por-olas-de-8-metros-lluvia-viento-o-nieve/",
-   "rotulo": "Borrasca Diane",
+   "fonte": "El Nacional.cat (21/12); AEMET via Europa Press/Teleprensa (21/12); Bombers via Metrópoli Abierta (20/12)",
+   "url": "https://elnacional.cat/es/tiempo-hoy/tiempo-catalunya-martes-22-diciembre-catalunya-alerta-nueva-borrasca-temporal-nieve-viento-algunas-comarcas_1743468_102.html",
+   "rotulo": "Neve no Pireneu",
    "lado": "t"
   },
   {
@@ -814,20 +795,20 @@ footer{border-top:1px solid var(--line)}
    "id": "parana-temporal",
    "tipo": "enchente",
    "gravidade": "alto",
-   "titulo": "RS terá calor de 40 °C e até 300 mm de chuva na semana do Natal",
+   "titulo": "RS em alerta laranja para temporais; até 300 mm no Natal",
    "local": "15 estados e Distrito Federal, incluindo o Sul e o Sudeste, Brasil",
    "data": "2026-12-21",
    "lat": -28.3,
    "lon": -54.26,
-   "resumo": "A MetSul prevê de 150 a 300 mm de chuva na Campanha, no Oeste e no Sul do Rio Grande do Sul na semana do Natal, com risco de inundações. O INMET tem 359 cidades gaúchas em alerta amarelo de tempestade até terça (22/12).",
+   "resumo": "O INMET pôs quase todo o Rio Grande do Sul em alerta laranja para temporais nesta terça (22/12), com rajadas de até 100 km/h e granizo. A MetSul prevê de 100 a 300 mm de chuva na Metade Sul e no Oeste ao longo da semana do Natal.",
    "pontos": [
-    "Primeiros vendavais podem atingir o Oeste e o Sul do RS já na terça (22/12), segundo a MetSul.",
-    "Tardes acima de 35 °C, com mais de 40 °C em algumas áreas.",
-    "INMET: até 68 mm até quarta no RS e rajadas de até 67 km/h; SC com 42 cidades em alerta.",
+    "INMET: 30 a 60 mm por hora e até 100 mm no dia, incluindo Porto Alegre, Caxias e Pelotas.",
+    "MetSul: chuva de poucos dias pode chegar a 100% a 200% da média de dezembro.",
+    "A bacia do rio Jaguarão é a mais preocupante para cheias, segundo a MetSul.",
     "RS soma 80.727 pessoas afetadas por temporais desde 11/12, sem mortes."
    ],
-   "fonte": "MetSul via Folha Agrícola (21/12); INMET via O Tempo (21/12); Defesa Civil RS via Studio TV (19/12)",
-   "url": "https://folhaagricola.com.br/2026/12/21/semana-de-alto-risco-tera-calor-de-40oc-e-temporais-destrutivos/",
+   "fonte": "INMET via Agência GBC (21/12); MetSul (21/12); Defesa Civil RS via Studio TV (19/12)",
+   "url": "https://metsul.com/2026-12-21-chuva-previsao-mapas/",
    "rotulo": "Chuva no Sul",
    "lado": "r"
   },
@@ -936,7 +917,8 @@ footer{border-top:1px solid var(--line)}
    "lado": "r"
   }
  ]
-}</script>
+}
+</script>
 
 <script>
 (function(){
@@ -1291,8 +1273,5 @@ footer{border-top:1px solid var(--line)}
   }
 })();
 </script>
-
-
-
 </body>
 </html>
