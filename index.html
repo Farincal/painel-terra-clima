@@ -27,6 +27,7 @@
 
 
 
+
 <title>Painel Terra e Clima</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -678,10 +679,9 @@ footer{border-top:1px solid var(--line)}
   </footer>
 </div>
 
-<script type="application/json" id="dados">
-{
- "atualizado": "2026-12-21T04:30:00+01:00",
- "manchete": "paraguai tem 25 mortos e concepción supera recorde histórico, sul do brasil sob risco de até 300 mm até o natal e borrasca diane perde força no cantábrico",
+<script type="application/json" id="dados">{
+ "atualizado": "2026-12-21T10:30:00+01:00",
+ "manchete": "equador chega a 85 mortos, paraguai tem seis cidades em nível de desastre e sul da austrália terá perigo catastrófico de incêndio",
  "eventos": [
   {
    "id": "paraguai-el-nino",
@@ -696,10 +696,10 @@ footer{border-top:1px solid var(--line)}
    "pontos": [
     "Assunção: 8,26 m, acima do nível de desastre de 8 m; a prefeitura projeta passar dos 9,01 m de 1983.",
     "Cerca de 55.905 pessoas em 152 abrigos em Assunção; 34.593 famílias afetadas no país.",
-    "Rio também em nível de desastre em Rosário (8,75 m), Pilar (8,28 m) e Villeta (8,15 m).",
+    "Seis localidades em nível de desastre: Concepción (9,04 m), Rosário (8,75 m), Pilar (8,28 m), Assunção (8,26 m), Villeta (8,15 m) e Vallemí (7,81 m).",
     "No Paraná, Ayolas marca 6,49 m e cerca de 1.000 famílias foram retiradas."
    ],
-   "fonte": "Governo do Paraguai via EFE/Yahoo Noticias (20/12); DMH via ABC Color (20/12)",
+   "fonte": "Governo do Paraguai via EFE/Yahoo Noticias (20/12); DMH via La Nación (21/12)",
    "url": "https://es-us.noticias.yahoo.com/inundaciones-desborde-r%C3%ADos-extienden-paraguay-192512098.html",
    "rotulo": "Cheia no Paraguai",
    "lado": "l"
@@ -708,20 +708,20 @@ footer{border-top:1px solid var(--line)}
    "id": "peru-equador",
    "tipo": "enchente",
    "gravidade": "critico",
-   "titulo": "Chuva mata 12 em Manabí; Equador chega a 74 mortes",
+   "titulo": "Equador chega a 85 mortos com chuvas do El Niño",
    "local": "Manabí (San Vicente e Manta), Guayas, Los Ríos e outras províncias, Equador",
-   "data": "2026-12-18",
+   "data": "2026-12-20",
    "lat": -0.95,
    "lon": -80.6,
-   "resumo": "Chuvas do El Niño mataram ao menos 12 pessoas em Manabí, no litoral do Equador, na sexta (18/12), 9 delas em San Vicente. O país soma 74 mortos e 17 desaparecidos desde agosto, segundo a SNGR.",
+   "resumo": "As chuvas do El Niño já mataram 85 pessoas no Equador desde o fim de agosto, segundo a SNGR. Manabí, no litoral, concentra 32 mortes, muitas delas na tempestade de 18/12 em San Vicente e Manta.",
    "pontos": [
-    "San Vicente teve 9 mortes e Manta 3; o prefeito de San Vicente declarou estado de desastre.",
-    "Manta chamou a chuva de 'a mais forte de todos os tempos'.",
-    "Balanço SNGR (18/12): 74 mortos, 83 feridos e 141.887 desabrigados ou com danos.",
-    "70.745 casas afetadas e 307 destruídas; 82 pontes afetadas e 19 destruídas."
+    "Balanço SNGR (20/12): 85 mortos, 86 feridos e 4 desaparecidos.",
+    "307.746 pessoas impactadas, 150.009 delas desabrigadas.",
+    "79.315 casas afetadas e 311 destruídas.",
+    "Estado de emergência nacional por 90 dias e alerta vermelho em todo o país."
    ],
-   "fonte": "SNGR via El Diario (19/12); EFE/Infobae (19/12)",
-   "url": "https://www.eldiario.ec/ecuador/el-fenomeno-de-el-nino-deja-74-fallecidos-y-mas-de-70000-viviendas-afectadas-en-ecuador-19122026",
+   "fonte": "SNGR via Teleamazonas (20/12); Al Jazeera (21/12)",
+   "url": "https://www.teleamazonas.com/actualidad/noticias/ecuador/nino-ecuador-85-fallecidos-307000-afectados-lluvias-136452/",
    "rotulo": "Chuva no Equador",
    "lado": "l"
   },
@@ -747,25 +747,67 @@ footer{border-top:1px solid var(--line)}
    "lado": "l"
   },
   {
+   "id": "calor-wa",
+   "tipo": "calor",
+   "gravidade": "critico",
+   "titulo": "Sul da Austrália terá perigo catastrófico de incêndio na terça",
+   "local": "Austrália Ocidental, Austrália do Sul, Victoria, Tasmânia e Nova Gales do Sul",
+   "data": "2026-12-21",
+   "lat": -33.9,
+   "lon": 121.9,
+   "resumo": "O perigo de incêndio deve chegar a catastrófico na terça (22/12) nas penínsulas de Eyre e Yorke, na Austrália do Sul. Adelaide deve ter 40 °C, a máxima mais alta desde janeiro.",
+   "pontos": [
+    "Segunda (21/12): proibição total de fogo nas penínsulas de Eyre leste e inferior.",
+    "Terça: outros oito distritos com perigo extremo; interior de SA, Victoria e NSW acima de 40 °C.",
+    "Rajadas de até 50 km/h podem impedir o uso de aviões de combate ao fogo.",
+    "Uma frente traz chuva e possíveis tempestades no fim da terça."
+   ],
+   "fonte": "BoM e CFS via ABC News (21/12)",
+   "url": "https://www.abc.net.au/news/2026-12-21/adelaide-highest-temperature-since-january/107522708",
+   "rotulo": "Fogo na Austrália",
+   "lado": "r"
+  },
+  {
    "id": "charles-leste",
    "tipo": "outro",
    "gravidade": "alto",
-   "titulo": "Borrasca Diane perde força, mas mantém ondas de até 8 m no Cantábrico",
+   "titulo": "Borrasca Diane se afasta, mas mantém 11 comunidades em aviso",
    "local": "Litoral de Astúrias, Cantábria, País Basco e Galícia; Catalunha (vento)",
    "data": "2026-12-21",
    "lat": 43.3,
    "lon": -8.4,
-   "resumo": "A borrasca Diane ainda traz ondas de 6 a 8 m a Biscaia e Gipuzkoa nesta segunda (21/12), mas os avisos no litoral do Cantábrico caem para amarelo ao longo da manhã. No fim de semana, uma boia na Galícia registrou onda de 26,13 m.",
+   "resumo": "A borrasca Diane se afasta da Espanha nesta segunda (21/12), mas a AEMET mantém 11 comunidades em aviso, com aviso laranja por ondas de 5 a 8 m na Cantábria e no País Basco. No fim de semana, uma boia na Galícia registrou onda de 26,13 m.",
    "pontos": [
-    "Cantábria: aviso de ondas cai de laranja para amarelo às 9h, com mar de 4 a 5 m (AEMET).",
-    "Pireneus: aviso laranja de neve até 8h, com cerca de 20 cm, e risco de avalanche 4 em Huesca e Navarra.",
-    "Catalunha: vento de até 100 km/h no litoral de Tarragona na madrugada; aviso costeiro em Girona e Tarragona até 18h.",
+    "Cantábria e Navarra: até 60 l/m² de chuva em 12 horas (aviso amarelo).",
+    "Pireneus de Huesca e Vale de Arán: neve, com até 40 cm no episódio e ventisca.",
+    "Catalunha: rajadas de até 80 km/h em Girona, Lleida e no litoral de Tarragona.",
     "No domingo, o vento deixou 10 feridos na Catalunha e 272 ocorrências nas Astúrias."
    ],
-   "fonte": "AEMET via Tutiempo (21/12); Governo da Cantábria via Ifomo (20/12); Bombers via Metrópoli Abierta (20/12)",
-   "url": "https://www.tutiempo.net/noticias/lunes-21-de-diciembre-de-2026-continua-la-borrasca-diane.html",
+   "fonte": "AEMET via Infobae (21/12); Bombers via Metrópoli Abierta (20/12)",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/21/la-borrasca-diane-mantiene-a-11-ccaa-en-aviso-por-olas-de-8-metros-lluvia-viento-o-nieve/",
    "rotulo": "Borrasca Diane",
    "lado": "t"
+  },
+  {
+   "id": "parana-temporal",
+   "tipo": "enchente",
+   "gravidade": "alto",
+   "titulo": "RS terá calor de 40 °C e até 300 mm de chuva na semana do Natal",
+   "local": "15 estados e Distrito Federal, incluindo o Sul e o Sudeste, Brasil",
+   "data": "2026-12-21",
+   "lat": -28.3,
+   "lon": -54.26,
+   "resumo": "A MetSul prevê de 150 a 300 mm de chuva na Campanha, no Oeste e no Sul do Rio Grande do Sul na semana do Natal, com risco de inundações. O INMET tem 359 cidades gaúchas em alerta amarelo de tempestade até terça (22/12).",
+   "pontos": [
+    "Primeiros vendavais podem atingir o Oeste e o Sul do RS já na terça (22/12), segundo a MetSul.",
+    "Tardes acima de 35 °C, com mais de 40 °C em algumas áreas.",
+    "INMET: até 68 mm até quarta no RS e rajadas de até 67 km/h; SC com 42 cidades em alerta.",
+    "RS soma 80.727 pessoas afetadas por temporais desde 11/12, sem mortes."
+   ],
+   "fonte": "MetSul via Folha Agrícola (21/12); INMET via O Tempo (21/12); Defesa Civil RS via Studio TV (19/12)",
+   "url": "https://folhaagricola.com.br/2026/12/21/semana-de-alto-risco-tera-calor-de-40oc-e-temporais-destrutivos/",
+   "rotulo": "Chuva no Sul",
+   "lado": "r"
   },
   {
    "id": "ciclone-sc",
@@ -786,27 +828,6 @@ footer{border-top:1px solid var(--line)}
    "fonte": "Defesa Civil SP via Diário do Grande ABC (19/12); Defesa Civil SP via Portal R10 (17/12)",
    "url": "https://www.dgabc.com.br/Noticia/4375365/apos-alagamentos-defesa-civil-de-sp-alerta-para-chuvas-fortes",
    "rotulo": "Chuva em SP",
-   "lado": "r"
-  },
-  {
-   "id": "parana-temporal",
-   "tipo": "enchente",
-   "gravidade": "alto",
-   "titulo": "Sul do Brasil pode ter até 300 mm de chuva até o Natal",
-   "local": "15 estados e Distrito Federal, incluindo o Sul e o Sudeste, Brasil",
-   "data": "2026-12-20",
-   "lat": -28.3,
-   "lon": -54.26,
-   "resumo": "Um ciclone extratropical perto do litoral de Santa Catarina mantém chuva forte no Sul, e a MetSul prevê de 100 a 300 mm no oeste, na Campanha e no sul do RS na semana do Natal. O INMET mantém alerta amarelo de tempestade em vários estados até terça (22/12).",
-   "pontos": [
-    "INMET: mais de 300 mm no noroeste do RS de 14 a 21/12; centro do estado com até 170 mm até terça.",
-    "Rio Uruguai em cheia entre São Borja e Uruguaiana no sábado (19/12), segundo a Defesa Civil.",
-    "Rajadas acima de 70 km/h e risco de granizo; SC e PR com 20 a 70 mm até terça.",
-    "RS soma 80.727 pessoas afetadas por temporais desde 11/12, sem mortes."
-   ],
-   "fonte": "INMET e MetSul via Mix Vale (20/12); Defesa Civil RS via Studio TV (19/12)",
-   "url": "https://www.mixvale.com.br/2026/12/20/rio-grande-do-sul-enfrenta-risco-de-chuva-de-300-mm-com-ciclone-ate-o-natal/",
-   "rotulo": "Chuva no Sul",
    "lado": "r"
   },
   {
@@ -831,45 +852,45 @@ footer{border-top:1px solid var(--line)}
    "lado": "t"
   },
   {
-   "id": "calor-wa",
-   "tipo": "calor",
-   "gravidade": "alto",
-   "titulo": "Calor extremo no sul da Austrália; risco de incêndio na terça",
-   "local": "Austrália Ocidental, Austrália do Sul, Victoria, Tasmânia e Nova Gales do Sul",
-   "data": "2026-12-20",
-   "lat": -33.9,
-   "lon": 121.9,
-   "resumo": "O BoM mantém aviso de onda de calor no sul da Austrália, com pico na segunda (21/12) no oeste da Austrália do Sul e na terça (22/12) em Adelaide, Melbourne e Hobart. O perigo de incêndio deve chegar a extremo na terça.",
-   "pontos": [
-    "Segunda: máximas acima de 40 °C em grande parte da Austrália do Sul.",
-    "Terça: Melbourne perto de 40 °C e Hobart com previsão de 36 °C.",
-    "Perigo extremo de incêndio na maior parte da Austrália do Sul e no noroeste de Victoria; proibição total de fogo provável.",
-    "Uma frente fria chega na tarde de terça, com ventos que podem espalhar incêndios."
-   ],
-   "fonte": "BoM via Weatherzone (20/12); BoM via ABC News (19/12)",
-   "url": "https://www.weatherzone.com/au/news/hot-start-to-the-week-for-southern-states-but-will-it-cool-down-in-time-for-christmas--/1891714",
-   "rotulo": "Calor na Austrália",
-   "lado": "r"
-  },
-  {
    "id": "misiones-cheia",
    "tipo": "enchente",
    "gravidade": "moderado",
-   "titulo": "Cheia tira mais de 500 de casa em Misiones, na Argentina",
-   "local": "Puerto Iguazú e outras cidades de Misiones, Argentina",
-   "data": "2026-12-19",
+   "titulo": "Cheia desaloja mais de 2 mil no nordeste da Argentina",
+   "local": "Misiones e Chaco (Barranqueras, Isla del Cerrito), Argentina",
+   "data": "2026-12-20",
    "lat": -25.6,
    "lon": -54.57,
-   "resumo": "Mais de 500 pessoas tiveram de deixar suas casas na província de Misiones, no nordeste da Argentina, com as chuvas do El Niño. Em Puerto Iguazú, o rio subiu cerca de 2 m em 48 horas.",
+   "resumo": "Quase 1.800 pessoas deixaram suas casas no Chaco, no nordeste da Argentina, com a cheia do rio Paraná. Em Misiones, mais de 500 foram desalojadas e o rio subiu cerca de 2 m em 48 horas em Puerto Iguazú.",
    "pontos": [
-    "Mais de 500 desalojados em Misiones.",
-    "Rio subiu cerca de 2 m em 48 h em Puerto Iguazú.",
-    "Sem mortes informadas até 19/12."
+    "Barranqueras: Paraná a 7,28 m em 19/12, 78 cm acima do nível de evacuação.",
+    "Isla del Cerrito: cerca de 200 evacuados e trechos de estrada com quase 1 m de água.",
+    "Misiones: mais de 500 desalojados.",
+    "Sem mortes informadas."
    ],
-   "fonte": "AP/AFP/Reuters/GDA via Yahoo Noticias (19/12)",
-   "url": "https://es-us.noticias.yahoo.com/ni%C3%B1o-golpea-am%C3%A9rica-sur-lluvias-194134988.html",
-   "rotulo": "Cheia em Misiones",
+   "fonte": "MDZ Online (20/12); AP/AFP/Reuters/GDA via Yahoo Noticias (19/12)",
+   "url": "https://www.mdzol.com/sociedad/2026/12/20/suben-a-25-los-muertos-por-las-inundaciones-en-paraguay-y-la-crecida-golpea-tambien-a-chaco-2003460.html",
+   "rotulo": "Cheia na Argentina",
    "lado": "b"
+  },
+  {
+   "id": "dukono-cinzas",
+   "tipo": "vulcao",
+   "gravidade": "moderado",
+   "titulo": "Cinzas do Dukono cancelam voos em Ternate, na Indonésia",
+   "local": "Ilha de Halmahera e aeroporto de Ternate, Molucas do Norte, Indonésia",
+   "data": "2026-12-21",
+   "lat": 1.69,
+   "lon": 127.89,
+   "resumo": "As cinzas do vulcão Dukono cancelaram ao menos 15 voos no aeroporto de Ternate, na Indonésia, nesta segunda (21/12). No domingo, outros 15 voos já tinham sido cancelados.",
+   "pontos": [
+    "Cancelamentos começaram às 5h (hora local) no aeroporto Sultan Babullah.",
+    "Domingo (20/12): 15 voos cancelados e cerca de 1.499 passageiros afetados.",
+    "O vulcão Ibu, na mesma região, também está mais ativo."
+   ],
+   "fonte": "ANTARA (21/12)",
+   "url": "https://en.antaranews.com/news/450869/volcanic-ash-disrupts-flights-at-ternate-airport",
+   "rotulo": "Cinzas Dukono",
+   "lado": "l"
   },
   {
    "id": "eua-rio-atmosferico",
@@ -912,31 +933,9 @@ footer{border-top:1px solid var(--line)}
    "url": "https://watchers.news/2026/12/17/china-second-winter-storm-heavy-snow-freezing-rain/",
    "rotulo": "Neve na China",
    "lado": "b"
-  },
-  {
-   "id": "hokkaido-sismo",
-   "tipo": "terremoto",
-   "gravidade": "moderado",
-   "titulo": "Terremoto de magnitude 7,1 sacode o leste de Hokkaido, no Japão",
-   "local": "Mar a leste de Hokkaido, perto de Shikotan (Curilas), Japão",
-   "data": "2026-12-18",
-   "lat": 44.0,
-   "lon": 147.5,
-   "resumo": "Um terremoto de magnitude 7,1 atingiu o mar a leste de Hokkaido, no Japão, na sexta (18/12), sem alerta de tsunami no país. Houve só danos leves e nenhum ferido informado.",
-   "pontos": [
-    "Magnitude 7,1 (USGS) e 79,7 km de profundidade; a JMA estimou 7,2.",
-    "Intensidade 5 superior (escala japonesa) em Betsukai; 5 inferior em Nemuro e Nakashibetsu.",
-    "JMA previu variação do mar abaixo de 0,2 m; o PTWC disse que a ameaça passou.",
-    "Danos leves: parede externa caiu em Nemuro e parte de um forro na prefeitura de Nakashibetsu."
-   ],
-   "fonte": "USGS e JMA via ReadyAtlas (18/12); Modern Diplomacy (18/12)",
-   "url": "https://moderndiplomacy.eu/2026/12/18/tsunami-threat-lifted-after-magnitude-7-1-earthquake-strikes-near-hokkaido-japan/",
-   "rotulo": "Sismo Hokkaido",
-   "lado": "r"
   }
  ]
-}
-</script>
+}</script>
 
 <script>
 (function(){
@@ -1291,6 +1290,7 @@ footer{border-top:1px solid var(--line)}
   }
 })();
 </script>
+
 
 </body>
 </html>
