@@ -672,10 +672,32 @@ footer{border-top:1px solid var(--line)}
   </footer>
 </div>
 
-<script type="application/json" id="dados">{
- "atualizado": "2026-12-29T22:30:00+01:00",
- "manchete": "um ciclone extratropical ameaça o rio grande do sul nesta quarta e o equador chega a 111 mortos pelas chuvas do el niño",
+<script type="application/json" id="dados">
+{
+ "atualizado": "2026-12-30T04:30:00+01:00",
+ "manchete": "o ciclone extratropical chega ao rio grande do sul nesta quarta e o rio paraguai segue em recorde em assunção",
  "eventos": [
+  {
+   "id": "parana-temporal",
+   "tipo": "enchente",
+   "gravidade": "critico",
+   "titulo": "Ciclone extratropical atinge o RS nesta quarta",
+   "local": "Rio Grande do Sul, Santa Catarina e Paraná, Brasil",
+   "data": "2026-12-30",
+   "lat": -30.0,
+   "lon": -53.5,
+   "resumo": "Um ciclone extratropical se forma nesta quarta (30/12) entre o Uruguai e o Rio Grande do Sul, com risco de temporais e rajadas de até 130 km/h à tarde, segundo a Meteored. O INMET emitiu alerta laranja de tempestade para 275 cidades gaúchas, incluindo Porto Alegre.",
+   "pontos": [
+    "Meteored: rajadas de até 130 km/h à tarde entre a Campanha, o Sul, o Centro e a região de Porto Alegre.",
+    "Alerta do INMET para 30/12: 30 a 60 mm/h ou 50 a 100 mm no dia, com granizo e rajadas de 60 a 100 km/h.",
+    "À noite o risco migra para SC e PR, com rajadas de até 100 km/h em linhas de instabilidade; o sistema se afasta na quinta (31/12).",
+    "Temporais anteriores: 3 mortos e mais de 2 mil fora de casa em Alegrete, Quaraí e Rosário do Sul, que decretou emergência."
+   ],
+   "fonte": "Meteored (28/12); INMET via Jovem Pan (28/12); CNN Brasil (29/12)",
+   "url": "https://www.meteored.com.br/noticias/previsao/ciclone-extratropical-gera-alerta-extremo-de-ventos-de-130-km-h-e-de-temporais-severos.html",
+   "rotulo": "Ciclone no RS",
+   "lado": "r"
+  },
   {
    "id": "paraguai-el-nino",
    "tipo": "enchente",
@@ -690,9 +712,9 @@ footer{border-top:1px solid var(--line)}
     "Alta de 6 cm em 24 horas; a ANNP vê possível estabilização só a partir de 5 de janeiro.",
     "31 mortos no balanço oficial; 50.534 famílias afetadas e 265 abrigos, segundo o Cecam (28/12).",
     "Em Alberdi o rio chegou a 10,68 m, perto do alerta vermelho de 10,80 m; há retiradas.",
-    "Em Concepción o rio desce: 9,40 m, 30 cm abaixo do pico de 9,70 m do Natal."
+    "A DMH prevê temporais de 50 a 150 mm e rajadas de 90 km/h em quase todo o país na quarta e na quinta (30–31/12)."
    ],
-   "fonte": "ANNP via ABC Color (29/12); Cecam via Última Hora e NEA HOY (29/12)",
+   "fonte": "ANNP via ABC Color (29/12); Cecam via Última Hora e NEA HOY (29/12); DMH via ABC Color (29/12)",
    "url": "https://www.abc.com.py/clima/2026/12/29/rio-paraguay-sigue-batiendo-su-record-en-asuncion-y-alcanza-los-929-metros/",
    "rotulo": "Cheia recorde",
    "lado": "l"
@@ -803,6 +825,27 @@ footer{border-top:1px solid var(--line)}
    "lado": "r"
   },
   {
+   "id": "qld-baixa-04u",
+   "tipo": "ciclone",
+   "gravidade": "moderado",
+   "titulo": "Baixa tropical 04U alaga o norte de Queensland",
+   "local": "Entre Cape Melville e Cooktown, Extremo Norte de Queensland, Austrália",
+   "data": "2026-12-28",
+   "lat": -15.3,
+   "lon": 145.0,
+   "resumo": "A baixa tropical 04U tocou a costa do norte de Queensland, na Austrália, na segunda (28/12), sem chegar a ciclone. O Bureau of Meteorology alerta para enchentes repentinas com risco de vida nos próximos dias.",
+   "pontos": [
+    "Cruzou a costa por volta do meio-dia de 28/12, entre Cape Melville e Cooktown.",
+    "A ilha Lizard teve quase 200 mm de chuva e rajadas acima de 100 km/h.",
+    "Previsão de 300 mm ou mais em partes da costa; chuva segue por vários dias ao norte de Cairns.",
+    "Estradas podem ser fechadas e isolar comunidades remotas de Cape York."
+   ],
+   "fonte": "Nature World News (29/12); BOM via ABC News (27/12)",
+   "url": "https://www.natureworldnews.com/articles/74757/20261229/tropical-low-04u-crosses-queensland-coast-below-cyclone-strength-flood-risk-remains.htm",
+   "rotulo": "Baixa 04U",
+   "lado": "l"
+  },
+  {
    "id": "australia-fogo-catastrofico",
    "tipo": "incendio",
    "gravidade": "alto",
@@ -824,65 +867,23 @@ footer{border-top:1px solid var(--line)}
    "lado": "b"
   },
   {
-   "id": "calor-wa",
-   "tipo": "incendio",
-   "gravidade": "critico",
-   "titulo": "Fogo em Flinders passa de 20 mil hectares na Tasmânia",
-   "local": "Ilha Flinders, Launceston e Cabo Pillar, Tasmânia, Austrália",
-   "data": "2026-12-24",
-   "lat": -40.0,
-   "lon": 148.0,
-   "resumo": "O incêndio na ilha Flinders, na Tasmânia, já queimou mais de 20 mil hectares, cerca de 15% da ilha. Os alertas foram rebaixados, mas as autoridades dizem que o fogo está longe de acabar.",
-   "pontos": [
-    "Flinders: perímetro de 198 km; 25 estruturas destruídas ou danificadas, entre elas uma casa.",
-    "Launceston: fogo de cerca de 2 mil ha rebaixado para \"watch and act\"; nenhuma casa perdida.",
-    "Cabo Pillar: fogo de 21 ha; trilha Three Capes fechada e 172 pessoas retiradas.",
-    "Equipes se preparam para tempo adverso nos próximos dias."
-   ],
-   "fonte": "ABC News (24/12); Pulse Tasmania (23/12); Nacionale (23/12)",
-   "url": "https://www.abc.net.au/news/2026-12-24/flinders-island-fire-escape-containment-summer/107532318",
-   "rotulo": "Fogo na Tasmânia",
-   "lado": "r"
-  },
-  {
-   "id": "parana-temporal",
-   "tipo": "enchente",
-   "gravidade": "alto",
-   "titulo": "Ciclone extratropical ameaça o RS nesta quarta",
-   "local": "Rio Grande do Sul, Santa Catarina e Paraná, Brasil",
-   "data": "2026-12-29",
-   "lat": -30.0,
-   "lon": -53.5,
-   "resumo": "Um ciclone extratropical se forma nesta quarta (30/12) e deve trazer temporais com rajadas de até 100 km/h ao Rio Grande do Sul, segundo a Meteored. O INMET emitiu alerta laranja de tempestade para 275 cidades gaúchas, incluindo Porto Alegre.",
-   "pontos": [
-    "Alerta do INMET para 30/12: 30 a 60 mm/h ou 50 a 100 mm no dia, com granizo e rajadas de 60 a 100 km/h.",
-    "Fase mais crítica na tarde de quarta, na Campanha, no Sul, no Centro e na região de Porto Alegre.",
-    "À noite os temporais chegam a SC e ao oeste do PR; o sistema se afasta na quinta (31/12).",
-    "Defesa Civil RS (28/12): 3 mortos e 34.502 afetados em 78 cidades desde 20/12."
-   ],
-   "fonte": "Meteored (29/12); INMET via Jovem Pan (28/12); Defesa Civil RS via Leouve (29/12)",
-   "url": "https://www.meteored.com.br/noticias/previsao/ciclone-extratropical-se-forma-nas-proximas-horas-risco-elevado-de-temporais-severos-confira-a-atualizacao-da-previsao.html",
-   "rotulo": "Ciclone no RS",
-   "lado": "r"
-  },
-  {
    "id": "calor-brasil-natal",
    "tipo": "calor",
-   "gravidade": "alto",
-   "titulo": "Onda de calor no Brasil vai até esta terça",
+   "gravidade": "moderado",
+   "titulo": "Onda de calor perde força com frente fria",
    "local": "São Paulo, Rio de Janeiro, Minas Gerais, Goiás, DF, Bahia e outros estados, Brasil",
-   "data": "2026-12-27",
+   "data": "2026-12-30",
    "lat": -22.5,
    "lon": -47.5,
-   "resumo": "O aviso de grande perigo do INMET por onda de calor vale até as 23h59 desta terça (29/12) em 10 estados e no Distrito Federal. O calor intenso deve seguir até 1º de janeiro.",
+   "resumo": "O INMET mantém aviso de onda de calor até o fim desta quarta (30/12) em partes de MS, SP, GO e MG, incluindo Belo Horizonte. A chegada de uma frente fria deve levar as temperaturas para perto da média na quinta (31/12) e na sexta (1º/1).",
    "pontos": [
-    "Temperaturas até 5 °C acima da média, com picos de até 7 °C, segundo o INMET.",
-    "Cerca de 1.940 cidades estão na área do aviso, entre elas todas do RJ e de GO.",
-    "A Defesa Civil de SP prevê calor até quinta (31/12), com 35 °C a 42 °C no Oeste e Noroeste paulista.",
-    "Também há alerta de umidade do ar entre 20% e 30% no DF e em 11 estados."
+    "Nova Xavantina (MT) marcou 43,3 °C na segunda (28/12), a maior do país; Corumbá (MS) teve 43,2 °C.",
+    "42 estações passaram de 40 °C na segunda; nove estados registraram 40 °C ou mais no domingo e na segunda.",
+    "Na quarta (30/12), o avanço da frente fria restringe o calor, segundo o INMET.",
+    "Pancadas fortes são esperadas no interior de SP, no sul de MG e na serra do RJ."
    ],
-   "fonte": "INMET via CNN Brasil (27/12) e Agência Brasil (27/12)",
-   "url": "https://www.cnnbrasil.com.br/nacional/brasil-chega-a-ultima-semana-de-2026-com-calor-ate-7c-acima-da-media-e-alerta-vermelho-em-10-estados/",
+   "fonte": "INMET (28/12); CNN Brasil (30/12)",
+   "url": "https://portal.inmet.gov.br/noticias/calor-intenso-e-registros-acima-dos-40-c-em-nove-estados-marcam-o-domingo-27-e-a-segunda-feira-28-no-brasil",
    "rotulo": "Calor no Brasil",
    "lado": "b"
   },
@@ -929,7 +930,8 @@ footer{border-top:1px solid var(--line)}
    "lado": "r"
   }
  ]
-}</script>
+}
+</script>
 
 <script>
 (function(){
